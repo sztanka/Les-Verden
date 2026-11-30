@@ -181,7 +181,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-opplysningstiden", "sf8-franske-revolusjonen", "sf8-unionen-1905", "en8-democracy-britain", "sf10-demokrati-diktatur"],
+  kobletTil: ["sf8-napoleon", "sf8-opplysningstiden", "sf8-franske-revolusjonen", "sf8-unionen-1905", "en8-democracy-britain", "sf10-demokrati-diktatur"],
 
   kilder: [
     { tittel: "Stortinget: Grunnloven", url: "https://www.stortinget.no/no/Stortinget-og-demokratiet/Lover-og-instrukser/Grunnloven/" },

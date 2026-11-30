@@ -434,7 +434,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-opplysningstiden", "sf8-amerikanske-revolusjonen", "sf8-1814-grunnloven", "sf10-demokrati-diktatur"],
+  kobletTil: ["sf8-napoleon", "sf8-opplysningstiden", "sf8-amerikanske-revolusjonen", "sf8-1814-grunnloven", "sf10-demokrati-diktatur"],
 
   kilder: [
     { tittel: "Store norske leksikon: Den franske revolusjon", url: "https://snl.no/den_franske_revolusjon" },

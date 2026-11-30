@@ -1175,6 +1175,26 @@ window.LV.temaer = [
     ]
   },
   {
+    id: "sf8-napoleon",
+    fag: "samfunnsfag",
+    emne: "historie",
+    trinn: 8,
+    tittel: "Napoleon og napoleonskrigene",
+    kort: "Fra ung offiser på Korsika til keiser over Europa – og hvordan krigene hans førte Norge til 1814.",
+    sted: { navn: "Paris", lat: 48.86, lon: 2.35 },
+    bilde: "assets/bilder/commons/np-kroningen.jpg",
+    bildeAlt: "Maleri av kroningen i Notre-Dame, der Napoleon holder en krone over en knelende kvinne",
+    kreditt: "Jacques-Louis David (public domain)",
+    kredittUrl: "https://snl.no/Napoleon_1._Bonaparte",
+    kilde: "Store norske leksikon",
+    kildeUrl: "https://snl.no/Napoleon_1._Bonaparte",
+    fakta: [
+      "Napoleon satte keiserkronen på sitt eget hode da han ble kronet i 1804.",
+      "Under napoleonskrigene var det så lite korn i Norge at folk blandet bark i brødet.",
+      "Av rundt 600 000 soldater som marsjerte inn i Russland i 1812, kom bare en liten brøkdel tilbake."
+    ]
+  },
+  {
     id: "sf8-1814-grunnloven",
     fag: "samfunnsfag",
     emne: "historie",
