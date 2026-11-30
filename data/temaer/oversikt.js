@@ -1160,8 +1160,8 @@ window.LV.temaer = [
     fag: "samfunnsfag",
     emne: "historie",
     trinn: 8,
-    tittel: "Den franske revolusjonen og Napoleon",
-    kort: "Frihet, likhet, brorskap – fra stormen på Bastillen til terroren og Napoleons fall.",
+    tittel: "Den franske revolusjonen",
+    kort: "Frihet, likhet, brorskap – fra stenderforsamlingen og Bastillen til terroren og Robespierres fall.",
     sted: { navn: "Versailles", lat: 48.8, lon: 2.12 },
     bilde: "assets/bilder/unsplash-1591828353335-197466da2a4e.jpg",
     bildeAlt: "Slottet i Versailles med gullforgylte detaljer",
@@ -1171,7 +1171,7 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "14. juli, dagen Bastillen ble stormet i 1789, er Frankrikes nasjonaldag.",
-      "Napoleons nederlag førte til at Danmark måtte gi Norge til Sverige i 1814."
+      "Menneskerettighetserklæringen fra 1789 påvirket også den norske Grunnloven i 1814."
     ]
   },
   {

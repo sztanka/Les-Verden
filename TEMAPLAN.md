@@ -12,7 +12,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 ### Samfunnsfag
 - [x] Opplysningstiden (`sf8-opplysningstiden`) – Locke, Montesquieu, Rousseau
 - [x] Den amerikanske revolusjonen (`sf8-amerikanske-revolusjonen`) – Jefferson, 1776
-- [x] Den franske revolusjonen og Napoleon (`sf8-franske-revolusjonen`)
+- [x] Den franske revolusjonen (`sf8-franske-revolusjonen`) – 1789 til Robespierres fall, videre i *Napoleon*
 - [x] Napoleon og napoleonskrigene (`sf8-napoleon`) – Code Napoléon, Trafalgar, Russland, Norge 1807–1814, Wienerkongressen
 - [x] 1814 og Grunnloven (`sf8-1814-grunnloven`) – Christian Frederik, Eidsvoll ↔ *Democracy in Britain*
 - [x] Unionen med Sverige og 1905 (`sf8-unionen-1905`)
