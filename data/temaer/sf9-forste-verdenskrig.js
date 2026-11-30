@@ -179,7 +179,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-mellomkrigstiden", "sf10-andre-verdenskrig", "sf9-russiske-revolusjonen", "sf9-nasjonalisme", "sf9-kolonialisme"],
+  kobletTil: ["sf9-titanic", "sf10-mellomkrigstiden", "sf10-andre-verdenskrig", "sf9-russiske-revolusjonen", "sf9-nasjonalisme", "sf9-kolonialisme"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «første verdenskrig»", url: "https://snl.no/.search?query=f%C3%B8rste+verdenskrig" },

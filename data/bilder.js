@@ -21,9 +21,27 @@ LV.lisenser = {
   nkr: ["Ingen kjente begrensninger (National Library of Ireland)", "https://www.flickr.com/commons/usage/"],
   nps: ["Public domain (National Park Service)", "https://commons.wikimedia.org/wiki/Commons:Licensing/nb"],
   nasa: ["Public domain (NASA)", "https://www.nasa.gov/nasa-brand-center/images-and-media/"],
+  "byncsa2": ["CC BY-NC-SA 2.0", "https://creativecommons.org/licenses/by-nc-sa/2.0/deed.no"],
   "byncsa4": ["CC BY-NC-SA 4.0", "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.no"]
 };
 LV.bilder = [
+  // ---------- Titanic (bilder fra Store norske leksikon, bare fri lisens) ----------
+  { id: "tit-southampton-1912", fil: "tit-southampton-1912.jpg", kreditt: "F. G. O. Stuart", lisens: "pd", kilde: "https://snl.no/Titanic", via: "Store norske leksikon",
+    steder: ["tema:sf9-titanic:Verdens største skip"],
+    alt: "Svart-hvitt foto av et enormt skip med fire skorsteiner som går ut fra en havn.",
+    nb: "Titanic forlater Southampton 10. april 1912. Med sine 269 meter var det verdens største skip." },
+  { id: "tit-cobh-1912", fil: "tit-cobh-1912.jpg", kreditt: "Ukjent / Cobh Heritage Centre", lisens: "pd", kilde: "https://snl.no/Titanic", via: "Store norske leksikon",
+    steder: ["tema:sf9-titanic:Utvandrerne på tredje klasse"],
+    alt: "Foto av et stort skip med fire skorsteiner som ligger for anker i en bukt.",
+    nb: "Titanic i Queenstown (Cobh) i Irland 11. april 1912 – det siste stoppet før New York. Her gikk mange irske utvandrere om bord på tredje klasse." },
+  { id: "tit-forste-klasse", fil: "tit-forste-klasse.jpg", kreditt: "Royal Museums Greenwich", lisens: "byncsa2", kilde: "https://snl.no/Titanic", via: "Store norske leksikon",
+    steder: ["tema:sf9-titanic:Tre klasser om bord"],
+    alt: "Svart-hvitt foto av et elegant rom med lenestoler, små bord, tepper og lamper i taket.",
+    nb: "Forværelset til restauranten på første klasse. Luksusen om bord var en del av reklamen for skipet." },
+  { id: "tit-livbat-carpathia", fil: "tit-livbat-carpathia.jpg", kreditt: "Louis Ogden", lisens: "pd", kilde: "https://snl.no/Titanic", via: "Store norske leksikon",
+    steder: ["tema:sf9-titanic:Hvem overlevde?"],
+    alt: "Svart-hvitt foto av en livbåt full av mennesker på et rolig hav.",
+    nb: "Overlevende i en livbåt venter på å bli tatt om bord på redningsskipet Carpathia om morgenen 15. april 1912." },
   // ---------- 1848 – revolusjonsåret (bilder fra Store norske leksikon, bare fri lisens) ----------
   { id: "r48-berlin-barrikader", fil: "r48-berlin-barrikader.jpg", kreditt: "Ukjent kunstner (1848–1850)", lisens: "pd", kilde: "https://snl.no/februarrevolusjonen", via: "Store norske leksikon",
     steder: ["tema:sf8-1848:Folkenes vår"],
@@ -413,7 +431,7 @@ LV.bilder = [
     nb: "Ellis Island i New York. Fra 1892 til 1954 kom rundt 12 millioner innvandrere gjennom bygningene her.",
     en: "Ellis Island in New York Harbor. Between 1892 and 1954, about 12 million immigrants passed through its buildings." },
   { id: "ellis-manifest", fil: "ellis-manifest.jpg", kreditt: "Ukjent", lisens: "pd", sok: "List or manifest of alien passengers Ellis Island",
-    steder: ["tema:sf9-utvandringen:Reisen over havet", "escape:ellis-island"],
+    steder: ["tema:sf9-utvandringen:Reisen over havet", "escape:ellis-island", "tema:sf9-titanic:Utvandrerne på tredje klasse"],
     alt: "En stor, håndskrevet tabell med navn og opplysninger om passasjerer på et skip.",
     nb: "En passasjerliste (manifest) fra et skip til New York. Rederiet skrev opp navn, alder, yrke og reisemål for hver passasjer – i dag bruker mange slike lister til å finne slektninger som utvandret.",
     en: "A ship’s manifest listing passengers to New York: name, age, job and destination for every person." },
@@ -553,7 +571,7 @@ LV.bilder = [
     nb: "«Klimastripene»: Hver stripe er gjennomsnittstemperaturen på jorda ett år, fra 1850 (til venstre) til 2018 (til høyre). Blått er kaldere og rødt varmere enn gjennomsnittet." },
   // ---------- Samfunnsfag 9 ----------
   { id: "barnearbeid-hine", fil: "barnearbeid-hine.jpg", kreditt: "Lewis Hine", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Sadie_Pfeifer,_48_inches_high,_has_worked_half_a_year._One_of_the_many_small_children_at_work_in_Lancaster_Cotton_Mills._Nov._30,_1908._LOC_cph.3a13674.jpg",
-    steder: ["tema:sf9-industrialiseringen:Barnearbeid"],
+    steder: ["tema:sf9-industrialiseringen:Barnearbeid", "tema:sf9-titanic:Et nytt århundre"],
     alt: "Gammelt foto av en liten jente i forkle som står ved en lang rad spinnemaskiner i en fabrikkhall.",
     nb: "Sadie Pfeifer jobbet ved spinnemaskinene i en bomullsfabrikk i South Carolina i 1908. Fotografen Lewis Hine noterte at hun var 122 cm høy. Bildene hans av barnearbeidere var med på å få fram nye lover mot barnearbeid i USA." },
   { id: "marcus-thrane", fil: "marcus-thrane.jpg", kreditt: "Nasjonalbiblioteket", lisens: "by2", kilde: "https://commons.wikimedia.org/wiki/File:Portrett_av_Marcus_Thrane,_ca_1875.jpg",

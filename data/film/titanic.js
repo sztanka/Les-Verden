@@ -35,6 +35,7 @@ LV.film = {
     "Tenk deg at du var en emigrant på tredje klasse i 1912. Hva håpet du å finne i Amerika?"
   ],
   fordypning: [
+    "Les temaet «Titanic – et samfunn i miniatyr» og sammenlign filmen med det som faktisk skjedde. Hva er historisk korrekt, og hva er diktet?",
     "Finn ut om nordmenn som reiste med Titanic. Hvem var de, og hvorfor reiste de? Bruk temaet «Utvandringen til Amerika».",
     "Lag en tidslinje over Titanics siste døgn, fra kl. 23.40 til redningsskipet Carpathia kom.",
     "Undersøk hva som ble endret i reglene for sikkerhet til sjøs etter ulykken (SOLAS-konvensjonen fra 1914).",

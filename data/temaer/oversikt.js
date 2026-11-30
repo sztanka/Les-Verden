@@ -705,6 +705,26 @@ window.LV.temaer = [
     ]
   },
   {
+    id: "sf9-titanic",
+    fag: "samfunnsfag",
+    emne: "historie",
+    trinn: 9,
+    tittel: "Titanic – et samfunn i miniatyr",
+    kort: "Verdens største skip, rike og fattige om bord – og overgangen fra 1800- til 1900-tallet.",
+    sted: { navn: "Nord-Atlanteren", lat: 41.73, lon: -49.95 },
+    bilde: "assets/bilder/commons/tit-southampton-1912.jpg",
+    bildeAlt: "Svart-hvitt foto av Titanic som forlater Southampton i 1912",
+    kreditt: "F. G. O. Stuart (public domain)",
+    kredittUrl: "https://snl.no/Titanic",
+    kilde: "Store norske leksikon",
+    kildeUrl: "https://snl.no/Titanic",
+    fakta: [
+      "På tredje klasse på Titanic døde tre av fire passasjerer – på første klasse under fire av ti.",
+      "Titanic hadde fire skorsteiner, men bare tre var i bruk. Den fjerde var der for at skipet skulle se mektigere ut.",
+      "En billett på tredje klasse fra Norge kostet 181 kroner – rundt 9500 kroner i dagens penger."
+    ]
+  },
+  {
     id: "sf9-forste-verdenskrig",
     fag: "samfunnsfag",
     emne: "historie",

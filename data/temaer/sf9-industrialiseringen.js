@@ -204,7 +204,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en9-victorian-era"],
+  kobletTil: ["sf9-titanic", "en9-victorian-era"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «den industrielle revolusjon»", url: "https://snl.no/.search?query=den+industrielle+revolusjon" },

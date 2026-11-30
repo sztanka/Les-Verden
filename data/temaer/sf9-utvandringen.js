@@ -168,7 +168,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en10-american-dream", "sf9-industrialiseringen", "en10-indigenous-peoples", "sf9-arbeiderbevegelsen"],
+  kobletTil: ["sf9-titanic", "en10-american-dream", "sf9-industrialiseringen", "en10-indigenous-peoples", "sf9-arbeiderbevegelsen"],
 
   kilder: [
     { tittel: "Norsk utvandrermuseum", url: "https://www.utvandrermuseum.no/" },
