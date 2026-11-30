@@ -418,5 +418,70 @@ LV.mysteriumSaker = [
       "Armstrong bar kameraet store deler av tiden. Derfor viser de fleste bildene fra månen Aldrin – og nesten ingen viser Armstrong.",
       "**Kildekritikk:** Påstander om at månelandingen var «falsk», har blitt gjendrevet mange ganger. At det ikke er stjerner på bildene, skyldes kort lukkertid på kameraet. At flagget «vaier», skyldes en vannrett stang og bretter i stoffet. Sovjetunionen – USAs rival i romkappløpet – fulgte ferden og bestred den aldri. Og laserreflektoren brukes fortsatt av forskere for å måle avstanden til månen."
     ]
+  },
+  {
+    id: "tsarens-egg-1918", tittel: "Tsarens egg – Petrograd 1918", sprak: "nb", niva: "medium", ikon: "🥚", tema: "sf9-russiske-revolusjonen",
+    intro: "Petrograd, januar 1918. Bolsjevikene har tatt makten, og tsarfamilien sitter i fangenskap. Et av de berømte påskeeggene som gullsmeden Carl Fabergé laget til tsarfamilien, er forsvunnet! Det viser seg at en av fire kjente personer har gjemt det – for å redde det fra å bli smeltet om eller solgt. Hver av dem var på et eget sted og hadde en egen gjenstand.",
+    sporsmal: "Hvem gjemte egget, med hvilken gjenstand, og hvor?",
+    kategorier: [
+      { id: "p", navn: "Personer", elementer: [
+        { id: "lenin", navn: "Vladimir Lenin", ikon: "🚩", info: "Levde 1870–1924.", hint: "Leder for bolsjevikene og for den nye sovjetregjeringen." },
+        { id: "kollontaj", navn: "Aleksandra Kollontaj", ikon: "✊", info: "Levde 1872–1952.", hint: "Folkekommissær for sosial omsorg – den første kvinnen i en regjering i Europa. Hun kjempet for kvinners rettigheter." },
+        { id: "faberge", navn: "Carl Fabergé", ikon: "💎", info: "Levde 1846–1920.", hint: "Gullsmed. Firmaet hans laget de berømte påskeeggene til tsarfamilien." },
+        { id: "gorkij", navn: "Maksim Gorkij", ikon: "📖", info: "Levde 1868–1936.", hint: "Forfatter. Han engasjerte seg for å redde kunst og kulturskatter under revolusjonen." }
+      ] },
+      { id: "t", navn: "Gjenstander", elementer: [
+        { id: "dekret", navn: "dekretet om jorda", ikon: "📜" }, { id: "lupe", navn: "juvelerlupen", ikon: "🔍" }, { id: "brosjyre", navn: "brosjyren om kvinners rettigheter", ikon: "📄" }, { id: "manus", navn: "romanmanuset", ikon: "✒️" }
+      ] },
+      { id: "s", navn: "Steder", elementer: [
+        { id: "smolnyj", navn: "Smolnyj-instituttet", ikon: "🏫" }, { id: "vinter", navn: "Vinterpalasset", ikon: "🏰" }, { id: "verksted", navn: "Fabergé-verkstedet", ikon: "🛠️" }, { id: "nevskij", navn: "Nevskij prospekt", ikon: "🛣️" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "Lederen for bolsjevikene satt i hovedkvarteret deres i Smolnyj.", regel: ["med", ["p:lenin"], ["s:smolnyj"]] },
+      { tekst: "Gullsmeden hadde juvelerlupen.", regel: ["med", ["p:faberge"], ["t:lupe"]] },
+      { tekst: "Det første kvinnelige regjeringsmedlemmet i Europa var ute på byens hovedgate.", regel: ["med", ["p:kollontaj"], ["s:nevskij"]] },
+      { tekst: "Den som eide verkstedet, var ikke i Vinterpalasset.", regel: ["ikke", ["p:faberge"], ["s:vinter"]] },
+      { tekst: "Dekretet var verken på Nevskij prospekt eller i Vinterpalasset.", regel: ["ikke", ["t:dekret"], ["s:nevskij", "s:vinter"]] },
+      { tekst: "Forfatteren hadde ikke brosjyren.", regel: ["ikke", ["p:gorkij"], ["t:brosjyre"]] }
+    ],
+    svar: { tekst: "Egget ble funnet trygt gjemt i Vinterpalasset – som nå var blitt et statlig museum.", element: "s:vinter" },
+    losning: { lenin: { t: "dekret", s: "smolnyj" }, kollontaj: { t: "brosjyre", s: "nevskij" }, faberge: { t: "lupe", s: "verksted" }, gorkij: { t: "manus", s: "vinter" } },
+    historie: [
+      "Gåten er oppdiktet, men personene er ekte. Bolsjevikene tok makten i oktoberrevolusjonen i 1917 (november etter vår kalender). **Lenin** styrte fra Smolnyj-instituttet i Petrograd til regjeringen flyttet til Moskva i mars 1918. Et av de første vedtakene var **dekretet om jorda**, som tok jorda fra godseierne.",
+      "**Aleksandra Kollontaj** var folkekommissær for sosial omsorg og kjempet for kvinners rettigheter. **Carl Fabergé** måtte se at bolsjevikene tok over firmaet hans i 1918, og han flyktet fra Russland. Han døde i Sveits i 1920. **Maksim Gorkij** var en kjent forfatter som arbeidet for å beskytte kunst og kultur under revolusjonen – men han var også kritisk til bolsjevikenes vold.",
+      "Fabergé-firmaet laget 50 keiserlige påskeegg til tsarfamilien. Etter revolusjonen ble mange av dem solgt til utlandet, og noen er fortsatt forsvunnet i dag."
+    ]
+  },
+  {
+    id: "valgurna-1915", tittel: "Valgurna – Kristiania 1915", sprak: "nb", niva: "easy", ikon: "🗳️", tema: "sf9-likestilling",
+    intro: "Kristiania, høsten 1915. For første gang kan alle voksne kvinner stemme ved stortingsvalg. Men om morgenen på valgdagen er en av valgurnene borte! Det viser seg at en av tre kjente stemmerettskvinner har gjemt den – fordi det gikk rykter om at noen ville tukle med den. Hver av dem var på et eget sted og hadde en egen gjenstand.",
+    sporsmal: "Hvem gjemte valgurna, med hvilken gjenstand, og hvor?",
+    kategorier: [
+      { id: "p", navn: "Personer", elementer: [
+        { id: "krog", navn: "Gina Krog", ikon: "📰", info: "Levde 1847–1916.", hint: "Grunnla Norsk Kvinnesaksforening og Kvinnestemmerettsforeningen. Redaktør av bladet Nylænde." },
+        { id: "qvam", navn: "Fredrikke Marie Qvam", ikon: "🎗️", info: "Levde 1843–1938.", hint: "Ledet Landskvinnestemmeretsforeningen fra 1898 til 1913." },
+        { id: "rogstad", navn: "Anna Rogstad", ikon: "🏛️", info: "Levde 1854–1938.", hint: "Lærer. Den første kvinnen som møtte på Stortinget, som vararepresentant i 1911." }
+      ] },
+      { id: "t", navn: "Gjenstander", elementer: [
+        { id: "nylaende", navn: "bladet Nylænde", ikon: "📖" }, { id: "manntall", navn: "manntallet", ikon: "📋" }, { id: "seddel", navn: "stemmeseddelen", ikon: "🧾" }
+      ] },
+      { id: "s", navn: "Steder", elementer: [
+        { id: "redaksjon", navn: "redaksjonen til Nylænde", ikon: "🖋️" }, { id: "valglokale", navn: "valglokalet på skolen", ikon: "🏫" }, { id: "stortinget", navn: "Stortinget", ikon: "🏛️" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "Den første kvinnen som møtte på Stortinget, var der igjen denne dagen.", regel: ["med", ["p:rogstad"], ["s:stortinget"]] },
+      { tekst: "Manntallet lå i valglokalet.", regel: ["med", ["t:manntall"], ["s:valglokale"]] },
+      { tekst: "Lederen av Landskvinnestemmeretsforeningen hadde ikke bladet.", regel: ["ikke", ["p:qvam"], ["t:nylaende"]] },
+      { tekst: "Stemmeseddelen var ikke i redaksjonen.", regel: ["ikke", ["t:seddel"], ["s:redaksjon"]] }
+    ],
+    svar: { tekst: "Valgurna ble funnet trygt gjemt bak manntallet.", element: "t:manntall" },
+    losning: { krog: { t: "nylaende", s: "redaksjon" }, qvam: { t: "manntall", s: "valglokale" }, rogstad: { t: "seddel", s: "stortinget" } },
+    historie: [
+      "Gåten er oppdiktet, men personene er ekte. 11. juni 1913 vedtok Stortinget enstemmig allmenn stemmerett for kvinner over 25 år. **Stortingsvalget i 1915** var det første der alle voksne kvinner kunne stemme på like vilkår som menn.",
+      "**Gina Krog** var en av de fremste i kampen for kvinners rettigheter og redigerte bladet **Nylænde**. Hun døde året etter, i 1916, og fikk en offentlig begravelse. **Fredrikke Marie Qvam** ledet Landskvinnestemmeretsforeningen. **Anna Rogstad** møtte som første kvinne på Stortinget i 1911.",
+      "Kampen var lang: Fra det første forslaget om kvinnestemmerett ble lagt fram i 1886, gikk det 27 år før alle kvinner fikk stemme ved stortingsvalg."
+    ]
   }
 ];

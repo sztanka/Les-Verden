@@ -2943,5 +2943,367 @@ LV.fortellinger = [
         [false, "Alex, noah.k_15, Jonas og klassechatten er oppdiktet."]
       ]
     }
+  },
+  {
+    id: "stemmerett-1910", tittel: "Stemmerettskvinnen", undertittel: "Kristiania, 1910–1915", ikon: "🗳️", farger: ["#4b2142", "#f2c14e"],
+    tema: "sf9-likestilling", trinn: 9,
+    kort: "Du er Marie, 21 år og syerske i Kristiania. Kvinner har fått stemme ved kommunevalg – men bare noen, og ikke til Stortinget. Kjemper du for stemmeretten?",
+    rolle: "Du er **Marie Andersen**, 21 år. Du er [[syerske]] på en konfeksjonsfabrikk i Kristiania og bor sammen med mor og to småsøsken i en toroms leilighet på Grünerløkka. Du jobber ti timer om dagen, seks dager i uka. Det er våren 1910.",
+    rolleLett: "Du er **Marie**, 21 år. Du syr klær på en fabrikk i Kristiania. Du jobber ti timer hver dag. Det er 1910.",
+    start: "fabrikken",
+    ord: {
+      "syerske": "En kvinne som syr klær som yrke.",
+      "stemmerett": "Retten til å stemme ved valg.",
+      "allmenn stemmerett": "Stemmerett for alle voksne, uten krav om inntekt eller eiendom.",
+      "inntektsgrense": "Et krav om at man måtte tjene en viss sum (eller være gift med en som gjorde det) for å få stemme.",
+      "kvinneforbund": "Arbeiderpartiets forening for kvinner, stiftet i 1901.",
+      "Landskvinnestemmeretsforeningen": "En forening (stiftet 1898) som kjempet for kvinners stemmerett. Medlemmene var stort sett borgerlige kvinner fra middelklassen.",
+      "manntall": "Lista over alle som har rett til å stemme ved et valg."
+    },
+    noder: {
+      fabrikken: {
+        tekst: [
+          "Symaskinene durer fra sju om morgenen. Ved siden av deg sitter Signe, som alltid har en avis i forklelomma. I spisepausen leser hun høyt: «Fra i år får alle kvinner over 25 stemme ved kommunevalg!»",
+          "«Og hva så?» sier en eldre syerske. «Vi får ikke stemme til Stortinget. Og ingen av oss har tid til politikk.»",
+          "Signe ser på deg. «Det er møte i [[kvinneforbund]]et på torsdag. Blir du med?»"
+        ],
+        lett: [
+          "Signe leser fra avisa: «Nå kan alle kvinner over 25 stemme ved kommunevalg!»",
+          "Men kvinner kan ikke stemme til Stortinget. Signe spør: «Blir du med på et møte på torsdag?»"
+        ],
+        kilde: { tittel: "Fakta: stemmeretten steg for steg", tekst: "I 1901 fikk noen kvinner stemme ved kommunevalg – men bare de som hadde en viss inntekt eller var gift med en mann som hadde det. I 1907 fikk kvinner med samme [[inntektsgrense]] stemme ved stortingsvalg. I 1910 fikk alle kvinner over 25 år stemme ved kommunevalg. Men ved stortingsvalg gjaldt fortsatt inntektsgrensen – og den stengte mange arbeiderkvinner ute." },
+        valg: [
+          { t: "«Ja, jeg blir med.»", til: "motet" },
+          { t: "«Nei. Politikk er ikke for sånne som oss.»", til: "hjemme" }
+        ]
+      },
+      hjemme: {
+        tekst: [
+          "Du går rett hjem. Mor sitter ved kjøkkenbordet med et brev fra huseieren: Husleia skal opp igjen. «Bystyret har bestemt at det ikke skal bygges flere arbeiderboliger her», sier hun. «De som bestemmer, bor ikke på Løkka.»",
+          "Neste dag står det en dame med hatt og vesker utenfor fabrikkporten og deler ut løpesedler fra [[Landskvinnestemmeretsforeningen]]. «Kvinner må få stemme!» sier hun. Hun ser ut som hun aldri har sittet ved en symaskin."
+        ],
+        lett: [
+          "Mor sier at husleia skal opp. «De som bestemmer, bor ikke her», sier hun.",
+          "Neste dag deler en fin dame ut løpesedler: «Kvinner må få stemme!»"
+        ],
+        valg: [
+          { t: "Ta imot løpeseddelen og gå på møtet hennes.", til: "salongen" },
+          { t: "Gå til Signe og si at du likevel vil bli med.", til: "motet" },
+          { t: "Holde deg utenfor. Du har nok med å klare deg.", til: "tilskuer" }
+        ]
+      },
+      salongen: {
+        tekst: [
+          "Møtet er i en stor leilighet med tepper og piano. Damene drikker te av tynne kopper. De snakker godt og klokt om rettferdighet – men da du forteller om arbeidsdagen din, blir det stille.",
+          "«Vi må ta det steg for steg», sier en av dem. «Først stemmerett for kvinner med inntekt. Så resten etter hvert.» Du tenker på mor, som ikke har noen inntekt å vise til."
+        ],
+        lett: [
+          "Møtet er hjemme hos en rik dame. De snakker klokt, men vet lite om livet ditt.",
+          "«Vi tar det steg for steg», sier en av dem. Men da får ikke mor stemme."
+        ],
+        kilde: { tittel: "Fakta: to slags kvinnebevegelse", tekst: "De første kvinneforeningene var startet av borgerlige kvinner, som Gina Krog og Fredrikke Marie Qvam. Noen av dem godtok stemmerett med [[inntektsgrense]] som et første steg. Arbeiderkvinnene, som organiserte seg i Arbeiderpartiets [[kvinneforbund]] fra 1901, krevde [[allmenn stemmerett]] med en gang. Fra 1899 gikk de i egne stemmerettstog i Kristiania hver 17. mai. Begge gruppene ville det samme målet – men var ofte uenige om veien." },
+        valg: [
+          { t: "Samarbeide med dem likevel – målet er det samme.", til: "underskrift" },
+          { t: "Gå heller til arbeiderkvinnene.", til: "motet" }
+        ]
+      },
+      motet: {
+        tekst: [
+          "Møtet er i et trangt lokale som lukter av kaffe og våte kåper. Her sitter syersker, fyrstikkarbeidersker og vaskekoner. En kvinne i svart kjole slår i bordet: «Vi vil ikke ha stemmerett for de rike konene først. Vi vil ha [[allmenn stemmerett]] – for alle!»",
+          "Alle klapper. Etterpå skal det velges hvem som vil gjøre hva før neste 17. mai."
+        ],
+        lett: [
+          "På møtet sitter mange arbeiderkvinner. «Vi vil ha stemmerett for alle!» sier en av dem.",
+          "Nå skal alle velge hva de vil gjøre."
+        ],
+        valg: [
+          { t: "Gå først i stemmerettstoget 17. mai med plakat.", til: "toget" },
+          { t: "Samle underskrifter i bakgårdene på Grünerløkka.", til: "underskrift" }
+        ]
+      },
+      toget: {
+        tekst: [
+          "17. mai går du i toget med en plakat: «Stemmeret for alle kvinder!» Noen gutter roper stygge ting, og en mann spytter etter dere. Men mange klapper også.",
+          "Plutselig ser du direktøren fra fabrikken på fortauet. Han ser rett på deg. Dagen etter blir du kalt inn på kontoret: «Jeg betaler deg for å sy, ikke for å gå i demonstrasjonstog. Én gang til, så kan du finne deg en annen jobb.»"
+        ],
+        lett: [
+          "Du går i toget med en plakat. Noen roper stygge ting, men mange klapper.",
+          "Direktøren ser deg. Dagen etter sier han: «Én gang til, så får du sparken.»"
+        ],
+        valg: [
+          { t: "Si at du skal gå i toget neste år også.", til: "slutt-sparket" },
+          { t: "Holde lav profil, men fortsette å arbeide i det skjulte.", til: "underskrift" }
+        ]
+      },
+      underskrift: {
+        tekst: [
+          "Kveld etter kveld banker du på dører i bakgårdene. Noen kvinner skriver under med en gang. Andre rister på hodet: «Det får mannen min bestemme.» En gammel kone sier: «Jeg har vasket for byens fine folk i førti år. Selvfølgelig skal jeg ha stemme.»",
+          "Lista blir lang. Den blir sendt til Stortinget sammen med tusenvis av andre."
+        ],
+        lett: [
+          "Du banker på dører og samler underskrifter.",
+          "Noen sier ja, noen sier nei. Lista blir lang og blir sendt til Stortinget."
+        ],
+        valg: [{ t: "Vente på Stortinget.", til: "juni1913" }]
+      },
+      juni1913: {
+        tekst: [
+          "Det er 11. juni 1913. Signe kommer løpende inn på fabrikken med avisa over hodet: «Enstemmig! Stortinget har vedtatt det – enstemmig!» Alle kvinner og menn over 25 år har nå stemmerett ved stortingsvalg. Kvinner kan også velges.",
+          "Det blir helt stille ved symaskinene. Så begynner noen å gråte, og noen å le."
+        ],
+        lett: [
+          "11. juni 1913: Stortinget har bestemt at alle kvinner over 25 år skal få stemme!",
+          "Alle på fabrikken blir glade. Noen gråter, noen ler."
+        ],
+        kilde: { tittel: "Fakta: 11. juni 1913", tekst: "Stortinget vedtok enstemmig [[allmenn stemmerett]] for menn og kvinner over 25 år. Kvinner fikk også rett til å bli valgt. Allerede i 1911 hadde Anna Rogstad blitt den første kvinnen som møtte på Stortinget – som vararepresentant. Norge var et av de første landene i verden med allmenn stemmerett for kvinner." },
+        valg: [{ t: "Gå videre til valget i 1915.", til: "slutt-valget" }]
+      },
+      "slutt-valget": {
+        slutt: "Første gang ved urna",
+        tekst: [
+          "Høsten 1915 er det stortingsvalg – det første der alle voksne kvinner kan stemme. Du er 26 år. Du tar på deg den beste kjolen din og følger mor til valglokalet på skolen.",
+          "Valgfunksjonæren finner navnene deres i [[manntall]]et. Mor holder stemmeseddelen lenge før hun legger den i urna. «Tenk at jeg fikk oppleve dette», sier hun.",
+          "**Slik gikk det:** I 1915 kunne kvinner stemme på like vilkår som menn for første gang. Men det skulle ta lang tid før mange kvinner ble valgt: I 1921 ble Karen Platou den første kvinnen som ble valgt som fast representant på Stortinget."
+        ],
+        lett: [
+          "I 1915 er det valg. Du og mor går og stemmer for første gang.",
+          "«Tenk at jeg fikk oppleve dette», sier mor.",
+          "**Slik gikk det:** I 1915 kunne alle voksne kvinner stemme. Men det tok lang tid før mange kvinner ble valgt inn."
+        ]
+      },
+      "slutt-sparket": {
+        slutt: "Prisen for å stå opp",
+        tekst: [
+          "Neste 17. mai går du først i toget igjen. Dagen etter står navnet ditt ikke lenger på vaktlista. Du får sparken.",
+          "Signe hjelper deg å få jobb på et annet syverksted, og du blir tillitsvalgt der. Du lærer deg å tale på møter. Da Stortinget vedtar allmenn stemmerett i 1913, holder du en tale for hundre syersker.",
+          "**Visste du?** Mange arbeiderkvinner risikerte jobben for å engasjere seg i politikk og fagforening. Det fantes ikke et stillingsvern som i dag."
+        ],
+        lett: [
+          "Du går i toget igjen og får sparken.",
+          "Du får ny jobb og blir tillitsvalgt. I 1913 holder du en tale for hundre syersker.",
+          "**Visste du?** Mange arbeiderkvinner risikerte jobben for å kjempe for rettighetene sine."
+        ]
+      },
+      tilskuer: {
+        tekst: [
+          "Du holder deg utenfor. Du syr, du går hjem, du passer småsøsknene. Årene går.",
+          "11. juni 1913 står det med store bokstaver i avisa: Stortinget har enstemmig vedtatt stemmerett for alle kvinner over 25 år. Signe kommer bort til deg med tårer i øynene."
+        ],
+        lett: [
+          "Du holder deg utenfor. Årene går.",
+          "I 1913 står det i avisa: Alle kvinner over 25 år får stemme ved stortingsvalg!"
+        ],
+        valg: [{ t: "Tenke over hva som skjedde.", til: "slutt-tilskuer" }]
+      },
+      "slutt-tilskuer": {
+        slutt: "Andre kjempet for deg",
+        tekst: [
+          "Da du stemmer for første gang i 1915, tenker du på Signe og alle de andre som gikk i tog, samlet underskrifter og ble kalt stygge ting på gata. Du fikk stemmeretten fordi andre kjempet for den.",
+          "Neste gang det er møte i kvinneforbundet, går du. Det er nemlig mye som ikke er rettferdig ennå: Kvinner får fortsatt mye lavere lønn enn menn for samme arbeid.",
+          "**Tenk over:** Rettigheter vi tar som en selvfølge i dag, var det noen som måtte kjempe for. Hvilke rettigheter kjemper folk for i dag?"
+        ],
+        lett: [
+          "Da du stemmer i 1915, tenker du på dem som kjempet. Du fikk stemmerett fordi andre kjempet for den.",
+          "Nå vil du også engasjere deg. Kvinner får fortsatt lavere lønn enn menn.",
+          "**Tenk over:** Hvilke rettigheter kjemper folk for i dag?"
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Hvorfor var arbeiderkvinnene uenige med noen av de borgerlige kvinnene om veien til stemmerett?",
+        "Hvilke hindringer møtte Marie fordi hun var både kvinne og arbeider?",
+        "Hvorfor tror du det tok så lang tid fra kvinner fikk stemme til mange kvinner ble valgt inn på Stortinget?",
+        "Er det grupper i dag som ikke har stemmerett? Bør de få det?"
+      ],
+      skriv: "Skriv talen Marie holder for syerskene 11. juni 1913.",
+      ekte: [
+        [true, "Stemmeretten steg for steg: 1901, 1907, 1910 og 11. juni 1913 (enstemmig vedtak)."],
+        [true, "Arbeiderpartiets kvinneforbund (1901), Landskvinnestemmeretsforeningen (1898) og stemmerettstogene 17. mai."],
+        [true, "Anna Rogstad møtte som første kvinne på Stortinget i 1911, og Karen Platou ble den første kvinnen valgt som fast representant i 1921."],
+        [false, "Marie, Signe, mor og fabrikkdirektøren er oppdiktet."]
+      ]
+    }
+  },
+
+  {
+    id: "krakket-1929", tittel: "Krakket", undertittel: "Skien, 1929–1935", ikon: "📉", farger: ["#2f3e46", "#c9a227"],
+    tema: "sf10-mellomkrigstiden", trinn: 10,
+    kort: "Du er Arne, 15 år, og faren din er sjauer på Menstad kai i Skien. Krisa fra Amerika kommer til Norge – og snart står arbeidere og politi mot hverandre.",
+    rolle: "Du er **Arne Halvorsen**, 15 år. Faren din er [[sjauer]] på Menstad, der Norsk Hydro laster kunstgjødsel om bord i skip. Mor vasker for andre. Dere bor i et lite hus ved elva i Skien. Det er oktober 1929.",
+    rolleLett: "Du er **Arne**, 15 år. Faren din laster skip på kaia i Skien. Det er 1929.",
+    start: "nyheten",
+    ord: {
+      "sjauer": "En arbeider som laster og losser skip på kaia.",
+      "framhaldsskole": "En frivillig skole for ungdom etter folkeskolen, med praktiske og teoretiske fag.",
+      "børskrakk": "Når aksjekursene på børsen faller plutselig og kraftig.",
+      "arbeidsledig": "Uten arbeid, selv om man vil og kan jobbe.",
+      "lockout": "Når arbeidsgiverne stenger arbeidsplassen og nekter arbeiderne å jobbe – det motsatte av en streik.",
+      "streikebryter": "En som tar arbeidet til dem som streiker eller er utestengt, slik at konflikten blir svekket.",
+      "tariffavtale": "En avtale mellom fagforening og arbeidsgivere om lønn og arbeidsvilkår.",
+      "kriseforlik": "Avtalen mellom Arbeiderpartiet og Bondepartiet i 1935 om tiltak mot krisa.",
+      "Hovedavtalen": "Avtalen fra 1935 mellom LO og arbeidsgiverforeningen om hvordan partene skal forhandle og løse konflikter."
+    },
+    noder: {
+      nyheten: {
+        tekst: [
+          "En kveld i slutten av oktober kommer far hjem med avisa. «Børsen i New York har krakket», sier han. «Rike folk har mistet alt på én dag.» Han ler litt. «Men Amerika er langt unna.»",
+          "Du har gått ut folkeskolen og må bestemme deg: Skal du begynne på [[framhaldsskole]]n, eller ta jobb som visergutt på lageret til Hydro? Det er god lønn for en gutt."
+        ],
+        lett: [
+          "Far kommer hjem med avisa: «Børsen i New York har krakket.» Han tror ikke det angår dem.",
+          "Du må velge: gå mer på skole eller ta jobb på lageret?"
+        ],
+        valg: [
+          { t: "Ta jobben – familien trenger pengene.", til: "jobben" },
+          { t: "Gå på skolen – du vil lære mer.", til: "skolen" }
+        ]
+      },
+      jobben: {
+        tekst: [
+          "Du løper med beskjeder og fyller ut fraktpapirer. Men utover i 1930 kommer det færre skip. Ingen i Europa og Amerika har råd til å kjøpe så mye. Et halvt år senere får du beskjed: «Vi trenger deg ikke lenger.»",
+          "Du er [[arbeidsledig]] – 16 år gammel."
+        ],
+        lett: [
+          "Du får jobb på lageret. Men det kommer færre skip.",
+          "Etter et halvt år mister du jobben."
+        ],
+        kilde: { tittel: "Fakta: krisa kommer til Norge", tekst: "[[børskrakk]]et i New York i oktober 1929 utløste en verdensomspennende krise. Handelen mellom landene falt, fabrikker stengte, og arbeidsledigheten steg. I Norge var opptil en tredjedel av de fagorganiserte arbeiderne uten arbeid på det verste tidlig i 1930-årene. Mange bønder mistet gården på tvangsauksjon fordi de ikke klarte å betale gjelda." },
+        valg: [{ t: "Gå hjem og fortelle det til far.", til: "lockouten" }]
+      },
+      skolen: {
+        tekst: [
+          "Du liker skolen, særlig regning og geografi. Men en dag i 1930 sitter far på kjøkkenet midt på dagen. Han er permittert. Mor tar på seg mer vask, og maten blir mer grøt og mindre kjøtt.",
+          "En kveld hører du foreldrene dine krangle om husleia. Neste morgen pakker du skolesekken for siste gang."
+        ],
+        lett: [
+          "Du liker skolen. Men far mister jobben.",
+          "Familien har ikke nok penger. Du må slutte på skolen."
+        ],
+        valg: [{ t: "Prøve å hjelpe familien.", til: "lockouten" }]
+      },
+      lockouten: {
+        tekst: [
+          "Våren 1931 blir det enda verre. Arbeidsgiverne vil sette ned lønningene med 15 prosent, og fagforeningene nekter. Da stenger arbeidsgiverne fabrikkene. Det er [[lockout]]. Også far og de andre sjauerne på Menstad står uten arbeid.",
+          "Men Hydro vil likevel få lastet skipene. De henter inn «kontraktarbeidere» utenfra – folk som ikke er med i fagforeningen. Sjauerne kaller dem [[streikebryter]]e.",
+          "En dag kommer en formann bort til deg på gata. «Du er sterk, gutt. Vil du tjene penger? Vi trenger folk på kaia.»"
+        ],
+        lett: [
+          "I 1931 stenger arbeidsgiverne fabrikkene. Far kan ikke jobbe.",
+          "Hydro henter andre arbeidere til kaia. Sjauerne kaller dem streikebrytere.",
+          "En formann spør deg: «Vil du jobbe på kaia?»"
+        ],
+        kilde: { tittel: "Fakta: storlockouten 1931", tekst: "9. april 1931 startet en [[lockout]] i industrien som spredte seg til om lag 86 000 arbeidere og varte i et halvt år. Arbeidsgiverne ville sette ned lønningene med 15 prosent. Det var den største arbeidskonflikten i Norge i mellomkrigstiden." },
+        valg: [
+          { t: "Si ja – familien har ikke penger til mat.", til: "kaia" },
+          { t: "Si nei og bli med far i demonstrasjonen.", til: "toget" }
+        ]
+      },
+      kaia: {
+        tekst: [
+          "Du får en lapp med navnet ditt og stiller deg i rekka av kontraktarbeidere. Politifolk står vakt rundt dere. Om kvelden snakker ikke far til deg. Naboens sønn spytter etter deg på gata: «Streikebryter!»",
+          "8. juni 1931 hører dere lyden av mange føtter på veien. Et tog med tusenvis av arbeidere marsjerer mot kaia med faner – og der, blant dem, ser du far."
+        ],
+        lett: [
+          "Du jobber på kaia. Politiet passer på dere. Far vil ikke snakke med deg.",
+          "8. juni kommer tusenvis av arbeidere marsjerende mot kaia. Far er med."
+        ],
+        valg: [
+          { t: "Kaste fra deg lappen og gå over til far.", til: "slaget" },
+          { t: "Løpe vekk fra kaia og ikke komme tilbake.", til: "slutt-flukt" }
+        ]
+      },
+      toget: {
+        tekst: [
+          "8. juni 1931 marsjerer dere fra Skien mot Menstad – rundt 2000 mennesker med faner og sanger. Ved kaia står om lag hundre politifolk med køller for å beskytte kontraktarbeiderne.",
+          "Noen foran i toget begynner å skubbe. Så går det fort: Køller, stein, skrik. Du ser en ung politimann falle og bli liggende."
+        ],
+        lett: [
+          "Rundt 2000 arbeidere marsjerer mot kaia. Hundre politifolk står der.",
+          "Det blir slåsskamp. En ung politimann faller."
+        ],
+        valg: [{ t: "Det går for fort til å tenke …", til: "slaget" }]
+      },
+      slaget: {
+        tekst: [
+          "Rundt deg er det kaos. En stein ligger ved foten din. Like ved ligger den unge politimannen og holder seg for ansiktet. Han er ikke mye eldre enn deg.",
+          "Far roper navnet ditt et sted bak deg."
+        ],
+        lett: [
+          "Det er kaos. Ved foten din ligger en stein.",
+          "Den skadde politimannen ligger like ved. Far roper på deg."
+        ],
+        kilde: { tittel: "Fakta: Menstadslaget", tekst: "8. juni 1931 marsjerte rundt 2000 arbeidere til Norsk Hydros kai på Menstad i Skien. Der stod om lag 100 politifolk for å beskytte kontraktarbeiderne. Det ble slåsskamp, og tre politimenn ble alvorlig skadd. Regjeringen sendte soldater fra Oslo og fire marinefartøyer. Forsvarsminister Vidkun Quisling fikk mye av skylden fra venstresiden, men avgjørelsene ble tatt av statsministeren og justisministeren. 28 personer ble tiltalt, og 20 fikk fengselsstraff." },
+        valg: [
+          { t: "Plukke opp steinen og kaste.", til: "slutt-dom" },
+          { t: "Hjelpe den skadde politimannen bort fra trengselen.", til: "forliket" }
+        ]
+      },
+      forliket: {
+        tekst: [
+          "Du drar politimannen inn bak et lagerskur. Han ser på deg med blod i øyenbrynet. «Takk», hvisker han. Om kvelden kommer soldatene. Neste dag skriver avisene om «opprør» – eller om «arbeidere som forsvarte seg», alt etter hvilken avis du leser.",
+          "Om høsten blir konflikten løst. Lønningene går ned, men mindre enn arbeidsgiverne ville. Årene som følger, er fortsatt harde – men noe er i ferd med å endre seg."
+        ],
+        lett: [
+          "Du hjelper politimannen. «Takk», sier han.",
+          "Om høsten blir konflikten løst. Det er fortsatt harde tider, men noe endrer seg."
+        ],
+        valg: [{ t: "Gå fram til 1935.", til: "slutt-1935" }]
+      },
+      "slutt-1935": {
+        slutt: "Krisa snur",
+        tekst: [
+          "I 1935 inngår Arbeiderpartiet og Bondepartiet et [[kriseforlik]]: Staten skal bruke penger på arbeid til folk, og bøndene skal få bedre priser. Johan Nygaardsvold blir statsminister. Samme år blir LO og arbeidsgiverne enige om [[Hovedavtalen]] – reglene for hvordan de skal forhandle i stedet for å slåss.",
+          "Du får jobb på et veianlegg som staten betaler for. Far får jobben tilbake på kaia. En søndag står dere sammen og ser på elva. «Vi trengte ikke stein», sier far. «Vi trengte avtaler.»",
+          "**Slik gikk det:** Hovedavtalen kalles ofte «arbeidslivets grunnlov». Samarbeidet mellom fagforeninger, arbeidsgivere og staten – trepartssamarbeidet – ble en viktig del av den norske modellen etter krigen."
+        ],
+        lett: [
+          "I 1935 blir partiene og partene i arbeidslivet enige om avtaler mot krisa.",
+          "Du får jobb på et veianlegg. Far får jobben tilbake. «Vi trengte avtaler», sier han.",
+          "**Slik gikk det:** Hovedavtalen fra 1935 kalles «arbeidslivets grunnlov»."
+        ]
+      },
+      "slutt-dom": {
+        slutt: "Steinen",
+        tekst: [
+          "Steinen treffer en politimann i skulderen. To dager senere står lensmannen på døra. Du er en av de 28 som blir tiltalt, og du får tre måneders fengsel.",
+          "I fengselet deler du celle med en eldre sjauer som har vært med i fagforeningen i tretti år. «Sinne er lett», sier han. «Organisering er vanskelig. Det er det som virker.» Da du kommer ut, melder du deg inn i fagforeningen og blir etter hvert tillitsvalgt.",
+          "**Slik gikk det:** Menstadslaget ble et symbol – for noen på arbeidernes kamp, for andre på uro og vold. Etter krisa valgte arbeiderbevegelsen forhandlinger og avtaler i stedet for konfrontasjon."
+        ],
+        lett: [
+          "Du kaster steinen. Du blir dømt til tre måneder i fengsel.",
+          "I fengselet lærer du at organisering virker bedre enn sinne. Senere blir du tillitsvalgt.",
+          "**Slik gikk det:** Etter krisa valgte arbeiderbevegelsen forhandlinger i stedet for kamp."
+        ]
+      },
+      "slutt-flukt": {
+        slutt: "Langt fra Menstad",
+        tekst: [
+          "Du løper hele veien til jernbanestasjonen og tar første tog til Oslo. Der får du jobb som bud for en kjøpmann. Du skriver ikke hjem på lenge.",
+          "Fire år senere leser du om [[kriseforlik]]et og [[Hovedavtalen]] i avisa. Du skriver et brev til far. Svaret kommer etter to uker: «Du var 16 og sulten. Kom hjem til jul.»",
+          "**Tenk over:** I krisetider ble mange tvunget til å velge mellom sin egen familie og fellesskapet. Var Arne en svikter – eller et offer for krisa?"
+        ],
+        lett: [
+          "Du rømmer til Oslo og får jobb der. Du skriver ikke hjem.",
+          "Fire år senere skriver du til far. Han svarer: «Kom hjem til jul.»",
+          "**Tenk over:** Var Arne en svikter – eller et offer for krisa?"
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Hvordan kunne et børskrakk i New York føre til at en sjauer i Skien mistet jobben?",
+        "Hvorfor var det så sterke følelser mot «streikebrytere»? Kan du forstå dem som tok slike jobber?",
+        "Avisene skrev svært ulikt om Menstadslaget. Hvorfor, og hva sier det om kildene fra denne tiden?",
+        "Hvorfor kalles Hovedavtalen fra 1935 «arbeidslivets grunnlov»?"
+      ],
+      skriv: "Skriv to korte avisartikler om Menstadslaget: én i en arbeideravis og én i en borgerlig avis.",
+      ekte: [
+        [true, "Børskrakket i oktober 1929, arbeidsledigheten og tvangsauksjonene i Norge."],
+        [true, "Storlockouten 1931 og Menstadslaget 8. juni 1931 med rundt 2000 demonstranter og om lag 100 politifolk."],
+        [true, "Kriseforliket, Nygaardsvold-regjeringen og Hovedavtalen i 1935."],
+        [false, "Arne, faren hans, formannen og den unge politimannen er oppdiktet."]
+      ]
+    }
   }
 ];

@@ -539,5 +539,81 @@ LV.escape = [
       "Stemmeretten i 1814 og jødeparagrafen (opphevet 1851).",
       "Carsten Anker eide Eidsvollsbygningen. Skrivergutten og gåtene er oppdiktet."
     ]
+  },
+  {
+    id: "lovfabrikken", sprak: "nb", ikon: "🏛️", farger: ["#5a1e2a", "#e8d5a3"], tema: "sf8-demokratiet-i-norge", trinn: 8,
+    tittel: "Lovfabrikken", sted: "Et komitérom på Stortinget",
+    kort: "Klassen er på besøk på Stortinget, og du blir låst inne i et komitérom med et viktig lovforslag. Kommer du deg ut før voteringen?",
+    intro: "Klassen er på omvisning på Stortinget. Du blir hengende etter i en lang gang og går inn i et tomt komitérom for å se på de gamle maleriene. Døra går i lås bak deg! På bordet ligger en mappe merket «Lovforslag – til votering kl. 14». En budbærer har festet en lapp på døra: «Rommet åpnes bare for den som forstår hvordan demokratiet fungerer.» Fem låser står mellom deg og friheten – og klokka går.",
+    laser: [
+      { tittel: "Lås 1: Lovens vei", type: "rekke",
+        tekst: ["I mappen ligger seks ark som har falt ut av rekkefølgen. Hvert ark beskriver et steg på veien fra idé til lov:", "> Kongen i statsråd sanksjonerer loven (skriver under), og den kunngjøres.\n> En komité på Stortinget behandler forslaget og skriver en innstilling.\n> Et departement lager et forslag til ny lov.\n> Stortinget stemmer over loven i salen – to ganger.\n> Forslaget sendes på høring, så organisasjoner og andre kan si sin mening.\n> Regjeringen legger fram forslaget for Stortinget (en proposisjon).", "Skuffen åpnes når arkene ligger riktig."],
+        oppgave: "Sett stegene i riktig rekkefølge.",
+        rekke: ["Et departement lager et lovforslag", "Forslaget sendes på høring", "Regjeringen legger fram en proposisjon for Stortinget", "En komité behandler forslaget", "Stortinget stemmer over loven", "Kongen i statsråd sanksjonerer loven"],
+        hint: "Loven begynner hos regjeringen (departementet) og ender hos kongen i statsråd. Stortinget er i midten.", forklaring: "Slik blir de fleste lover til. Også stortingsrepresentantene selv kan foreslå nye lover (representantforslag), men da går forslaget rett til en komité." },
+      { tittel: "Lås 2: Salen", type: "kode",
+        tekst: ["I skuffen ligger et kart over stortingssalen med en plass for hver representant. Under kartet står det:", "> Stortinget har 169 representanter fra 19 valgdistrikter. De velges for fire år om gangen. Representantene sitter etter hvilket fylke de kommer fra – ikke etter parti.", "Kodelåsen på skapet har tre hjul."],
+        oppgave: "Hva er koden?", svar: ["169"], hint: "Hvor mange representanter har Stortinget?", forklaring: "169 representanter velges ved stortingsvalg hvert fjerde år. Antallet bestemmes i Grunnloven." },
+      { tittel: "Lås 3: Hvem bestemmer hva?", type: "par",
+        tekst: ["I skapet henger en plakat for skoleklasser:", "> **Kommunen** har ansvar for det som er nærmest deg: barnehage, grunnskole og sykehjem.\n> **Fylkeskommunen** har ansvar for videregående skole, fylkesveier og mye av kollektivtrafikken.\n> **Staten** har ansvar for sykehus, politi og forsvar.\n> **Stortinget** vedtar lovene og statsbudsjettet."],
+        oppgave: "Koble hver oppgave til den som har ansvaret.",
+        par: [["Barnehage og grunnskole", "Kommunen"], ["Videregående skole og fylkesveier", "Fylkeskommunen"], ["Sykehus, politi og forsvar", "Staten"], ["Lover og statsbudsjett", "Stortinget"]],
+        hint: "Les plakaten linje for linje.", forklaring: "Norge har tre forvaltningsnivåer: stat, fylkeskommune og kommune. Ungdomsskolen din drives av kommunen, mens videregående drives av fylkeskommunen." },
+      { tittel: "Lås 4: Stemmeretten", type: "valg",
+        tekst: ["På innsiden av skapdøra er det klistret opp et utdrag fra valgloven:", "> Stemmerett ved stortingsvalg har norske statsborgere som fyller 18 år senest i valgåret, og som er eller har vært registrert som bosatt i Norge.", "Neste dør har fire knapper."],
+        oppgave: "Hvem kan stemme ved stortingsvalg?",
+        valg: ["Norske statsborgere som fyller 18 år senest i valgåret", "Alle som bor i Norge og er over 16 år", "Alle norske statsborgere over 21 år", "Bare de som er medlem av et parti"], riktig: 0,
+        hint: "Les utdraget fra valgloven nøye.", forklaring: "Ved kommunevalg kan også utenlandske statsborgere som har bodd i Norge i tre år, stemme. Det har vært forsøk med stemmerett for 16-åringer ved kommunevalg." },
+      { tittel: "Lås 5: Faktasjekken", type: "feil",
+        tekst: ["Til slutt finner du talen som en ung politiker skal holde i salen. Men på arket ved siden av har noen skrevet fem påstander om demokratiet – og én av dem er feil. Før du leser dem, ser du på en plakat på veggen:", "> Maktfordeling: Stortinget vedtar lovene. Regjeringen styrer landet etter lovene Stortinget har vedtatt. Domstolene dømmer etter lovene – og kan prøve om en lov strider mot Grunnloven."],
+        oppgave: "Hvilken påstand er feil?",
+        setninger: ["Det er stortingsvalg hvert fjerde år.", "Stortinget vedtar statsbudsjettet.", "Regjeringen kan vedta nye lover uten Stortinget.", "Domstolene kan prøve om en lov er i strid med Grunnloven.", "Stortinget har 169 representanter."], riktig: 2,
+        hint: "Hvem er det som vedtar lovene ifølge plakaten?", forklaring: "Det er Stortinget som vedtar lovene. Regjeringen kan foreslå lover og lage forskrifter innenfor lovene, men ikke vedta nye lover alene. Slik hindrer maktfordelingen at noen får for mye makt." }
+    ],
+    slutt: "Døra glir opp. Du løper ned trappa og kommer inn på galleriet akkurat idet presidenten slår med klubba: «Forslaget er enstemmig vedtatt.» Læreren ser på deg og hever et øyenbryn. «Hvor har du vært?» – «I lovfabrikken», svarer du.",
+    kontroller: [
+      "169 representanter, 19 valgdistrikter, valg hvert fjerde år.",
+      "Lovens vei: departement – høring – proposisjon – komité – to behandlinger i Stortinget – sanksjon i statsråd.",
+      "Fordeling av oppgaver mellom stat, fylkeskommune og kommune er forenklet.",
+      "Komitérommet, budbæreren og talen er oppdiktet."
+    ]
+  },
+  {
+    id: "klimalaboratoriet", sprak: "nb", ikon: "🧊", farger: ["#0b3954", "#bfd7ea"], tema: "sf10-klimaendringer", trinn: 10,
+    tittel: "Klimalaboratoriet", sted: "En forskningsstasjon på Svalbard",
+    kort: "Du er på utveksling på en forskningsstasjon på Svalbard. Under en snøstorm blir du låst inne i laboratoriet – og bare klimakunnskap kan låse deg ut.",
+    intro: "Du er med på et ungdomsprogram ved en forskningsstasjon på Svalbard. Ute raser en snøstorm, og alle forskerne er i messa. Du går inn i laboratoriet for å se på iskjernene – og døra smeller igjen. Strømmen går, og nødlyset slår seg på. Forskeren Ingrid har sikret laboratoriet med fem låser. På en tavle har hun skrevet: «Fakta, ikke synsing. Da kommer du ut.»",
+    laser: [
+      { tittel: "Lås 1: Drivhuseffekten", type: "rekke",
+        tekst: ["På tavla har Ingrid tegnet drivhuseffekten. Men noen har viska ut pilene, og forklaringene ligger i uorden:", "> Drivhusgasser i lufta fanger noe av varmen og sender den tilbake.\n> Sola sender stråling mot jorda.\n> Lufta nær bakken blir varmere.\n> Jordoverflaten blir varmet opp.\n> Jorda sender varme ut igjen som infrarød stråling.", "Uten drivhuseffekten ville det vært rundt 18 minusgrader i snitt på jorda."],
+        oppgave: "Sett forklaringene i riktig rekkefølge.",
+        rekke: ["Sola sender stråling mot jorda", "Jordoverflaten blir varmet opp", "Jorda sender varme ut igjen som infrarød stråling", "Drivhusgasser fanger noe av varmen og sender den tilbake", "Lufta nær bakken blir varmere"],
+        hint: "Begynn med sola og slutt med temperaturen nær bakken.", forklaring: "Den naturlige drivhuseffekten gjør jorda levelig. Problemet er at mennesker slipper ut så mye drivhusgasser at effekten blir sterkere – og jorda blir varmere." },
+      { tittel: "Lås 2: Kurven", type: "kode",
+        tekst: ["På veggen henger en graf over CO₂-innholdet i lufta. Ved siden av står det:", "> Før industrialiseringen, rundt år 1750: omtrent 280 ppm (deler per million).\n> I 2024: over 420 ppm.\n> CO₂-innholdet er nå det høyeste på minst 800 000 år – det viser luftbobler i iskjerner fra Antarktis.", "Tallåsen har tre hjul. Lappen sier: *Hvor mye har det økt? Bruk tallene på grafen.*"],
+        oppgave: "Hvor mange ppm har CO₂-innholdet økt med fra 1750 til 2024 (bruk tallene 280 og 420)?", svar: ["140", "140 ppm"], hint: "Trekk det gamle tallet fra det nye: 420 − 280.", forklaring: "420 − 280 = 140 ppm, en økning på 50 prosent. Det meste av økningen har skjedd de siste 70 årene, og den skyldes særlig brenning av kull, olje og gass." },
+      { tittel: "Lås 3: Gassene", type: "par",
+        tekst: ["I en skuff ligger fem prøveglass med etiketter. På innsiden av lokket står Ingrids notater:", "> **Karbondioksid (CO₂):** kommer mest fra brenning av kull, olje og gass – og fra hogst av skog.\n> **Metan:** kommer fra husdyr som kuer, risåkre og søppelfyllinger.\n> **Lystgass:** kommer særlig fra kunstgjødsel i jordbruket.\n> **Vanndamp:** fordamper fra havet – og det blir mer av den når lufta blir varmere."],
+        oppgave: "Koble hver gass til hvor den kommer fra.",
+        par: [["Karbondioksid (CO₂)", "Brenning av kull, olje og gass"], ["Metan", "Husdyr, risåkre og søppelfyllinger"], ["Lystgass", "Kunstgjødsel i jordbruket"], ["Vanndamp", "Fordamping fra havet"]],
+        hint: "Les notatene i lokket én etter én.", forklaring: "CO₂ står for den største delen av den menneskeskapte oppvarmingen fordi vi slipper ut så mye og den blir lenge i lufta. Metan er en sterkere drivhusgass, men forsvinner raskere." },
+      { tittel: "Lås 4: Avtalen", type: "valg",
+        tekst: ["På skrivebordet ligger et sammendrag av Parisavtalen fra 2015:", "> Nesten alle land i verden er med. Målet er å holde den globale oppvarmingen godt under 2 grader sammenlignet med førindustriell tid – og å arbeide for å begrense den til 1,5 grader. Hvert land lager sine egne planer for å kutte utslipp, og planene skal skjerpes hvert femte år.", "Ingrid har notert i margen: *I dag er jorda allerede rundt 1,2–1,3 grader varmere enn før industrialiseringen.*"],
+        oppgave: "Hva er hovedmålet i Parisavtalen?",
+        valg: ["Å holde oppvarmingen godt under 2 grader, og helst begrense den til 1,5 grader", "Å stoppe all bruk av olje innen 2025", "At bare de rike landene skal kutte utslipp", "Å senke temperaturen med 2 grader"], riktig: 0,
+        hint: "Les den andre setningen i sammendraget.", forklaring: "Parisavtalen ble vedtatt i desember 2015. Forskjellen mellom 1,5 og 2 grader betyr mye: blant annet for havnivået, korallrevene og hvor ofte det blir ekstremvær." },
+      { tittel: "Lås 5: Myten", type: "feil",
+        tekst: ["Ved utgangsdøra henger en lapp fra en besøkende som har skrevet fem påstander. Ingrid har skrevet under: «Én av disse er en myte. Finn den.» Ved siden av henger en rapport fra FNs klimapanel (IPCC):", "> Det er entydig at menneskelig påvirkning har varmet opp atmosfæren, havet og landjorda. Havnivået stiger, isen i Arktis minker, og ekstremvær blir hyppigere. Klimaet har endret seg også før, men da gikk endringene langt saktere."],
+        oppgave: "Hvilken påstand er en myte?",
+        setninger: ["Isen i Arktis har blitt mindre de siste tiårene.", "Havnivået stiger.", "Klimaet har alltid endret seg, så dagens oppvarming er helt naturlig.", "Mennesker har økt CO₂-innholdet i lufta.", "FNs klimapanel samler og vurderer forskning om klima."], riktig: 2,
+        hint: "Les den siste setningen i rapporten fra klimapanelet.", forklaring: "Det stemmer at klimaet har endret seg før – men dagens oppvarming skjer mye raskere, og forskerne er entydige på at den skyldes mennesker. «Klimaet har alltid endret seg» er derfor et halvsant argument som brukes for å så tvil." }
+    ],
+    slutt: "Den siste låsen klikker, og strømmen kommer tilbake. Ingrid står i døra med en kopp kakao. «Du fant ut av det», sier hun. «Fakta, ikke synsing.» Gjennom vinduet ser du at stormen har lagt seg over isbreen – en isbre som har trukket seg flere hundre meter tilbake de siste tiårene.",
+    kontroller: [
+      "CO₂: omtrent 280 ppm rundt 1750, over 420 ppm i 2024.",
+      "Oppvarming på rundt 1,2–1,3 grader sammenlignet med førindustriell tid (sjekk gjerne de nyeste tallene).",
+      "Parisavtalen (desember 2015): godt under 2 grader, helst 1,5 grader.",
+      "Forskningsstasjonen og Ingrid er oppdiktet."
+    ]
   }
 ];
