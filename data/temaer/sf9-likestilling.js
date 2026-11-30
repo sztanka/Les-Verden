@@ -1,5 +1,5 @@
 /* Tema: Likestilling – fra stemmerett til i dag (samfunnsfag – samfunnskunnskap, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {

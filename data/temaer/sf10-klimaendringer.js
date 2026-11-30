@@ -1,5 +1,5 @@
 /* Tema: Klimaendringer (samfunnsfag – geografi, 10. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {
@@ -147,7 +147,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-internasjonalt-samarbeid", "sf9-industrialiseringen", "sf10-demokrati-diktatur", "en10-indigenous-peoples"],
+  kobletTil: ["sf10-internasjonalt-samarbeid", "sf8-industrielle-revolusjonen", "sf10-demokrati-diktatur", "en10-indigenous-peoples"],
 
   kilder: [
     { tittel: "Miljødirektoratet: Miljøstatus – klima", url: "https://miljostatus.miljodirektoratet.no/tema/klima/" },

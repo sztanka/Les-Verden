@@ -1,5 +1,5 @@
 /* Tema: Rasisme og diskriminering (samfunnsfag – samfunnskunnskap, 10. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Gjerningspersonene i drapet på Benjamin Hermansen navngis ikke. */
 
 window.LV = window.LV || {};

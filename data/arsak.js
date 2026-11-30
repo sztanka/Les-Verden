@@ -5,7 +5,7 @@
    ========================================================= */
 window.LV = window.LV || {};
 LV.arsakskjeder = [
-  { id: "industri", tema: "sf9-industrialiseringen", fag: "samfunnsfag", trinn: 9, tittel: "Fra kull til klimakrise", ledd: [
+  { id: "industri", tema: "sf8-industrielle-revolusjonen", fag: "samfunnsfag", trinn: 9, tittel: "Fra kull til klimakrise", ledd: [
     "Storbritannia har mye kull og jern og mange rike kjøpmenn",
     "Dampmaskinen blir forbedret, og fabrikker bygges",
     "Folk flytter fra landet til byene for å få arbeid",

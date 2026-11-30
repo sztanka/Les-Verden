@@ -1,5 +1,5 @@
 /* Tema: Den russiske revolusjonen (samfunnsfag – historie, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {
@@ -172,7 +172,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-forste-verdenskrig", "sf9-industrialiseringen", "sf10-mellomkrigstiden", "sf10-kalde-krigen", "sf10-demokrati-diktatur"],
+  kobletTil: ["sf9-forste-verdenskrig", "sf8-industrielle-revolusjonen", "sf10-mellomkrigstiden", "sf10-kalde-krigen", "sf10-demokrati-diktatur"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «den russiske revolusjonen»", url: "https://snl.no/.search?query=den+russiske+revolusjonen" },

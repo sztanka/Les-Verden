@@ -43,7 +43,7 @@ LV.hverdagsbilder = [
       "The building is called the Crystal Palace, and it stands in Hyde Park. It is the first world’s fair in history."
     ],
     forklaring: "The Great Exhibition in London in 1851 showed off the power of industrial Britain and its Empire. Over six million visits were made in less than six months." },
-  { id: "hovedbanen-1854", ar: 1854, tema: "sf9-industrialiseringen", sprak: "nb", trinn: 9, tittel: "Det første toget",
+  { id: "hovedbanen-1854", ar: 1854, tema: "sf8-industrielle-revolusjonen", sprak: "nb", trinn: 9, tittel: "Det første toget",
     ledetrader: [
       "Folk har gått i timevis for å se det. Noen er redde, andre ler. En gammel mann sier at det er djevelens verk å reise så fort.",
       "Damplokomotivet er bygd i England, og de fleste arbeiderne som har lagt sporene, er norske anleggsarbeidere – rallare. Turen som før tok en hel dag med hest og vogn, tar nå rundt to timer.",

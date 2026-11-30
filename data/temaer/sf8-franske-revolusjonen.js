@@ -1,5 +1,5 @@
 /* Tema: Den franske revolusjonen (samfunnsfag – historie, 8. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Utvidet november 2026 på tre nivåer (lett / vanlig / utfordring). Avsluttes med Robespierres fall – fortsettelsen er i sf8-napoleon.
    Faktagrunnlag: Store norske leksikon (begrenset gjenbruk – kun brukt som faktagrunnlag, all tekst er skrevet med egne ord). */
 

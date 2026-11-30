@@ -1,5 +1,5 @@
 /* Tema: Utdanning og yrkesvalg (samfunnsfag, 10. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    NB: Tall og regler for inntak og utdanningsprogram endrer seg. Se kontroller. */
 
 window.LV = window.LV || {};

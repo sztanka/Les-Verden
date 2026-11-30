@@ -7,7 +7,7 @@
 window.LV = window.LV || {};
 window.LV.perspektiv = [
   {
-    id: "fabrikken", ikon: "🏭", sp: "nb", trinn: 9, tema: "sf9-industrialiseringen",
+    id: "fabrikken", ikon: "🏭", sp: "nb", trinn: 9, tema: "sf8-industrielle-revolusjonen",
     tittel: "En ny fabrikk i byen", tid: "England, 1830-årene",
     bakgrunn: "En ny bomullsspinneri åpner i en by i Nord-England. Maskinene drives av en dampmaskin, og fabrikken trenger hundrevis av arbeidere – også barn. Byen vokser raskt, og folk flytter inn fra landsbygda. I 1833 vedtar parlamentet en lov om barnearbeid i tekstilfabrikker, og inspektører skal sjekke at den blir fulgt.",
     format: "Skriv en dagbokside fra kvelden etter en vanlig arbeidsdag.",

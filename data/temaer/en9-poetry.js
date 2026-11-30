@@ -1,5 +1,5 @@
 /* Tema: Poetry (engelsk, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Dikt skrives som { dikt: "linje 1\nlinje 2\n\nny strofe", kilde: "..." }.
    Merk: Bare dikt som er falt i det fri (utgitt før 1929, forfatteren død
    for over 70 år siden), skal siteres her. */

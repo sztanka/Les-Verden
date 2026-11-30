@@ -1,5 +1,5 @@
 /* Tema: 9/11 and the War on Terror (engelsk, 10. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {

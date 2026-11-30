@@ -80,7 +80,7 @@ LV.kompetansemal = {
     "sf8-rettsstaten": ["s18", "s19"],
     "sf8-kildekritikk": ["s2", "s1", "s14"],
     // Samfunnsfag 9. trinn
-    "sf9-industrialiseringen": ["s4", "s6", "s5"],
+    "sf8-industrielle-revolusjonen": ["s4", "s6", "s5"],
     "sf9-arbeiderbevegelsen": ["s5", "s12", "s19"],
     "sf9-utvandringen": ["s6", "s5"],
     "sf9-kolonialisme": ["s7", "s3", "s9"],

@@ -58,7 +58,7 @@ LV.hverdagsbilder.forEach(b => legg(b.tema, "ov", "tidsreise.html?modus=hverdag&
 LV.domstol.saker.forEach(x => legg(x.tema, "tenk", "domstol.html?sak=" + enc(x.id), "🏛️", "Menneskerettighetsdomstolen: " + x.tittel + " (" + x.artikkel.nr.replace(/ sammen.*/, "") + ")", "Rollespill"));
 legg("sf10-fn-menneskerettigheter", "tenk", "domstol.html", "🏛️", "Menneskerettighetsdomstolen – seks saker", "Rollespill");
 ["sf10-klimaendringer", "sf10-internasjonalt-samarbeid"].forEach(t => legg(t, "tenk", "klima.html", "🌍", "Klimatoppmøtet", "Rollespill med klimamodell"));
-["sf9-industrialiseringen", "sf9-arbeiderbevegelsen", "sf8-befolkning-urbanisering"].forEach(t => legg(t, "tenk", "byen.html", "🏭", "Byen vokser 1840–1910", "Simulering"));
+["sf8-industrielle-revolusjonen", "sf9-arbeiderbevegelsen", "sf8-befolkning-urbanisering"].forEach(t => legg(t, "tenk", "byen.html", "🏭", "Byen vokser 1840–1910", "Simulering"));
 // Idiomdetektiven: idiomer med temakobling
 { const per = {}; LV.idiomer.filter(x => x.tema).forEach(x => (per[x.tema] = per[x.tema] || []).push(x.i));
   Object.entries(per).forEach(([t, l]) => legg(t, "les", "idiomer.html#i-" + l[0].toLowerCase().replace(/[’']/g, "").replace(/[^a-z]+/g, "-").replace(/^-|-$/g, ""), "🕵️", "Idiom: " + l.map(o => "«" + o + "»").join(", "), "Idiomdetektiven")); }

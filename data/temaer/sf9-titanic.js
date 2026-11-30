@@ -1,5 +1,5 @@
 /* Tema: Titanic – et samfunn i miniatyr (samfunnsfag – historie, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Laget november 2026: kortere tema med 8 avsnitt på tre nivåer (lett / vanlig / utfordring).
    Overgangen fra 1800- til 1900-tallet med Titanic som midtpunkt: modernisering, industrialisering og klasseskiller.
    Faktagrunnlag: Store norske leksikon (Titanic: fri gjenbruk; Titanic (film): begrenset gjenbruk – kun brukt som faktagrunnlag). */
@@ -270,7 +270,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-industrialiseringen", "sf9-utvandringen", "sf9-arbeiderbevegelsen", "sf9-fattigdom-ulikhet", "sf9-forste-verdenskrig", "en9-victorian-era"],
+  kobletTil: ["sf8-industrielle-revolusjonen", "sf9-utvandringen", "sf9-arbeiderbevegelsen", "sf9-fattigdom-ulikhet", "sf9-forste-verdenskrig", "en9-victorian-era"],
 
   kilder: [
     { tittel: "Store norske leksikon: Titanic", url: "https://snl.no/Titanic" },

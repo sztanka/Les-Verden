@@ -1,5 +1,5 @@
 /* Tema: Ekstremisme og terror (samfunnsfag, 10. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    NB: Temaet kan være sterkt for noen elever. Gjerningspersonen bak 22. juli
    blir med vilje ikke navngitt – fokus er på ofrene, demokratiet og forebygging. */
 

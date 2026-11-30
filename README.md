@@ -164,7 +164,7 @@ Kryss av når et tema er ferdig.
 ## Legge til et nytt tema
 
 1. **Kopier en eksisterende temafil** i `data/temaer/`, for eksempel
-   `sf9-industrialiseringen.js`, og gi kopien et nytt navn, for eksempel
+   `sf8-industrielle-revolusjonen.js`, og gi kopien et nytt navn, for eksempel
    `sf10-andre-verdenskrig.js`.
    Navnet bør starte med fag og trinn: `sf` = samfunnsfag, `en` = engelsk.
 
@@ -608,7 +608,7 @@ Et nytt land: Lag `data/land/<id>.js` etter mønster av de andre, legg landet in
 ### Versjonsnummer (når endringer ikke vises)
 
 Alle `.html`-filene henter CSS og JavaScript med et versjonsnummer, for eksempel
-`assets/stil.css?v=20261130k`. Det samme nummeret står i `LV.versjon` øverst i
+`assets/stil.css?v=20261130l`. Det samme nummeret står i `LV.versjon` øverst i
 `assets/felles.js`. Når nummeret endres, henter nettleseren nye filer i stedet for gamle
 kopier. Hvis du selv endrer CSS eller JavaScript og ikke ser endringen, kan du trykke
 **Ctrl + F5** (Windows) eller **Cmd + Shift + R** (Mac), eller endre versjonsnummeret.
@@ -648,7 +648,7 @@ Du kan bytte dem ut med ekte bilder:
 1. Finn et bilde som er fritt å bruke, for eksempel på
    [Wikimedia Commons](https://commons.wikimedia.org) (se etter «Public domain»
    eller «CC BY») eller hos [Nasjonalbiblioteket](https://www.nb.no).
-2. Last ned bildet, gi det et enkelt navn (for eksempel `sf9-industrialiseringen.jpg`)
+2. Last ned bildet, gi det et enkelt navn (for eksempel `sf8-industrielle-revolusjonen.jpg`)
    og legg det i `assets/bilder/`. Bredde rundt 800 piksler holder, og det gjør siden rask.
 3. Endre `bilde`, `bildeAlt` og `kreditt` for temaet i `data/temaer/oversikt.js`.
 

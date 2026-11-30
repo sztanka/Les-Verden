@@ -1,5 +1,5 @@
 /* Tema: Reading Wonder (engelsk, 8. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Merk: Romanen er opphavsrettslig beskyttet. Siden inneholder bare egne
    sammendrag og forklaringer – ingen sitater fra boka. */
 

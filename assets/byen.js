@@ -100,7 +100,7 @@
     // Logg over tidligere runder, med begrunnelsene
     if (n) html += '<section class="kl-del"><h2>Vedtakene deres</h2><ol class="by-logg">' + valg.map((v, i) => { const r = B().runder[i]; return "<li><strong>" + r.aar + ": " + esc(r.tittel) + "</strong> – " + (v.length ? v.map(id => esc(r.valg.find(x => x.id === id).tittel)).join(" og ") : "ingen tiltak") +
       ('<label class="skjult-visuelt" for="by-b' + i + '">Begrunnelse ' + r.aar + '</label><textarea id="by-b' + i + '" rows="2" placeholder="Begrunnelse"></textarea>') + "</li>"; }).join("") + "</ol></section>";
-    html += '<p class="fo-merk">Se også: <a href="tema.html?id=sf9-industrialiseringen">Industrialiseringen</a> · <a href="tema.html?id=sf9-arbeiderbevegelsen">Arbeiderbevegelsen</a> · <a href="fortelling.html?id=akerselva-1870">Velg din vei: Akerselva 1870</a> · <a href="tema.html?id=sf8-befolkning-urbanisering">Befolkning og urbanisering</a> · <a href="kommune.html">Ordfører for en dag</a></p>';
+    html += '<p class="fo-merk">Se også: <a href="tema.html?id=sf8-industrielle-revolusjonen">Den industrielle revolusjonen</a> · <a href="tema.html?id=sf9-arbeiderbevegelsen">Arbeiderbevegelsen</a> · <a href="fortelling.html?id=akerselva-1870">Velg din vei: Akerselva 1870</a> · <a href="tema.html?id=sf8-befolkning-urbanisering">Befolkning og urbanisering</a> · <a href="kommune.html">Ordfører for en dag</a></p>';
     const gml = {}; document.querySelectorAll("#innhold textarea").forEach(t => { gml[t.id] = t.value; });
     $("innhold").innerHTML = html;
     Object.keys(gml).forEach(id => { if ($(id) && !$(id).value) $(id).value = gml[id]; });

@@ -1,5 +1,5 @@
 /* Tema: Utvandringen til Amerika (samfunnsfag – historie, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {
@@ -168,7 +168,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-titanic", "en10-american-dream", "sf9-industrialiseringen", "en10-indigenous-peoples", "sf9-arbeiderbevegelsen"],
+  kobletTil: ["sf9-titanic", "en10-american-dream", "sf8-industrielle-revolusjonen", "en10-indigenous-peoples", "sf9-arbeiderbevegelsen"],
 
   kilder: [
     { tittel: "Norsk utvandrermuseum", url: "https://www.utvandrermuseum.no/" },

@@ -1660,7 +1660,7 @@ LV.fortellinger = [
 
   {
     id: "akerselva-1870", tittel: "Fabrikkjenta ved Akerselva", undertittel: "Kristiania, 1870-årene", ikon: "🏭", farger: ["#3d3a35", "#c97b3d"],
-    tema: "sf9-industrialiseringen", trinn: 9, ar: 1870,
+    tema: "sf8-industrielle-revolusjonen", trinn: 9, ar: 1870,
     kort: "Du er Berit, 14 år, fra en husmannsplass i Solør. Det er ikke arbeid nok hjemme, men i Kristiania skal fabrikkene trenge jenter. Skal du dra?",
     rolle: "Du er **Berit Olsdatter**, 14 år. Du er nest eldst av sju søsken på en husmannsplass i Solør. Det er lite mat og ingen penger. Kusina di, Marte, har jobbet på et veveri ved Akerselva i Kristiania i to år. Hun er hjemme på besøk i juli 1871.",
     rolleLett: "Du er **Berit**, 14 år. Familien din er fattig og bor på landet. Kusina di, Marte, jobber på en fabrikk i Kristiania. Det er 1871.",

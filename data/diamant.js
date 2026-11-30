@@ -12,7 +12,7 @@ window.LV.diamant = [
     sporsmal: "Hvilken hendelse har betydd mest for hvordan Norge er i dag?",
     kort: ["Grunnloven (1814)", "Parlamentarismen (1884)", "Unionsoppløsningen (1905)", "Stemmerett for kvinner (1913)", "Okkupasjonen (1940–1945)", "Norge blir med i NATO (1949)", "Oljefunnet på Ekofisk (1969)", "Nei til EF (1972)", "Sametinget åpner (1989)"],
     kriterier: ["Hvor mange mennesker ble berørt?", "Hvor dypt endret det livene deres?", "Hvor lenge har følgene vart – merker vi dem i dag?", "Ville Norge vært veldig annerledes uten denne hendelsen?"] },
-  { id: "industri", ikon: "🏭", sp: "nb", tema: "sf9-industrialiseringen",
+  { id: "industri", ikon: "🏭", sp: "nb", tema: "sf8-industrielle-revolusjonen",
     sporsmal: "Hvilken endring under industrialiseringen betydde mest for vanlige folk?",
     kort: ["Dampmaskinen", "Fabrikkene", "Jernbanen", "Urbaniseringen – flytting til byene", "Barnearbeid og lange arbeidsdager", "Fagforeninger og streiker", "Billigere klær og varer", "Rent vann og kloakk i byene", "Allmenn skolegang"],
     kriterier: ["Gjorde endringen livet bedre eller verre – og for hvem?", "Hvor mange ble berørt?", "Var det en årsak til andre endringer på lista?"] },

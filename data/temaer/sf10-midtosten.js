@@ -1,5 +1,5 @@
 /* Tema: Midtøsten-konflikten (samfunnsfag, 10. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    NB: Temaet handler om en pågående konflikt. Teksten prøver å få fram
    begge sider. Sjekk siste avsnitt mot nyhetene før bruk. */
 

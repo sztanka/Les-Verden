@@ -1,5 +1,5 @@
 /* Tema: Arbeiderbevegelsen (samfunnsfag – historie, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {
@@ -171,7 +171,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-1848", "sf9-industrialiseringen", "en9-victorian-era", "sf9-utvandringen", "sf10-mellomkrigstiden"],
+  kobletTil: ["sf8-1848", "sf8-industrielle-revolusjonen", "en9-victorian-era", "sf9-utvandringen", "sf10-mellomkrigstiden"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «arbeiderbevegelsen»", url: "https://snl.no/.search?query=arbeiderbevegelsen" },

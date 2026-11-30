@@ -1,5 +1,5 @@
 /* Tema: 1848 – revolusjonsåret (samfunnsfag – historie, 8. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Laget november 2026: kortere tema med 8 avsnitt på tre nivåer (lett / vanlig / utfordring).
    Avslutter revolusjonsrekka på 8. trinn og leder videre til sf9-arbeiderbevegelsen.
    Faktagrunnlag: Store norske leksikon (februarrevolusjonen: fri gjenbruk; Marcus Thrane og
@@ -274,7 +274,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-napoleon", "sf8-franske-revolusjonen", "sf8-1814-grunnloven", "sf9-arbeiderbevegelsen", "sf9-industrialiseringen", "sf9-utvandringen"],
+  kobletTil: ["sf8-napoleon", "sf8-franske-revolusjonen", "sf8-1814-grunnloven", "sf9-arbeiderbevegelsen", "sf8-industrielle-revolusjonen", "sf9-utvandringen"],
 
   kilder: [
     { tittel: "Store norske leksikon: Februarrevolusjonen", url: "https://snl.no/februarrevolusjonen" },

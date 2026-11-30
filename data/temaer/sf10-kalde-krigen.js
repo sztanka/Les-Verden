@@ -1,5 +1,5 @@
 /* Tema: Den kalde krigen (samfunnsfag, 10. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Utvidet november 2026 med 17 avsnitt på tre nivåer (lett / vanlig / utfordring). */
 
 window.LV = window.LV || {};

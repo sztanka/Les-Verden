@@ -104,7 +104,7 @@ window.LV.tekstpar = [
     tittel: "Byens baksider",
     ingress: "Industrialiseringen fikk byene til å vokse raskt – og mange levde i trange og skitne boliger. Journalisten Jacob Riis ville at de rike skulle se hvordan «den andre halvdelen» levde i New York. Sammenlign ham med en fagtekst om livet i fabrikkbyene.",
     a: { type: "kilde", id: "riis-1890", deler: [0], etikett: "Reportasjebok (New York, 1890)", av: "Jacob A. Riis (1890)" },
-    b: { type: "tema", id: "sf9-industrialiseringen", deler: [3], etikett: "Fagtekst" },
+    b: { type: "tema", id: "sf8-industrielle-revolusjonen", deler: [3], etikett: "Fagtekst" },
     forLesing: ["Hvorfor flyttet så mange inn til byene på 1800-tallet?", "Hvem tror du har ansvar for at folk har et sted å bo?"],
     sporsmal: [
       "Hva er «den andre halvdelen» for Riis? Hvem er den første halvdelen?",
@@ -115,7 +115,7 @@ window.LV.tekstpar = [
     ],
     venn: ["Bare Riis", "Begge", "Bare fagteksten"],
     skriv: "Skriv en tekst (150–250 ord) der du sammenligner hvordan Riis og fagteksten beskriver livet for de fattige i byene. Hvilken tekst er mest overbevisende?",
-    tema: "sf9-industrialiseringen"
+    tema: "sf8-industrielle-revolusjonen"
   }
 ];
 window.LV.tekstparSkjema = {

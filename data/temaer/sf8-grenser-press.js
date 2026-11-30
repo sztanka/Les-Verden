@@ -1,5 +1,5 @@
 /* Tema: Grenser, kropp og press (samfunnsfag – samfunnskunnskap, 8. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
    Til læreren: Temaet berører sårbare erfaringer. Les gjennom på forhånd,
    og fortell elevene hvem på skolen de kan snakke med. */
 

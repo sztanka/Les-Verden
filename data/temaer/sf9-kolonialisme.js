@@ -1,5 +1,5 @@
 /* Tema: Kolonialisme og imperialisme (samfunnsfag – historie, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {
@@ -172,7 +172,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en9-british-empire", "sf9-industrialiseringen", "en10-oppression", "en10-indigenous-peoples", "en9-india"],
+  kobletTil: ["en9-british-empire", "sf8-industrielle-revolusjonen", "en10-oppression", "en10-indigenous-peoples", "en9-india"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «imperialisme»", url: "https://snl.no/.search?query=imperialisme" },

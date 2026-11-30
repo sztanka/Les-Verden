@@ -1,5 +1,5 @@
 /* Tema: Næringsveier (samfunnsfag – geografi, 9. trinn)
-   Formatering: se forklaringen øverst i sf9-industrialiseringen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
 
 window.LV = window.LV || {};
 window.LV.tema = {
@@ -150,7 +150,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-industrialiseringen", "sf9-globalisering", "sf10-klimaendringer", "sf9-arbeidsliv"],
+  kobletTil: ["sf8-industrielle-revolusjonen", "sf9-globalisering", "sf10-klimaendringer", "sf9-arbeidsliv"],
 
   kilder: [
     { tittel: "SSB: Sysselsetting etter næring", url: "https://www.ssb.no/arbeid-og-lonn/sysselsetting" },

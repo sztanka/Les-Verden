@@ -10,14 +10,14 @@
 window.LV = window.LV || {};
 window.LV.temaer = [
   {
-    id: "sf9-industrialiseringen",
+    id: "sf8-industrielle-revolusjonen",
     fag: "samfunnsfag",
     emne: "historie",
-    trinn: 9,
-    tittel: "Industrialiseringen",
-    kort: "Fra håndkraft til maskiner og fabrikker – og hvordan livet endret seg for vanlige folk.",
+    trinn: 8,
+    tittel: "Den industrielle revolusjonen",
+    kort: "Fra rokk til fabrikk, fra muskelkraft til kull – revolusjonen som forandret hvordan vi arbeider og lever.",
     sted: { navn: "Manchester", lat: 53.48, lon: -2.24 },
-    bilde: "assets/bilder/sf9-industrialiseringen.svg",
+    bilde: "assets/bilder/sf8-industrielle-revolusjonen.svg",
     bildeAlt: "Tegning av fabrikker med høye piper og et damptog",
     kreditt: "",
     fakta: [

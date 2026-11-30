@@ -27,7 +27,7 @@ LV.museum = [
     beskrivelse: "En liten trekasse, ikke større enn en skoeske. Inni er det spoler av kobbertråd, et radiorør og et par hodetelefoner med slitt ledning. Kassen har vært gjemt i en dobbel bunn i et klesskap. På innsiden av lokket er det skrevet med blyant: «London 19.00».",
     fakta: ["I 1941 måtte de fleste nordmenn levere inn radioene sine.", "Den som hadde radio, kunne bli arrestert. Likevel gjemte mange radioer eller bygde egne.", "Nyhetene fra BBC i London ble skrevet ned og spredt i illegale aviser."],
     sporsmal: ["Hvorfor står det «London 19.00» i lokket?", "Hvilken risiko tok de som eide denne radioen?"] },
-  { id: "spinnejenny", ikon: "🧵", navn: "Trådspole fra bomullsfabrikk", tid: "1840-årene", sted: "Manchester", tema: "sf9-industrialiseringen", trinn: 9,
+  { id: "spinnejenny", ikon: "🧵", navn: "Trådspole fra bomullsfabrikk", tid: "1840-årene", sted: "Manchester", tema: "sf8-industrielle-revolusjonen", trinn: 9,
     beskrivelse: "En spole av tre med hvit bomullstråd, omtrent 20 centimeter lang. Treet er glatt og mørkt av mange års bruk. I den ene enden er det et lite brennmerke med navnet på fabrikken. Tråden er fin og helt jevn – det kan ingen hender spinne.",
     fakta: ["Spinnemaskiner drevet av vann og damp kunne lage mer tråd enn hundrevis av spinnere for hånd.", "Bomullen kom fra plantasjer i Amerika der slavebundne mennesker plukket den.", "Mange av arbeiderne i bomullsfabrikkene i Manchester var barn."],
     sporsmal: ["Hvilke mennesker i ulike deler av verden har vært med på å lage denne tråden?", "Hvorfor tror du jevn tråd var så viktig?"] },
@@ -67,7 +67,7 @@ LV.museum = [
     beskrivelse: "En tykk bok med skinnomslag. Innsiden er fylt med kolonner skrevet med blekk: datoer, sekker med sukker, priser – og lister med navn. Ved hvert navn står et beløp. Det er navn på mennesker som ble kjøpt og solgt.",
     fakta: ["Danmark-Norge hadde kolonier i Vestindia (i dag De amerikanske jomfruøyer) og drev slavehandel.", "Slavebundne afrikanere ble tvunget til å arbeide på sukkerplantasjene.", "Danmark-Norge forbød slavehandelen fra 1803, men slaveriet i koloniene varte til 1848."],
     sporsmal: ["Hva betyr det at mennesker står i en regnskapsbok sammen med sukker?", "Hvordan bør et museum vise fram en slik gjenstand – med respekt for dem det handler om?"] },
-  { id: "jernbanebillett", ikon: "🎟️", navn: "Togbillett", tid: "1854", sted: "Christiania–Eidsvoll", tema: "sf9-industrialiseringen", trinn: 9,
+  { id: "jernbanebillett", ikon: "🎟️", navn: "Togbillett", tid: "1854", sted: "Christiania–Eidsvoll", tema: "sf8-industrielle-revolusjonen", trinn: 9,
     beskrivelse: "En liten, tykk pappbillett med trykte bokstaver: «Hovedbanen. Christiania – Eidsvold. 3die Klasse». Den har et hull fra konduktørens tang. På baksiden har noen skrevet datoen med blyant.",
     fakta: ["Hovedbanen mellom Christiania og Eidsvoll åpnet i 1854 som Norges første jernbane.", "Togene hadde tre klasser – tredje klasse var billigst og hadde trebenker.", "Jernbanen fraktet først og fremst tømmer og varer."],
     sporsmal: ["Hvorfor tror du det fantes tre klasser på toget?", "Hvorfor kan en billig billett være en verdifull museumsgjenstand?"] }
