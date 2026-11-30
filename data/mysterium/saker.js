@@ -549,5 +549,69 @@ LV.mysteriumSaker = [
       "Høsten 1969 fant riggen **Ocean Viking**, som boret for det amerikanske selskapet Phillips, olje i Nordsjøen. Julaften 1969 ble det klart at funnet – **Ekofisk** – var drivverdig. Produksjonen startet i 1971.",
       "**Farouk Al-Kasim** kom til Norge i 1968 og ble senere ressursdirektør i Oljedirektoratet, som ble opprettet i 1972 – samme år som Statoil. Han regnes som en av dem som sørget for at Norge fikk god kontroll over oljeressursene. Statsminister **Per Borten** ledet regjeringen da funnet ble gjort."
     ]
+  },
+  {
+    id: "eureka-1854", tittel: "The Eureka Gold – Ballarat 1854", sprak: "en", niva: "easy", ikon: "⛏️", tema: "en9-australia",
+    intro: "Ballarat, Australia, December 1854. Thousands of gold miners are angry about the expensive licences they must buy and the harsh police who check them. The miners have built a stockade – a wooden fort – at the Eureka goldfield. One night, a bag of gold dust collected to help the miners' families disappears! It turns out that one of three men hid it to keep it safe from the soldiers. Each of them was in a different place and had a different object.",
+    sporsmal: "Who hid the gold, with which object, and where?",
+    kategorier: [
+      { id: "p", navn: "People", elementer: [
+        { id: "lalor", navn: "Peter Lalor", ikon: "🧔", info: "1827–1889", hint: "Irish-born miner who led the rebellion. He later became a politician." },
+        { id: "carboni", navn: "Raffaello Carboni", ikon: "📓", info: "1817–1875", hint: "Italian miner who later wrote an eyewitness book about the rebellion." },
+        { id: "hotham", navn: "Sir Charles Hotham", ikon: "🎩", info: "1806–1855", hint: "British governor of the colony of Victoria." }
+      ] },
+      { id: "t", navn: "Objects", elementer: [
+        { id: "flag", navn: "the Southern Cross flag", ikon: "🚩" }, { id: "notebook", navn: "the notebook", ikon: "📓" }, { id: "licence", navn: "the gold licence", ikon: "📜" }
+      ] },
+      { id: "s", navn: "Places", elementer: [
+        { id: "bakery", navn: "Bakery Hill", ikon: "⛰️" }, { id: "stockade", navn: "the Eureka Stockade", ikon: "🪵" }, { id: "govhouse", navn: "Government House in Melbourne", ikon: "🏛️" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "The governor was far away in Melbourne.", regel: ["med", ["p:hotham"], ["s:govhouse"]] },
+      { tekst: "The man who later wrote a book about the rebellion was not on Bakery Hill.", regel: ["ikke", ["p:carboni"], ["s:bakery"]] },
+      { tekst: "The flag was flying on Bakery Hill.", regel: ["med", ["t:flag"], ["s:bakery"]] },
+      { tekst: "Nobody inside the stockade had a licence – the miners had burned theirs!", regel: ["ikke", ["t:licence"], ["s:stockade"]] }
+    ],
+    svar: { tekst: "The gold dust was found hidden behind the cover of the notebook.", element: "t:notebook" },
+    losning: { lalor: { t: "flag", s: "bakery" }, carboni: { t: "notebook", s: "stockade" }, hotham: { t: "licence", s: "govhouse" } },
+    historie: [
+      "The puzzle is invented, but the people and the rebellion were real. During the **Victorian gold rush** in the 1850s, miners had to buy an expensive licence to dig for gold, and the police often checked them roughly. On **29 November 1854**, miners met at **Bakery Hill**, raised the blue and white **Southern Cross flag** and burned their licences.",
+      "On **3 December 1854**, soldiers and police attacked the **Eureka Stockade** early in the morning. The fight lasted only about 15 minutes, but around 22 miners and 6 soldiers were killed. **Peter Lalor** was badly wounded and lost his arm. **Raffaello Carboni** was one of 13 miners charged with high treason – all of them were found not guilty. Governor **Sir Charles Hotham** was heavily criticised.",
+      "After the rebellion, the licence was replaced by a cheaper «miner's right», and miners got the right to vote. Many Australians see Eureka as an important step towards democracy – and the Eureka flag is still used as a symbol of protest."
+    ]
+  },
+  {
+    id: "salt-diary-1930", tittel: "The Salt Diary – India 1930", sprak: "en", niva: "medium", ikon: "🧂", tema: "en9-india",
+    intro: "India, May 1930. A few weeks ago, Mahatma Gandhi walked almost 400 kilometres to the sea at Dandi and picked up a lump of salt – breaking the British law that said only the government could make and sell salt. Now the protests are spreading. A diary written by one of the marchers – full of names of protesters – has disappeared! It turns out that one of four people hid it to protect the protesters from the police. Each of them was in a different place and had a different object.",
+    sporsmal: "Who hid the diary, with which object, and where?",
+    kategorier: [
+      { id: "p", navn: "People", elementer: [
+        { id: "gandhi", navn: "Mahatma Gandhi", ikon: "👓", info: "1869–1948", hint: "Leader of the Indian independence movement. He believed in non-violent protest." },
+        { id: "kasturba", navn: "Kasturba Gandhi", ikon: "🪷", info: "1869–1944", hint: "Gandhi's wife and an activist herself. She took part in many of the campaigns." },
+        { id: "naidu", navn: "Sarojini Naidu", ikon: "📜", info: "1879–1949", hint: "Poet and politician, known as «the Nightingale of India». She led protests at a salt works in May 1930." },
+        { id: "miller", navn: "Webb Miller", ikon: "⌨️", info: "1891–1940", hint: "American journalist who reported on the salt protests for newspapers around the world." }
+      ] },
+      { id: "t", navn: "Objects", elementer: [
+        { id: "charkha", navn: "the spinning wheel", ikon: "🧶" }, { id: "salt", navn: "the lump of salt", ikon: "🧂" }, { id: "typewriter", navn: "the typewriter", ikon: "⌨️" }, { id: "letters", navn: "the bundle of letters", ikon: "✉️" }
+      ] },
+      { id: "s", navn: "Places", elementer: [
+        { id: "prison", navn: "Yerwada prison", ikon: "🔒" }, { id: "dharasana", navn: "the Dharasana salt works", ikon: "⛰️" }, { id: "telegraph", navn: "the telegraph office in Bombay", ikon: "📡" }, { id: "ashram", navn: "Sabarmati Ashram", ikon: "🏡" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "The leader of the Salt March had been arrested and was in prison.", regel: ["med", ["p:gandhi"], ["s:prison"]] },
+      { tekst: "The American journalist had his typewriter.", regel: ["med", ["p:miller"], ["t:typewriter"]] },
+      { tekst: "«The Nightingale of India» was neither at the ashram nor at the telegraph office.", regel: ["ikke", ["p:naidu"], ["s:ashram", "s:telegraph"]] },
+      { tekst: "The bundle of letters was at the ashram.", regel: ["med", ["t:letters"], ["s:ashram"]] },
+      { tekst: "The lump of salt was not in prison.", regel: ["ikke", ["t:salt"], ["s:prison"]] }
+    ],
+    svar: { tekst: "The diary was hidden inside the bundle of letters at the ashram.", element: "t:letters" },
+    losning: { gandhi: { t: "charkha", s: "prison" }, kasturba: { t: "letters", s: "ashram" }, naidu: { t: "salt", s: "dharasana" }, miller: { t: "typewriter", s: "telegraph" } },
+    historie: [
+      "The puzzle is invented, but the people and the events were real. The British controlled the production and sale of salt in India and taxed it. On **12 March 1930**, Gandhi and 78 followers set out from **Sabarmati Ashram**. After 24 days and about 385 kilometres, they reached the sea at **Dandi** on 6 April, where Gandhi picked up salt from the beach.",
+      "Gandhi was arrested in early May and sent to **Yerwada prison**, where he often sat at his **spinning wheel** – a symbol of Indian self-reliance. **Sarojini Naidu** then led a non-violent protest at the **Dharasana salt works**. Police beat hundreds of protesters, who did not fight back. **Webb Miller**'s reports were read all over the world and turned many people against British rule. **Kasturba Gandhi** took part in many protests and was imprisoned several times.",
+      "The Salt March did not make India free at once, but it showed the power of non-violent protest. India became independent in 1947. Gandhi's methods later inspired Martin Luther King Jr. and many others."
+    ]
   }
 ];

@@ -691,5 +691,118 @@ LV.escape = [
       "Brest-Litovsk mars 1918.",
       "Kjøkkenhjelpen, tjeneren og journalisten er oppdiktet."
     ]
+  },
+  {
+    id: "mind-the-gap", sprak: "en", ikon: "🚇", farger: ["#0019a8", "#dc241f"], tema: "en8-united-kingdom", trinn: 8,
+    tittel: "Mind the Gap", sted: "An old Underground station in London",
+    kort: "On a school trip to London, you get locked in a closed-down Underground station. Five gates stand between you and the street – and every lock is about the four nations of the UK.",
+    intro: "Your class is on a trip to London. At an Underground station, you follow a sign that says «Museum» – and end up on an old, closed platform. The tiled walls are covered in posters from the past. Suddenly the gate behind you slams shut. A recorded voice echoes: «Mind the gap.» On the gate hangs a note from the station master: «Five gates to the street. Know the United Kingdom, and you'll find the way out.»",
+    laser: [
+      { tittel: "Gate 1: The four nations", type: "par",
+        tekst: ["On the wall is an old map of the British Isles. The station master has written:", "> The United Kingdom is made up of four nations.\n> **England** – capital: London.\n> **Scotland** – capital: Edinburgh.\n> **Wales** – capital: Cardiff.\n> **Northern Ireland** – capital: Belfast."],
+        oppgave: "Match each nation with its capital.",
+        par: [["England", "London"], ["Scotland", "Edinburgh"], ["Wales", "Cardiff"], ["Northern Ireland", "Belfast"]],
+        hint: "Read the map notes one by one.", forklaring: "Great Britain is the island with England, Scotland and Wales. The United Kingdom also includes Northern Ireland. The Republic of Ireland is a separate country." },
+      { tittel: "Gate 2: How the kingdom was built", type: "rekke",
+        tekst: ["Behind the gate is a corridor with five old posters, but they have been hung in the wrong order:", "> 1801: Ireland is joined to Great Britain.\n> 1066: William the Conqueror invades England.\n> 1999: Scotland and Wales get their own parliaments.\n> 1707: England and Scotland are united as Great Britain.\n> 1922: Most of Ireland leaves the UK. Northern Ireland stays."],
+        oppgave: "Put the events in the right order.",
+        rekke: ["William the Conqueror invades England", "England and Scotland are united as Great Britain", "Ireland is joined to Great Britain", "Most of Ireland leaves the UK", "Scotland and Wales get their own parliaments"],
+        hint: "Look at the years: 1066, 1707, 1801, 1922 and 1999.", forklaring: "The UK has changed a lot over time. Today Scotland, Wales and Northern Ireland make some of their own decisions, but the UK Parliament in Westminster decides on things like defence and foreign policy." },
+      { tittel: "Gate 3: The flag", type: "valg",
+        tekst: ["On a tiled wall is a giant Union Jack made of three layers of glass:", "> The red cross on white is the **Cross of St George** – England.\n> The white diagonal cross on blue is the **Cross of St Andrew** – Scotland.\n> The red diagonal cross is the **Cross of St Patrick** – Ireland.\n> When the flag was made, Wales was already seen as part of the Kingdom of England."],
+        oppgave: "Which nation is NOT shown on the Union Jack?",
+        valg: ["Wales", "Scotland", "England", "Ireland"], riktig: 0,
+        hint: "Read the last line on the wall.", forklaring: "Wales has its own flag with a red dragon, but it is not part of the Union Jack. Some people in Wales think it should be." },
+      { tittel: "Gate 4: The first Underground", type: "kode",
+        tekst: ["In the ticket hall is a brass plaque:", "> On 10 January 1863, the Metropolitan Railway opened between Paddington and Farringdon. It was the first underground railway in the world. The first trains were pulled by steam engines – the tunnels were full of smoke!", "The gate has a four-digit lock."],
+        oppgave: "What is the code?", svar: ["1863"], hint: "When did the first underground railway in the world open?", forklaring: "Today the London Underground – «the Tube» – has over 270 stations. «Mind the gap» warns passengers about the space between the train and the platform." },
+      { tittel: "Gate 5: The tour guide's mistake", type: "feil",
+        tekst: ["At the last gate is a tour guide's script with five facts. The station master has written: «One of these is wrong. Find it, and the gate will open.» Next to it hangs a fact sheet:", "> The UK has four nations. The capital of Scotland is Edinburgh. The UK flag combines the crosses of England, Scotland and Ireland. The Republic of Ireland is not part of the UK. The London Underground opened in 1863."],
+        oppgave: "Which sentence in the script is wrong?",
+        setninger: ["The United Kingdom has four nations.", "Edinburgh is the capital of Scotland.", "The red dragon of Wales is part of the Union Jack.", "The Republic of Ireland is not part of the UK.", "The London Underground opened in 1863."], riktig: 2,
+        hint: "Which crosses does the Union Jack combine, according to the fact sheet?", forklaring: "The Welsh dragon is not on the Union Jack. The flag combines the crosses of St George, St Andrew and St Patrick." }
+    ],
+    slutt: "The last gate creaks open, and you climb the stairs into the daylight. Your class is waiting outside a red phone box. «Where have you been?» asks your teacher. «On a tour of the United Kingdom», you say – «without leaving London.»",
+    kontroller: [
+      "Capitals: London, Edinburgh, Cardiff, Belfast.",
+      "Years: 1066, 1707, 1801, 1922, 1999 (devolution: Scottish Parliament and Welsh Assembly/Senedd).",
+      "The Union Jack: crosses of St George, St Andrew and St Patrick; Wales not represented.",
+      "The Metropolitan Railway opened 10 January 1863. The closed station and the station master are invented."
+    ]
+  },
+  {
+    id: "ad-agency", sprak: "en", ikon: "📣", farger: ["#ff006e", "#3a0ca3"], tema: "en9-media-advertising", trinn: 9,
+    tittel: "The Ad Agency", sted: "Spark & Shine Advertising, London",
+    kort: "You are an intern at an advertising agency. The vault with the secret campaign is locked – and only someone who can see through advertising tricks can open it.",
+    intro: "It is your first day as an intern at Spark & Shine, an invented advertising agency in London. Your boss, Ms. Fox, needs the plans for a big new campaign for the energy drink «ZOOM» – but she has forgotten the codes to the vault. «The codes are hidden in our old ads», she says. «If you understand how ads work, you'll find them. You have until the client arrives at three.»",
+    laser: [
+      { tittel: "Lock 1: The tricks of the trade", type: "par",
+        tekst: ["On the wall is a poster for new employees:", "> **Ethos:** Use someone the audience trusts – an expert or a famous person.\n> **Pathos:** Make the audience feel something – happy, scared, proud or worried.\n> **Logos:** Use facts, numbers and arguments.\n> **Bandwagon:** Make people feel that everyone else is already doing it."],
+        oppgave: "Match each ad slogan with the technique it uses.",
+        par: [["«Nine out of ten users felt more awake in our test.»", "Logos"], ["«Recommended by Olympic champion Sam Rivers.»", "Ethos"], ["«Don't let your friends down – be there for them.»", "Pathos"], ["«Join the two million teens who already drink ZOOM!»", "Bandwagon"]],
+        hint: "Facts and numbers = logos. Trusted person = ethos. Feelings = pathos. Everyone does it = bandwagon.", forklaring: "Most ads use several techniques at the same time. Notice that «nine out of ten» sounds scientific – but who did the test, and how many people took part?" },
+      { tittel: "Lock 2: AIDA", type: "rekke",
+        tekst: ["In a drawer is a training card with the oldest rule in advertising – AIDA. But the steps have been mixed up:", "> **Desire:** Make the audience want the product.\n> **Attention:** Catch the audience's eye.\n> **Action:** Tell them what to do – buy now!\n> **Interest:** Make them curious to know more."],
+        oppgave: "Put the steps of AIDA in the right order.",
+        rekke: ["Attention – catch the eye", "Interest – make them curious", "Desire – make them want it", "Action – tell them to buy"],
+        hint: "The letters A-I-D-A give you the order.", forklaring: "AIDA has been used since the late 1800s. Look at an ad you see today: Can you find all four steps?" },
+      { tittel: "Lock 3: The target audience", type: "valg",
+        tekst: ["On Ms. Fox's desk is the plan for the ZOOM campaign:", "> Ads on gaming streams and short-video apps. Bright colours, fast music. Slogans in teen slang. Sponsor of a school e-sports tournament. Free cans handed out outside schools."],
+        oppgave: "Who is the target audience for the ZOOM campaign?",
+        valg: ["Teenagers", "Pensioners", "Business people", "Parents of small children"], riktig: 0,
+        hint: "Where are the ads shown – and where are the free cans given out?", forklaring: "Ads aimed at children and young people are a sensitive area. Many countries – including Norway – have stricter rules for marketing to children, and energy drinks are often criticised for targeting teens." },
+      { tittel: "Lock 4: The small print", type: "kode",
+        tekst: ["On the vault door is an old poster: «ZOOM – now only £9.99 for a 12-pack!»", "In tiny letters at the bottom it says: *Price per can when you buy the 12-pack. Delivery not included.*", "Under the poster, someone has written: *Code = how many pounds does the whole 12-pack really cost? (Round to the nearest pound.)*"],
+        oppgave: "How many pounds does the whole 12-pack cost (rounded)?", svar: ["120", "£120"], hint: "£9.99 is the price per can. Multiply by 12.", forklaring: "£9.99 × 12 = £119.88 – about £120, not £9.99! Always read the small print. Prices like £9.99 instead of £10 are also a trick: they make the price feel lower." },
+      { tittel: "Lock 5: The fact check", type: "feil",
+        tekst: ["Inside the vault is the campaign plan. But an assistant has added five statements about advertising rules – and one is wrong. Taped to the inside of the vault door is a note from the legal department:", "> In the UK and in Norway, paid posts by influencers must be clearly labelled as advertising, for example with «#ad». Ads must not mislead. Special care must be taken in ads aimed at children."],
+        oppgave: "Which statement is wrong?",
+        setninger: ["Ads must not mislead people.", "Influencers do not have to say if a post is paid for.", "There are special rules for ads aimed at children.", "«#ad» is one way to label a paid post.", "Prices in ads must not be misleading."], riktig: 1,
+        hint: "Read the first sentence of the note from the legal department.", forklaring: "Hidden advertising is not allowed. If an influencer is paid – with money or free products – the post must be clearly marked as an ad." }
+    ],
+    slutt: "The vault opens at 2:58. Ms. Fox grabs the folder and smiles. «You see through every trick», she says. «Maybe you should work for the consumer council instead.» You walk out into the street and notice the ads everywhere – on buses, phones and screens. You'll never look at them the same way again.",
+    kontroller: [
+      "Ethos, pathos, logos and bandwagon; the AIDA model.",
+      "Rules on labelling influencer ads and marketing to children (UK and Norway) are simplified.",
+      "£9.99 × 12 = £119.88.",
+      "Spark & Shine, Ms. Fox, ZOOM and Sam Rivers are invented."
+    ]
+  },
+  {
+    id: "sentralbanken", sprak: "nb", ikon: "🏦", farger: ["#1b4332", "#d4af37"], tema: "sf9-okonomi", trinn: 9,
+    tittel: "Sentralbankens hvelv", sted: "Sentralbanken i Myntby",
+    kort: "Du er på jobbskyggedag i sentralbanken i det oppdiktede landet Myntland – og blir låst inne i hvelvet. Bare den som forstår økonomi, kommer seg ut.",
+    intro: "Du er på jobbskyggedag i sentralbanken i Myntby, hovedstaden i det oppdiktede landet Myntland. Økonomen Selma viser deg hvelvet der de gamle myntene og sedlene er utstilt. Hun går for å hente kaffe – og den tunge døra glir igjen. Fem låser holder deg inne. På innsiden av døra står det: «Penger er ikke magi. Forstår du dem, slipper du ut.»",
+    laser: [
+      { tittel: "Lås 1: Pengenes historie", type: "rekke",
+        tekst: ["I montrene ligger utstillingen om pengenes historie, men skiltene har falt ned:", "> Mynter av gull, sølv og kobber blir vanlige.\n> Folk bytter varer direkte med hverandre – for eksempel fisk mot korn.\n> Folk betaler med mobilen.\n> Banker begynner å lage papirpenger – sedler.\n> Bankkort blir vanlige."],
+        oppgave: "Sett skiltene i riktig rekkefølge.",
+        rekke: ["Byttehandel – varer mot varer", "Mynter av metall", "Papirpenger – sedler", "Bankkort", "Betaling med mobilen"],
+        hint: "Begynn med det eldste: før det fantes penger i det hele tatt.", forklaring: "Penger er noe alle er enige om å godta som betaling. I dag er de aller fleste penger tall i datasystemer – bare en liten del er mynter og sedler." },
+      { tittel: "Lås 2: Renta", type: "kode",
+        tekst: ["På et bord ligger en sparebok fra Myntby Sparebank:", "> Innskudd 1. januar: 1000 kroner.\n> Rente: 5 prosent per år.\n> Renta blir lagt til på kontoen 31. desember.", "Tallåsen har fire hjul. Lappen sier: *Hvor mye står på kontoen 31. desember?*"],
+        oppgave: "Hvor mange kroner står på kontoen etter ett år?", svar: ["1050", "1050 kr", "1 050"], hint: "5 prosent av 1000 er 50.", forklaring: "1000 + 50 = 1050 kroner. Renta er prisen for å låne penger: Når du sparer, låner banken pengene dine og betaler deg rente. Når du låner, betaler du rente til banken." },
+      { tittel: "Lås 3: Ordene", type: "par",
+        tekst: ["På veggen henger en ordliste for besøkende:", "> **Rente:** prisen for å låne penger.\n> **Inflasjon:** at prisene stiger over tid, så du får mindre for pengene.\n> **Skatt:** penger vi betaler til fellesskapet – til skoler, sykehus og veier.\n> **Budsjett:** en plan for inntekter og utgifter."],
+        oppgave: "Koble hvert ord til riktig forklaring.",
+        par: [["Rente", "Prisen for å låne penger"], ["Inflasjon", "Prisene stiger over tid"], ["Skatt", "Penger til fellesskapet"], ["Budsjett", "En plan for inntekter og utgifter"]],
+        hint: "Les ordlista på veggen.", forklaring: "Disse fire ordene dukker opp i nyhetene nesten hver dag. Både familier, kommuner og staten lager budsjetter." },
+      { tittel: "Lås 4: Styringsrenta", type: "valg",
+        tekst: ["På Selmas skrivebord ligger et notat fra sentralbanksjefen:", "> Prisene har steget raskt i år. Folk og bedrifter låner mye og bruker mye penger. Vi hever derfor styringsrenta. Når det blir dyrere å låne, låner folk mindre og bruker mindre penger. Da vil prisene stige langsommere.", "Selma har skrevet i margen: *Målet vårt er en inflasjon på rundt 2 prosent – akkurat som i Norge.*"],
+        oppgave: "Hvorfor hever sentralbanken styringsrenta?",
+        valg: ["For å få prisene til å stige langsommere", "For å gi bankene mer overskudd", "For at folk skal låne mer penger", "For å gjøre importvarer billigere med en gang"], riktig: 0,
+        hint: "Les den siste setningen i notatet.", forklaring: "I Norge er det Norges Bank som bestemmer styringsrenta. Høyere rente demper økonomien, men gjør det også dyrere for dem som har lån – for eksempel boliglån." },
+      { tittel: "Lås 5: Faktasjekken", type: "feil",
+        tekst: ["Ved utgangen henger en quiz som en praktikant har laget. Én påstand er feil. Under henger Selmas fasit:", "> Inflasjon betyr at prisene stiger, og at du får mindre for de samme pengene. Renta er prisen for å låne penger. Skatt finansierer felles goder. Et budsjett i balanse betyr at inntektene er like store som utgiftene."],
+        oppgave: "Hvilken påstand er feil?",
+        setninger: ["Renta er prisen for å låne penger.", "Når inflasjonen er høy, kan du kjøpe mer for de samme pengene.", "Skatt brukes blant annet til skoler og sykehus.", "Et budsjett i balanse betyr at inntekter og utgifter er like store.", "Sentralbanken kan heve renta for å dempe prisveksten."], riktig: 1,
+        hint: "Hva skjer med det du får for pengene når prisene stiger?", forklaring: "Ved høy inflasjon får du mindre for pengene. Hvis en pizza kostet 100 kroner i fjor og prisene har steget med 5 prosent, koster den 105 kroner i år." }
+    ],
+    slutt: "Hvelvdøra glir opp, og Selma står der med to kaffekopper. «Fem låser på tolv minutter», sier hun. «Du burde søke jobb her når du er ferdig med skolen.» På vei ut ser du en gammel sedel i montren – fra den gangen en brødskive kostet noen øre.",
+    kontroller: [
+      "1000 kr med 5 % rente = 1050 kr etter ett år.",
+      "Norges Bank setter styringsrenta; inflasjonsmålet er 2 prosent.",
+      "Myntland, Myntby, sentralbanken og Selma er oppdiktet."
+    ]
   }
 ];

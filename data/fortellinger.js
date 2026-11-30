@@ -3625,5 +3625,275 @@ LV.fortellinger = [
         [false, "Nour, familien, Valdoria og Kessaria er oppdiktet."]
       ]
     }
+  },
+  {
+    id: "hungry-years-1846", sprak: "en", tittel: "The Hungry Years", undertittel: "County Cork, Ireland, 1846–1847", ikon: "🥔", farger: ["#2d6a4f", "#e9d8a6"],
+    tema: "en8-ireland", trinn: 8,
+    kort: "You are Bridget, 14, the daughter of a poor farmer in Ireland. The potatoes are rotting in the ground – and your family has nothing else to eat. What will you do?",
+    rolle: "You are **Bridget O'Leary**, 14 years old. Your family are [[tenant farmers]] in County Cork in the south of Ireland. You live in a small stone cottage with your parents, your grandmother and three younger brothers. Like most poor families, you live almost entirely on potatoes. It is August 1846.",
+    rolleLett: "You are **Bridget**, 14. You live on a small farm in Ireland. Your family eats almost only potatoes. It is 1846.",
+    start: "blight",
+    ord: {
+      "tenant farmers": "Farmers who rent their land from a landlord instead of owning it.",
+      "blight": "A plant disease. The potato blight made potatoes turn black and rot.",
+      "landlord": "A person who owns land or houses and rents them out to others.",
+      "evicted": "Forced to leave your home, often because you cannot pay the rent.",
+      "workhouse": "A place where very poor people could get food and a bed in return for hard work. Families were split up inside.",
+      "soup kitchen": "A place where free soup was given to hungry people.",
+      "emigrate": "To leave your own country to live in another country.",
+      "coffin ships": "The name people gave to crowded and unhealthy emigrant ships, because so many passengers died on board."
+    },
+    noder: {
+      blight: {
+        tekst: [
+          "One morning you wake up to a terrible smell. Out in the field, the green potato plants have turned black overnight. Father digs up a plant with his bare hands. The potatoes are soft, black and stinking.",
+          "«The [[blight]] again», he whispers. «Last year we lost half. This year we'll lose everything.» Grandmother starts to pray. In the field next to yours, the [[landlord]]'s men are harvesting healthy wheat and loading it onto carts for the port."
+        ],
+        lett: [
+          "One morning the potato plants are black. The potatoes are rotten.",
+          "«This year we will lose everything», says Father. But the landlord's wheat is healthy, and it is sent away to sell."
+        ],
+        kilde: { tittel: "Fact: the potato blight", tekst: "From 1845, a plant disease called [[blight]] destroyed the potato harvest in Ireland year after year. Around three million Irish people depended almost completely on potatoes for food. At the same time, Ireland continued to export food such as grain, butter and meat – mostly to Britain – because poor people could not afford to buy it." },
+        valg: [
+          { t: "Go to the landlord's agent and ask for help.", til: "agent" },
+          { t: "Walk to the town to look for work.", til: "town" }
+        ]
+      },
+      agent: {
+        tekst: [
+          "The agent sits behind a big desk. He does not look up. «The rent is due in November, as always», he says. «If you cannot pay, the family will be [[evicted]]. Next.»",
+          "On your way home you see a cottage with no roof. A family is sitting by the road with everything they own in one basket. The landlord's men have pulled the roof down so they cannot move back in."
+        ],
+        lett: [
+          "The agent says: «Pay the rent, or you must leave your home.»",
+          "On the way home, you see a family sitting by the road. Their house has been destroyed."
+        ],
+        valg: [{ t: "Hurry home.", til: "winter" }]
+      },
+      town: {
+        tekst: [
+          "In the town, hundreds of thin men are breaking stones for a new road. It is a public works scheme, and they get a few pennies a day – but food prices have doubled. A woman is selling nettles and seaweed by the church.",
+          "A foreman shakes his head. «No work for girls.» But he points to a big grey building at the edge of town. «There's always the [[workhouse]].»"
+        ],
+        lett: [
+          "In the town, men break stones for a few pennies a day. Food is very expensive.",
+          "«No work for girls», says a man. He points to the workhouse."
+        ],
+        valg: [{ t: "Walk home and tell your family.", til: "winter" }]
+      },
+      winter: {
+        tekst: [
+          "The winter of 1846–1847 is the coldest anyone can remember. People later call it **Black '47**. Your youngest brother, Michael, gets a fever. Grandmother gives him her share of the porridge.",
+          "One evening Father sits by the fire with a letter from his cousin in Boston. «There's work in America», he says. «If we sell the cow and the furniture, we can pay for one ticket. Maybe two.» He looks at you. Mother looks at the floor."
+        ],
+        lett: [
+          "The winter is very cold. Your little brother gets sick.",
+          "Father says: «We can sell the cow and buy one ticket to America.» He looks at you."
+        ],
+        valg: [
+          { t: "Say you will go to America and send money home.", til: "ship" },
+          { t: "Say you will stay and help the family through the winter.", til: "soup" }
+        ]
+      },
+      soup: {
+        tekst: [
+          "In spring 1847 a [[soup kitchen]] opens by the church. Every day you queue for hours with a tin can. The soup is thin, but it keeps you alive. Some days the queue is so long that the soup runs out before your turn.",
+          "Grandmother does not wake up one morning in May. You bury her in the churchyard, next to many fresh graves."
+        ],
+        lett: [
+          "A soup kitchen opens. You queue every day for thin soup.",
+          "In May, Grandmother dies."
+        ],
+        kilde: { tittel: "Fact: help – too little and too late", tekst: "The British government started public works and, in 1847, [[soup kitchen]]s. At their peak, they gave food to around three million people a day. But the help was stopped again after a few months. Many politicians believed that the market should solve the problem and that too much help would make people lazy. Historians still discuss how much of the disaster could have been prevented." },
+        valg: [{ t: "Keep going.", til: "slutt-stay" }]
+      },
+      ship: {
+        tekst: [
+          "In April 1847 you board a ship in Cork with a small bag and a letter for your cousin. Below deck, hundreds of people are crammed together in the dark. There is little water and the food is mouldy.",
+          "After three weeks, fever breaks out. Sailors carry the dead up on deck at night. People start calling the ships [[coffin ships]]. You hold on to the letter and count the days."
+        ],
+        lett: [
+          "You leave Ireland on a crowded ship. There is little food and water.",
+          "Many people get sick and die on the ship. You hold on to the letter and count the days."
+        ],
+        kilde: { tittel: "Fact: leaving Ireland", tekst: "During the famine, more than a million Irish people chose to [[emigrate]], most of them to the USA, Canada and Britain. Many of the ships were overcrowded, and thousands died of disease on the way. In 1847, the quarantine station at Grosse Île in Canada was overwhelmed by sick passengers." },
+        valg: [{ t: "Arrive in America.", til: "slutt-boston" }]
+      },
+      "slutt-boston": {
+        slutt: "A new life in Boston",
+        tekst: [
+          "After six weeks at sea, you arrive in Boston. Your cousin takes you to a crowded house near the harbour where Irish families live ten to a room. You find work as a maid for a rich family. Some shops have signs in the window: «No Irish need apply.»",
+          "Every month you send a few dollars home in a letter. In 1849 you have saved enough to pay for a ticket for your brother Michael.",
+          "**What happened:** Irish immigrants faced a lot of prejudice in America. But they built churches, schools and communities. Today more than 30 million Americans say they have Irish ancestors."
+        ],
+        lett: [
+          "You arrive in Boston. You get a job as a maid. Some people do not like Irish immigrants.",
+          "You send money home. In 1849 your brother can come too.",
+          "**What happened:** Today more than 30 million Americans have Irish ancestors."
+        ]
+      },
+      "slutt-stay": {
+        slutt: "The ones who stayed",
+        tekst: [
+          "The rain in autumn 1847 brings a small, healthy potato harvest – but most families did not have seed potatoes left to plant. Your family survives. Many of your neighbours do not.",
+          "Years later, you tell your children about the empty cottages, the soup queues and the wheat carts going to the port. «Never forget», you say. «It was not only the blight that killed people. It was also the choices people in power made.»",
+          "**What happened:** About one million people died during the Great Famine (1845–1852), and over a million emigrated. Ireland's population fell by around a quarter, and it has still not reached the same level as before the famine."
+        ],
+        lett: [
+          "Your family survives. Many neighbours do not.",
+          "Later you tell your children: «It was not only the disease that killed people. It was also the choices of people in power.»",
+          "**What happened:** About one million people died, and over one million left Ireland."
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Why did a plant disease lead to such a huge disaster in Ireland?",
+        "Food was exported from Ireland during the famine. What does this tell us about the causes of the famine?",
+        "Was it right for Bridget to leave her family? What would you have done?",
+        "Where in the world do people suffer from hunger today, and why?"
+      ],
+      skriv: "Write Bridget's first letter home from Boston – or the letter her mother writes back.",
+      ekte: [
+        [true, "The potato blight from 1845, Black '47 and the soup kitchens of 1847."],
+        [true, "Around one million people died and over a million emigrated; food was still exported from Ireland."],
+        [true, "The «coffin ships» and the quarantine station at Grosse Île in Canada."],
+        [false, "Bridget, her family, the agent and the cousin in Boston are invented."]
+      ]
+    }
+  },
+
+  {
+    id: "midnight-delhi-1947", sprak: "en", tittel: "Midnight in Delhi", undertittel: "Delhi, August 1947 – January 1948", ikon: "🕛", farger: ["#ff9933", "#138808"],
+    tema: "en9-india", trinn: 9,
+    kort: "You are Zara, 14, in Delhi. At midnight India becomes free – but the country is being divided in two. Your family must decide whether to stay or leave.",
+    rolle: "You are **Zara Ahmed**, 14 years old. You live in Old Delhi with your parents and your little sister Noor. Your family is Muslim. Your best friend, **Simran**, lives in the house across the lane. Her family is Sikh. You have shared homework, kites and secrets since you were five. It is 14 August 1947.",
+    rolleLett: "You are **Zara**, 14. You live in Delhi. Your family is Muslim. Your best friend Simran is Sikh. It is August 1947.",
+    start: "midnight",
+    ord: {
+      "independence": "Freedom from being ruled by another country.",
+      "Partition": "The division of British India into two countries, India and Pakistan, in August 1947.",
+      "refugee": "A person who has been forced to leave their home because of war, danger or persecution.",
+      "border": "The line that separates two countries.",
+      "riots": "Violent fights in the streets between large groups of people.",
+      "secular": "Not connected to any religion. A secular state treats all religions equally."
+    },
+    noder: {
+      midnight: {
+        tekst: [
+          "Tonight the whole street is awake. On the radio, Jawaharlal Nehru's voice crackles: «At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom.» Fireworks explode over the rooftops. Simran grabs your hands and you dance in the lane.",
+          "But at home, Father is quiet. The British are not just leaving – they are dividing the country. Areas with a Muslim majority will become a new country, Pakistan. The [[border]] will run through Punjab, where Simran's family comes from. Nobody knows exactly where yet."
+        ],
+        lett: [
+          "At midnight India becomes free! There are fireworks, and you dance with Simran.",
+          "But the country is divided in two: India and Pakistan. Father is worried."
+        ],
+        kilde: { tittel: "Fact: independence and Partition", tekst: "After almost 200 years of British rule, India became independent at midnight between 14 and 15 August 1947. At the same time, British India was divided into India and Pakistan. This is called [[Partition]]. The exact border was not made public until 17 August – two days after independence." },
+        valg: [
+          { t: "Join Simran's family on the roof to watch the fireworks.", til: "roof" },
+          { t: "Stay with Father and listen to the news.", til: "news" }
+        ]
+      },
+      roof: {
+        tekst: [
+          "On the roof, Simran's grandmother hands out sweets. «Freedom!» she says, and kisses your forehead. Then she turns quiet. «Our village is near Lahore. If the border goes there …» She doesn't finish the sentence.",
+          "Simran whispers: «Promise we'll always be friends. Whatever happens.» You promise."
+        ],
+        lett: [
+          "On the roof, Simran's grandmother is happy, but worried about her village.",
+          "Simran says: «Promise we'll always be friends.» You promise."
+        ],
+        valg: [{ t: "Go home.", til: "september" }]
+      },
+      news: {
+        tekst: [
+          "Father turns the radio dial. From Punjab come reports of [[riots]]: villages burning, trains attacked, people fleeing in both directions. Hindus and Sikhs are leaving the new Pakistan. Muslims are leaving India.",
+          "«Our family has lived in Delhi for six generations», Father says. «Why should we leave?» Mother looks at Noor, who is asleep on the floor."
+        ],
+        lett: [
+          "On the radio you hear about violence in Punjab. Millions of people are fleeing.",
+          "«Our family has always lived in Delhi», says Father. «Why should we leave?»"
+        ],
+        valg: [{ t: "Try to sleep.", til: "september" }]
+      },
+      september: {
+        tekst: [
+          "In September 1947, the violence reaches Delhi. Thousands of [[refugee]]s arrive from Pakistan with terrible stories, and anger spreads. Shops are set on fire. Your school is closed. One night someone paints a sign on your door.",
+          "Then there is a knock. It is Simran's father. «Come to our house», he says quietly. «You'll be safer with us until this is over.» At the same time, Father's friend says the government is gathering Muslim families in the old fort, Purana Qila, where they will be protected – and where trains to Pakistan leave from."
+        ],
+        lett: [
+          "In September there is violence in Delhi too. Someone paints a sign on your door.",
+          "Simran's father says: «Hide in our house.» Others say: «Go to the camp in the old fort and take the train to Pakistan.»"
+        ],
+        kilde: { tittel: "Fact: the largest migration in history", tekst: "Between 10 and 20 million people were forced to leave their homes during [[Partition]] – one of the largest migrations in history. Estimates of how many were killed range from about 200,000 to two million. In Delhi, tens of thousands of Muslims sought shelter in camps at Purana Qila and Humayun's Tomb in the autumn of 1947." },
+        valg: [
+          { t: "Hide in Simran's house.", til: "hiding" },
+          { t: "Go to the camp at Purana Qila and take the train to Pakistan.", til: "train" }
+        ]
+      },
+      hiding: {
+        tekst: [
+          "For two weeks you live in Simran's back room. Her mother cooks for both families, and her brothers take turns watching the lane at night. Once, a group of men comes to the door asking about «the Muslims across the street». Simran's father tells them you have already left for Pakistan.",
+          "When the city slowly calms down, you go back to your house. The door is broken and many things are gone. But the walls are standing."
+        ],
+        lett: [
+          "You hide in Simran's house for two weeks. Her family protects you.",
+          "When it is calm, you go home. Many things are stolen, but the house is still there."
+        ],
+        valg: [{ t: "Decide what to do next.", til: "slutt-stay" }]
+      },
+      train: {
+        tekst: [
+          "The camp at Purana Qila is crowded with thousands of families sleeping on the ground. After ten days you board a train to Lahore. People sit on the roof and hang from the doors. The journey takes three days instead of one. You do not want to remember everything you see from the window.",
+          "Before you left, Simran pushed a small paper kite into your hand. «So you can fly it in Lahore», she said."
+        ],
+        lett: [
+          "The camp is very crowded. After ten days you take a crowded train to Lahore in Pakistan.",
+          "The journey is long and frightening. You hold the paper kite Simran gave you."
+        ],
+        valg: [{ t: "Arrive in Pakistan.", til: "slutt-lahore" }]
+      },
+      "slutt-stay": {
+        slutt: "Staying in Delhi",
+        tekst: [
+          "Your family decides to stay. In January 1948, Mahatma Gandhi goes on hunger strike in Delhi to stop the violence between Hindus, Muslims and Sikhs. After six days, community leaders promise to protect each other, and he ends the fast. Twelve days later, Gandhi is shot and killed by a Hindu extremist.",
+          "You and Simran grow up across the lane from each other. India's new constitution from 1950 says the country is [[secular]] – it does not belong to one religion.",
+          "**What happened:** Millions of Muslims stayed in India. Today India has one of the largest Muslim populations in the world. But the memories of Partition – and the tension between communities – are still part of politics in both India and Pakistan."
+        ],
+        lett: [
+          "Your family stays in Delhi. In January 1948, Gandhi stops eating to stop the violence. Soon after, he is killed.",
+          "You and Simran grow up as neighbours. India's constitution says all religions are equal.",
+          "**What happened:** Millions of Muslims stayed in India. But the memories of Partition are still painful."
+        ]
+      },
+      "slutt-lahore": {
+        slutt: "A new home in Lahore",
+        tekst: [
+          "In Lahore your family is given a house that a Hindu family left behind. On the shelf there is a photo of a girl about your age. You wonder where she is now – and if someone is living in your house in Delhi.",
+          "You write a letter to Simran. It takes months to arrive. Her answer comes the next spring: «I still look at your window every morning.» You write to each other for the rest of your lives, but you never see each other again.",
+          "**What happened:** For many years it was very difficult to travel between India and Pakistan. Families and friends were separated for ever. In recent years, people have started recording the stories of the last survivors of Partition, so that they are not forgotten."
+        ],
+        lett: [
+          "In Lahore you live in a house a Hindu family left. You wonder who lives in your house in Delhi now.",
+          "You write letters to Simran all your life, but you never meet again.",
+          "**What happened:** Partition separated millions of families and friends."
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Why was 15 August 1947 both a day of joy and a day of fear?",
+        "How did ordinary people like Simran's family make a difference during the violence?",
+        "Why do you think it was so hard to draw a border between India and Pakistan?",
+        "Compare Partition with other events where people have been forced to leave their homes. What is similar?"
+      ],
+      skriv: "Write the letter Zara sends to Simran – or Simran's answer.",
+      ekte: [
+        [true, "Independence at midnight 14–15 August 1947, Nehru's speech and the border being made public on 17 August."],
+        [true, "Between 10 and 20 million people forced to leave their homes; the camps at Purana Qila and Humayun's Tomb."],
+        [true, "Gandhi's hunger strike in Delhi in January 1948 and his murder on 30 January 1948."],
+        [false, "Zara, Simran and their families are invented."]
+      ]
+    }
   }
 ];
