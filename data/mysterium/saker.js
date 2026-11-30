@@ -483,5 +483,71 @@ LV.mysteriumSaker = [
       "**Gina Krog** var en av de fremste i kampen for kvinners rettigheter og redigerte bladet **Nylænde**. Hun døde året etter, i 1916, og fikk en offentlig begravelse. **Fredrikke Marie Qvam** ledet Landskvinnestemmeretsforeningen. **Anna Rogstad** møtte som første kvinne på Stortinget i 1911.",
       "Kampen var lang: Fra det første forslaget om kvinnestemmerett ble lagt fram i 1886, gikk det 27 år før alle kvinner fikk stemme ved stortingsvalg."
     ]
+  },
+  {
+    id: "encyclopedie-1752", tittel: "Det forbudte leksikonet – Paris 1752", sprak: "nb", niva: "medium", ikon: "📚", tema: "sf8-opplysningstiden",
+    intro: "Paris, februar 1752. Kongens råd har nettopp forbudt de to første bindene av det store leksikonet Encyclopédie – det mener at verket angriper kongen og kirken. Det går rykter om at politiet skal ransake og beslaglegge manuskriptene til neste bind. Men manuskriptene er allerede forsvunnet! En av fire personer har gjemt dem i sikkerhet. Hver av dem var på et eget sted og hadde en egen gjenstand.",
+    sporsmal: "Hvem gjemte manuskriptene, med hvilken gjenstand, og hvor?",
+    kategorier: [
+      { id: "p", navn: "Personer", elementer: [
+        { id: "diderot", navn: "Denis Diderot", ikon: "✒️", info: "Levde 1713–1784.", hint: "Filosof og hovedredaktør for Encyclopédie." },
+        { id: "dalembert", navn: "Jean d'Alembert", ikon: "📐", info: "Levde 1717–1783.", hint: "Matematiker og medredaktør. Han skrev innledningen til leksikonet." },
+        { id: "malesherbes", navn: "Malesherbes", ikon: "⚖️", info: "Levde 1721–1794.", hint: "Hadde ansvaret for sensuren av bøker i Frankrike fra 1750 – men var selv åpen for opplysningstidens ideer." },
+        { id: "geoffrin", navn: "Madame Geoffrin", ikon: "☕", info: "Levde 1699–1777.", hint: "Holdt en berømt salong der filosofene møttes, og støttet leksikonet med penger." }
+      ] },
+      { id: "t", navn: "Gjenstander", elementer: [
+        { id: "penn", navn: "fjærpennen", ikon: "🪶" }, { id: "bok", navn: "matematikkboka", ikon: "📘" }, { id: "segl", navn: "seglet fra sensurkontoret", ikon: "🔴" }, { id: "tekanne", navn: "sølvtekanna", ikon: "🫖" }
+      ] },
+      { id: "s", navn: "Steder", elementer: [
+        { id: "arbeidsrom", navn: "redaktørens arbeidsrom", ikon: "🕯️" }, { id: "akademiet", navn: "Vitenskapsakademiet", ikon: "🏛️" }, { id: "hjem", navn: "sensurdirektørens eget hus", ikon: "🏠" }, { id: "salong", navn: "salongen i rue Saint-Honoré", ikon: "🛋️" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "Hovedredaktøren satt på arbeidsrommet sitt.", regel: ["med", ["p:diderot"], ["s:arbeidsrom"]] },
+      { tekst: "Matematikeren hadde matematikkboka.", regel: ["med", ["p:dalembert"], ["t:bok"]] },
+      { tekst: "Matematikkboka lå i Vitenskapsakademiet.", regel: ["med", ["t:bok"], ["s:akademiet"]] },
+      { tekst: "Vertinnen var i salongen sin.", regel: ["med", ["p:geoffrin"], ["s:salong"]] },
+      { tekst: "Seglet fra sensurkontoret var ikke på arbeidsrommet.", regel: ["ikke", ["t:segl"], ["s:arbeidsrom"]] },
+      { tekst: "Sølvtekanna var verken i akademiet eller på arbeidsrommet.", regel: ["ikke", ["t:tekanne"], ["s:akademiet", "s:arbeidsrom"]] },
+      { tekst: "Den som hadde ansvaret for sensuren, hadde ikke tekanna.", regel: ["ikke", ["p:malesherbes"], ["t:tekanne"]] }
+    ],
+    svar: { tekst: "Manuskriptene ble gjemt i huset til sensurdirektøren selv – det siste stedet politiet ville lete.", element: "s:hjem" },
+    losning: { diderot: { t: "penn", s: "arbeidsrom" }, dalembert: { t: "bok", s: "akademiet" }, malesherbes: { t: "segl", s: "hjem" }, geoffrin: { t: "tekanne", s: "salong" } },
+    historie: [
+      "Gåten er oppdiktet, men personene og forbudet er ekte. **Encyclopédie** var et enormt leksikon som skulle samle all kunnskap og vise at fornuft og vitenskap kunne forbedre samfunnet. Det første bindet kom i 1751. I februar 1752 forbød kongens råd de to første bindene, men arbeidet fortsatte – og til slutt ble verket på over 70 000 artikler.",
+      "**Denis Diderot** og **Jean d'Alembert** var redaktører. **Malesherbes** hadde ansvaret for sensuren fra 1750, men hjalp likevel ofte leksikonet. Ifølge en kjent fortelling advarte han Diderot før en ransaking og tilbød seg å gjemme papirene hans. **Madame Geoffrin** holdt salong for filosofene og støttet prosjektet økonomisk.",
+      "Opplysningstidens ideer om fornuft, ytringsfrihet og maktfordeling fikk stor betydning for revolusjonene i Amerika og Frankrike – og for Grunnloven i 1814."
+    ]
+  },
+  {
+    id: "nordsjoen-1969", tittel: "Hemmeligheten fra Nordsjøen – 1969", sprak: "nb", niva: "easy", ikon: "🛢️", tema: "sf10-norge-etter-1945",
+    intro: "Desember 1969. Det går rykter om at boreriggen Ocean Viking har funnet olje i Nordsjøen – mye olje. Resultatene er strengt hemmelige, for mange selskaper og land vil gjerne vite hva som er funnet. En mappe med de første resultatene forsvinner! Det viser seg at en av tre personer har gjemt den for å hindre at den lekker ut. Hver av dem var på et eget sted og hadde en egen gjenstand.",
+    sporsmal: "Hvem gjemte mappen, med hvilken gjenstand, og hvor?",
+    kategorier: [
+      { id: "p", navn: "Personer", elementer: [
+        { id: "borten", navn: "Per Borten", ikon: "🇳🇴", info: "Levde 1913–2005.", hint: "Statsminister fra 1965 til 1971." },
+        { id: "evensen", navn: "Jens Evensen", ikon: "⚖️", info: "Levde 1917–2004.", hint: "Jurist. Han ledet arbeidet med reglene for den norske kontinentalsokkelen og forhandlet om grensene i Nordsjøen." },
+        { id: "alkasim", navn: "Farouk Al-Kasim", ikon: "🪨", info: "Levde 1934–2021.", hint: "Geolog fra Irak som kom til Norge i 1968. Han ble en av arkitektene bak den norske oljeforvaltningen." }
+      ] },
+      { id: "t", navn: "Gjenstander", elementer: [
+        { id: "borekjerne", navn: "borekjernen", ikon: "🧪" }, { id: "kart", navn: "kartet over midtlinja", ikon: "🗺️" }, { id: "telex", navn: "telexmeldingen", ikon: "📠" }
+      ] },
+      { id: "s", navn: "Steder", elementer: [
+        { id: "rigg", navn: "boreriggen Ocean Viking", ikon: "🛢️" }, { id: "departementet", navn: "Industridepartementet", ikon: "🏢" }, { id: "kontoret", navn: "statsministerens kontor", ikon: "🏛️" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "Statsministeren var på kontoret sitt.", regel: ["med", ["p:borten"], ["s:kontoret"]] },
+      { tekst: "Juristen som forhandlet om grensene i Nordsjøen, var ikke ute på riggen.", regel: ["ikke", ["p:evensen"], ["s:rigg"]] },
+      { tekst: "Telexmeldingen kom fram til statsministerens kontor.", regel: ["med", ["t:telex"], ["s:kontoret"]] },
+      { tekst: "Kartet over midtlinja lå ikke ute på riggen.", regel: ["ikke", ["t:kart"], ["s:rigg"]] }
+    ],
+    svar: { tekst: "Mappen ble funnet gjemt sammen med borekjernen – ute på riggen.", element: "t:borekjerne" },
+    losning: { borten: { t: "telex", s: "kontoret" }, evensen: { t: "kart", s: "departementet" }, alkasim: { t: "borekjerne", s: "rigg" } },
+    historie: [
+      "Gåten er oppdiktet, men personene og funnet er ekte. I 1963 erklærte Norge at havbunnen utenfor kysten tilhørte Norge, og i 1965 ble Norge og Storbritannia enige om å dele Nordsjøen etter **midtlinjeprinsippet**. **Jens Evensen** ledet arbeidet med reglene for den norske sokkelen.",
+      "Høsten 1969 fant riggen **Ocean Viking**, som boret for det amerikanske selskapet Phillips, olje i Nordsjøen. Julaften 1969 ble det klart at funnet – **Ekofisk** – var drivverdig. Produksjonen startet i 1971.",
+      "**Farouk Al-Kasim** kom til Norge i 1968 og ble senere ressursdirektør i Oljedirektoratet, som ble opprettet i 1972 – samme år som Statoil. Han regnes som en av dem som sørget for at Norge fikk god kontroll over oljeressursene. Statsminister **Per Borten** ledet regjeringen da funnet ble gjort."
+    ]
   }
 ];

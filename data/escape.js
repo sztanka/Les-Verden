@@ -615,5 +615,81 @@ LV.escape = [
       "Parisavtalen (desember 2015): godt under 2 grader, helst 1,5 grader.",
       "Forskningsstasjonen og Ingrid er oppdiktet."
     ]
+  },
+  {
+    id: "menneskerettighetsarkivet", sprak: "nb", ikon: "🇺🇳", farger: ["#1d3557", "#a8dadc"], tema: "sf10-fn-menneskerettigheter", trinn: 10,
+    tittel: "Menneskerettighetsarkivet", sted: "FN-bygningen i New York",
+    kort: "Du er med på et ungdomsmøte i FN og blir låst inne i arkivet – sammen med en kopi av verdenserklæringen fra 1948. Kommer du deg ut før Generalforsamlingen starter?",
+    intro: "Du er en av de norske ungdomsdelegatene på et ungdomsmøte i FN-bygningen i New York. I en pause går du inn i et lite arkivrom med glassmontre og gamle dokumenter. Midt i rommet ligger en kopi av Verdenserklæringen om menneskerettighetene. Da du snur deg, er døra låst. En arkivar har festet en lapp på innsiden: «Dette rommet åpnes bare for den som kjenner rettighetene sine.» Om en time starter møtet i Generalforsamlingen – og du skal holde innlegg.",
+    laser: [
+      { tittel: "Lås 1: Tidslinjen", type: "rekke",
+        tekst: ["På veggen henger en tidslinje, men noen har tatt ned brikkene. De ligger på gulvet:", "> 1945: FN blir grunnlagt etter andre verdenskrig.\n> 2015: FN vedtar 17 bærekraftsmål.\n> 1920: Folkeforbundet blir opprettet etter første verdenskrig.\n> 1989: FN vedtar barnekonvensjonen.\n> 1948: Generalforsamlingen vedtar Verdenserklæringen om menneskerettighetene.", "Skuffen åpnes når brikkene henger i riktig rekkefølge."],
+        oppgave: "Sett hendelsene i riktig rekkefølge.",
+        rekke: ["Folkeforbundet blir opprettet", "FN blir grunnlagt", "Verdenserklæringen om menneskerettighetene", "Barnekonvensjonen", "Bærekraftsmålene"],
+        hint: "Se på årstallene: 1920, 1945, 1948, 1989 og 2015.", forklaring: "Folkeforbundet klarte ikke å hindre en ny verdenskrig. Derfor ble FN grunnlagt i 1945 med et sterkere sikkerhetsråd. Tre år senere kom verdenserklæringen." },
+      { tittel: "Lås 2: Erklæringen", type: "kode",
+        tekst: ["I skuffen ligger et ark om erklæringen:", "> Verdenserklæringen om menneskerettighetene ble vedtatt av FNs generalforsamling i Paris 10. desember 1948. Arbeidet ble ledet av Eleanor Roosevelt. Erklæringen har en innledning og 30 artikler. Den første artikkelen sier: «Alle mennesker er født frie og med samme menneskeverd og menneskerettigheter.»", "Låsen på montren har to hjul."],
+        oppgave: "Hvor mange artikler har verdenserklæringen?", svar: ["30", "tretti"], hint: "Tallet står i den tredje setningen.", forklaring: "Erklæringen har 30 artikler. 10. desember er blitt Menneskerettighetsdagen – og samme dag deles Nobels fredspris ut i Oslo." },
+      { tittel: "Lås 3: Artiklene", type: "par",
+        tekst: ["I montren ligger fire kort med utdrag fra erklæringen:", "> **Artikkel 4:** Ingen må holdes i slaveri eller trelldom.\n> **Artikkel 5:** Ingen må utsettes for tortur eller grusom, umenneskelig eller nedverdigende behandling.\n> **Artikkel 19:** Enhver har rett til menings- og ytringsfrihet.\n> **Artikkel 26:** Enhver har rett til undervisning."],
+        oppgave: "Koble hver situasjon til artikkelen som beskytter den.",
+        par: [["En journalist blir fengslet for å kritisere regjeringen", "Artikkel 19 – ytringsfrihet"], ["En jente får ikke gå på skole", "Artikkel 26 – rett til undervisning"], ["Arbeidere blir holdt innestengt og tvunget til å jobbe uten lønn", "Artikkel 4 – forbud mot slaveri"], ["En fange blir slått for å tilstå", "Artikkel 5 – forbud mot tortur"]],
+        hint: "Les utdragene og tenk: Hvilken rettighet blir brutt i hver situasjon?", forklaring: "Verdenserklæringen er ikke en bindende lov, men mange av rettighetene er senere tatt inn i konvensjoner som landene har forpliktet seg til – og i Norges grunnlov." },
+      { tittel: "Lås 4: Sikkerhetsrådet", type: "valg",
+        tekst: ["Bak montren henger et skilt om FNs viktigste organ for fred og sikkerhet:", "> Sikkerhetsrådet har 15 medlemmer. Fem av dem er faste: USA, Russland, Kina, Storbritannia og Frankrike. De ti andre velges for to år om gangen.\n> For å vedta en sak må ni land stemme for. Men hvis bare ett av de fem faste medlemmene stemmer imot, faller forslaget. Dette kalles vetorett."],
+        oppgave: "Et forslag får 14 ja-stemmer. Det eneste landet som stemmer nei, er Kina. Hva skjer?",
+        valg: ["Forslaget faller, fordi Kina har vetorett", "Forslaget blir vedtatt, fordi flertallet stemte ja", "Generalforsamlingen må stemme over saken", "Kina blir kastet ut av Sikkerhetsrådet"], riktig: 0,
+        hint: "Les den siste setningen på skiltet.", forklaring: "Vetoretten gjør at stormaktene alltid må være enige. Det er en av grunnene til at FN ofte ikke klarer å stoppe kriger der en av stormaktene er involvert." },
+      { tittel: "Lås 5: Innlegget", type: "feil",
+        tekst: ["Til slutt finner du kladden til innlegget ditt i lomma. En venn har lagt inn fem fakta – men én av dem er feil. Ved døra henger et faktaark fra FN:", "> FN ble grunnlagt i 1945 og har i dag 193 medlemsland. Verdenserklæringen ble vedtatt 10. desember 1948. Sikkerhetsrådet har 15 medlemmer, og de fem faste har vetorett."],
+        oppgave: "Hvilken påstand i kladden er feil?",
+        setninger: ["FN ble grunnlagt i 1945.", "FN har i dag 193 medlemsland.", "Alle de 15 medlemmene i Sikkerhetsrådet har vetorett.", "Verdenserklæringen ble vedtatt 10. desember 1948.", "Eleanor Roosevelt ledet arbeidet med erklæringen."], riktig: 2,
+        hint: "Hvor mange av medlemmene i Sikkerhetsrådet har vetorett ifølge faktaarket?", forklaring: "Bare de fem faste medlemmene har vetorett. Mange land mener at Sikkerhetsrådet bør reformeres, fordi det fortsatt speiler maktforholdene etter andre verdenskrig." }
+    ],
+    slutt: "Døra går opp, og du løper gjennom de lange korridorene. Du rekker det! Da det blir din tur, går du opp på talerstolen og begynner med artikkel 1: «Alle mennesker er født frie og med samme menneskeverd og menneskerettigheter.» Salen er stille, og du kjenner at ordene fra 1948 fortsatt betyr noe.",
+    kontroller: [
+      "Årstall: Folkeforbundet 1920, FN 1945, verdenserklæringen 10. desember 1948, barnekonvensjonen 1989, bærekraftsmålene 2015.",
+      "30 artikler; artikkel 4, 5, 19 og 26.",
+      "Sikkerhetsrådet: 15 medlemmer, fem faste med vetorett, ni stemmer for vedtak. FN har 193 medlemsland.",
+      "Arkivrommet og ungdomsmøtet er oppdiktet."
+    ]
+  },
+  {
+    id: "vinterpalasset", sprak: "nb", ikon: "🏰", farger: ["#6a040f", "#ffba08"], tema: "sf9-russiske-revolusjonen", trinn: 9,
+    tittel: "Vinterpalasset", sted: "Petrograd, 25. oktober 1917",
+    kort: "Du er kjøkkenhjelp i Vinterpalasset natten bolsjevikene stormer det. Klarer du å finne veien ut gjennom fem låste dører?",
+    intro: "Det er kveld 25. oktober 1917 i Petrograd. Du er 15 år og jobber på kjøkkenet i Vinterpalasset, der ministrene i den provisoriske regjeringen har gjemt seg. Utenfor står tusenvis av rødegardister og soldater. Krysseren Aurora har nettopp avfyrt et skudd på Neva. En gammel tjener gir deg en nøkkelknippe: «Gå gjennom tjenestegangene og ut på baksiden. Men alle dørene er låst – og jeg husker ikke kodene, bare gåtene.»",
+    laser: [
+      { tittel: "Lås 1: Året 1917", type: "rekke",
+        tekst: ["På kjøkkenveggen henger avisoppslag fra året som har gått. Noen har revet dem ned:", "> 3. april: Lenin kommer tilbake fra eksil og blir hyllet på Finlandstasjonen.\n> 2. mars: Tsar Nikolaj 2. gir fra seg tronen.\n> 25. oktober: Bolsjevikene tar makten.\n> 23. februar: Kvinner i brødkø og streikende arbeidere går ut i gatene – Februarrevolusjonen begynner.\n> Juli: Aleksandr Kerenskij blir leder for den provisoriske regjeringen."],
+        oppgave: "Sett hendelsene i 1917 i riktig rekkefølge.",
+        rekke: ["Februarrevolusjonen begynner", "Tsaren gir fra seg tronen", "Lenin kommer tilbake til Petrograd", "Kerenskij blir leder for den provisoriske regjeringen", "Bolsjevikene tar makten"],
+        hint: "Februar, mars, april, juli og oktober.", forklaring: "Datoene er etter den gamle russiske kalenderen. Etter februarrevolusjonen styrte en provisorisk (midlertidig) regjering, men den fortsatte krigen mot Tyskland – og mistet støtte." },
+      { tittel: "Lås 2: Kalenderen", type: "kode",
+        tekst: ["På neste dør henger en kalender. Under har noen skrevet:", "> Russland bruker fortsatt den gamle julianske kalenderen. Den ligger 13 dager etter kalenderen resten av Europa bruker.\n> I dag er det 25. oktober her i Petrograd.\n> I Paris og London er det allerede november.", "Kodelåsen spør: *Hvilken dato i november er det i dag etter vår kalender?*"],
+        oppgave: "Hvilken dato i november? Skriv bare tallet.", svar: ["7", "7.", "sju", "syv"], hint: "Oktober har 31 dager. 25 + 13 = 38. Hvor mange dager inn i november er det?", forklaring: "25. oktober + 13 dager = 7. november. Derfor feiret Sovjetunionen «oktoberrevolusjonen» 7. november. Bolsjevikene innførte vår kalender i 1918." },
+      { tittel: "Lås 3: Ordene", type: "par",
+        tekst: ["I en skuff ligger en ordliste som en student har laget for å forstå politikken:", "> **Bolsjevikene:** Lenins parti. De ville ha revolusjon nå, ledet av et lite parti av profesjonelle revolusjonære.\n> **Mensjevikene:** Også sosialister, men de mente at Russland måtte vente med en sosialistisk revolusjon.\n> **Sovjet:** Et råd valgt av arbeidere og soldater. Petrogradsovjeten hadde stor makt i 1917.\n> **Den provisoriske regjeringen:** Den midlertidige regjeringen som tok over etter tsaren."],
+        oppgave: "Koble hvert ord til riktig forklaring.",
+        par: [["Bolsjevikene", "Lenins parti som ville ha revolusjon straks"], ["Mensjevikene", "Sosialister som ville vente med revolusjonen"], ["Sovjet", "Et råd valgt av arbeidere og soldater"], ["Den provisoriske regjeringen", "Den midlertidige regjeringen etter tsaren"]],
+        hint: "Les ordlista i skuffen.", forklaring: "«Bolsjevik» betyr «flertall» og «mensjevik» betyr «mindretall» – etter en avstemning i partiet i 1903. Ordet «sovjet» ga senere navn til hele landet: Sovjetunionen." },
+      { tittel: "Lås 4: Slagordet", type: "valg",
+        tekst: ["På innsiden av neste dør er en plakat klistret opp. Den er revet halvveis, men du kan lese:", "> FRED, JORD OG BRØD!\n> Soldater: Bolsjevikene vil gi dere fred – nå!\n> Bønder: Jorda til dem som dyrker den!\n> Arbeidere: Brød og kontroll over fabrikkene!", "Under har tjeneren skrevet: *Hvorfor gikk så mange soldater over til bolsjevikene?*"],
+        oppgave: "Hvorfor fikk bolsjevikene støtte fra så mange soldater?",
+        valg: ["De lovet å få Russland ut av første verdenskrig", "De lovet soldatene høyere lønn", "De ville gjeninnsette tsaren", "De lovet å vinne krigen mot Tyskland"], riktig: 0,
+        hint: "Hva lover plakaten soldatene?", forklaring: "Millioner av russiske soldater hadde falt i krigen. Den provisoriske regjeringen ville fortsette krigen, men bolsjevikene lovet fred. I mars 1918 sluttet Russland fred med Tyskland i Brest-Litovsk – og ga fra seg store landområder." },
+      { tittel: "Lås 5: Feilen i avisa", type: "feil",
+        tekst: ["Ved bakdøra ligger morgendagens avis, allerede trykt av bolsjevikene. En utenlandsk journalist har skrevet sitt eget sammendrag i margen – med en feil. Først leser du den gamle tjenerens notat:", "> Tsaren ga fra seg tronen i mars. Nå er det den provisoriske regjeringen som blir styrtet. Ministrene blir arrestert her i palasset i natt."],
+        oppgave: "Hvilken setning i journalistens sammendrag er feil?",
+        setninger: ["Bolsjevikene tok makten i Petrograd i oktober 1917.", "Tsar Nikolaj 2. ble avsatt i oktoberrevolusjonen.", "Ministrene i den provisoriske regjeringen ble arrestert i Vinterpalasset.", "Lenin ledet bolsjevikene.", "Bolsjevikene lovet «fred, jord og brød»."], riktig: 1,
+        hint: "Når ga tsaren fra seg tronen ifølge tjenerens notat?", forklaring: "Tsaren abdiserte etter februarrevolusjonen, ikke i oktober. Det er en vanlig misforståelse at bolsjevikene styrtet tsaren – de styrtet den provisoriske regjeringen." }
+    ],
+    slutt: "Bakdøra går opp, og du står ute i den kalde natta ved Neva. Bak deg høres rop og glass som knuses. I morgen tidlig kunngjør Lenin at sovjetene har tatt makten. Ingen vet ennå at det som kommer – borgerkrig, sult og et nytt diktatur – vil vare i over 70 år.",
+    kontroller: [
+      "Datoene etter gammel russisk kalender: 23. februar, 2. mars, 3. april, juli og 25. oktober 1917 (= 7. november etter vår kalender).",
+      "Krysseren Aurora og arrestasjonen av ministrene i Vinterpalasset.",
+      "Brest-Litovsk mars 1918.",
+      "Kjøkkenhjelpen, tjeneren og journalisten er oppdiktet."
+    ]
   }
 ];

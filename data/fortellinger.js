@@ -3305,5 +3305,325 @@ LV.fortellinger = [
         [false, "Arne, faren hans, formannen og den unge politimannen er oppdiktet."]
       ]
     }
+  },
+  {
+    id: "boston-1770", tittel: "Lærlingen i Boston", undertittel: "Boston, 1770–1776", ikon: "🖨️", farger: ["#1b2a49", "#c8553d"],
+    tema: "sf8-amerikanske-revolusjonen", trinn: 8,
+    kort: "Du er Thomas, 14 år og lærling hos en boktrykker i Boston. Trykkpressen kan spre ideer om frihet – eller om lojalitet til kongen. Hvem trykker du for?",
+    rolle: "Du er **Thomas Hale**, 14 år. Du er [[lærling]] hos boktrykkeren Mr. Greene i Boston, en av de største byene i de britiske [[koloniene]] i Nord-Amerika. Du setter bokstaver, blander trykksverte og leverer aviser. Det er mars 1770.",
+    rolleLett: "Du er **Thomas**, 14 år. Du jobber i et trykkeri i Boston i Amerika. Amerika er en britisk koloni. Det er 1770.",
+    start: "massakren",
+    ord: {
+      "lærling": "En ung person som lærer et yrke ved å arbeide hos en mester.",
+      "koloniene": "De 13 britiske koloniene langs østkysten av Nord-Amerika, styrt fra London.",
+      "patriot": "En kolonist som ville ha mer selvstyre – og etter hvert full uavhengighet fra Storbritannia.",
+      "lojalist": "En kolonist som ville være lojal mot den britiske kongen.",
+      "propaganda": "Informasjon som er laget for å påvirke folks meninger, ofte ved å overdrive eller vise bare én side.",
+      "brosjyre": "Et lite trykt hefte med meninger og argumenter, på engelsk «pamphlet».",
+      "milits": "Vanlige borgere som er klare til å kjempe som soldater ved behov."
+    },
+    noder: {
+      massakren: {
+        tekst: [
+          "Det er 6. mars 1770. Kvelden før skjøt britiske soldater inn i en sint folkemengde på King Street. Fem kolonister ble drept. Hele byen koker.",
+          "Sølvsmeden Paul Revere kommer inn i trykkeriet med et kobberstikk: soldater på rekke som skyter på fredelige borgere, og en tekst øverst – «The Bloody Massacre». «Trykk hundre av disse», sier han.",
+          "Rett etter kommer en britisk offiser. Han vil ha trykt en forklaring på at soldatene ble angrepet med stein og is først og skjøt i selvforsvar. Mr. Greene ser på deg: «Velg du. Jeg skal på børsen.»"
+        ],
+        lett: [
+          "Britiske soldater har skutt og drept fem kolonister i Boston.",
+          "Paul Revere vil ha trykt et bilde som viser soldatene som mordere. En britisk offiser vil ha trykt at soldatene forsvarte seg.",
+          "Mesteren din sier: «Velg du.»"
+        ],
+        kilde: { tittel: "Fakta: Boston-massakren", tekst: "5. mars 1770 skjøt britiske soldater inn i en folkemengde som kastet snøballer, is og stein mot dem. Fem mennesker døde. Paul Reveres bilde av hendelsen ble spredt over hele koloniene og var sterk [[propaganda]]: Det viste soldatene som skjøt på ordre mot rolige borgere. Senere ble soldatene forsvart i retten av advokaten John Adams – som selv var [[patriot]]. De fleste ble frikjent." },
+        valg: [
+          { t: "Trykke Reveres bilde.", til: "patriot" },
+          { t: "Trykke offiserens forklaring.", til: "lojalist" }
+        ]
+      },
+      patriot: {
+        tekst: [
+          "Bildet selger som varmt brød. Snart blir du med Mr. Greene på møter i en kjeller der en gruppe som kaller seg Sons of Liberty, diskuterer britiske skatter. «Ingen skatt uten representasjon!» roper de. Kolonistene betaler skatt til London, men har ingen representanter i parlamentet der.",
+          "I desember 1773 ligger tre skip med te i havna. Teen har en skatt som London har bestemt. En kveld kommer en mann inn med svart sminke i ansiktet og en øks i hånda. «Vi skal ned til havna i kveld. Blir du med, gutt?»"
+        ],
+        lett: [
+          "Du blir med på møter hos Sons of Liberty. «Ingen skatt uten representasjon!» roper de.",
+          "I desember 1773 ligger tre skip med te i havna. En mann spør: «Blir du med ned til havna i kveld?»"
+        ],
+        valg: [
+          { t: "Bli med til havna.", til: "teen" },
+          { t: "Se på fra kaia – du vil ikke bryte loven.", til: "kaia" }
+        ]
+      },
+      lojalist: {
+        tekst: [
+          "Offiseren betaler godt, og Mr. Greene får flere oppdrag for guvernøren. Men om natta knuser noen vinduet i trykkeriet. På døra står det malt: «TORY» – et skjellsord for [[lojalist]]er.",
+          "I januar 1774 ser du en mobb dra en tollbetjent ut på gata, smøre ham inn med tjære og rulle ham i fjær. Mr. Greene blir blek. «Neste gang kan det være oss», sier han."
+        ],
+        lett: [
+          "Mesteren din får mange oppdrag fra britene. Men noen knuser vinduet i trykkeriet.",
+          "Du ser en mobb angripe en britisk tollbetjent. Mesteren din blir redd."
+        ],
+        kilde: { tittel: "Fakta: lojalistene", tekst: "Ikke alle kolonister ville bryte med Storbritannia. Historikere anslår at rundt en av fem hvite kolonister var [[lojalist]]er. Mange var kjøpmenn, embetsmenn eller folk som var redde for uro. Lojalister ble ofte truet, og noen ble tjæret og fjæret av sinte mobber." },
+        valg: [
+          { t: "Fortsette å trykke for kongens folk.", til: "slutt-halifax" },
+          { t: "Si til Mr. Greene at du vil bytte side.", til: "straffen" }
+        ]
+      },
+      teen: {
+        tekst: [
+          "Det er 16. desember 1773. Dere er rundt hundre menn og gutter, noen kledd ut som mohawk-indianere. Stille går dere om bord i skipene. I tre timer bærer dere kister opp fra lasterommet, knuser dem med økser og tømmer teen i sjøen.",
+          "Ingen blir skadet, og ingenting annet blir stjålet. Neste morgen flyter havna full av te."
+        ],
+        lett: [
+          "16. desember 1773: Dere går om bord i skipene og kaster all teen i sjøen.",
+          "Ingen blir skadet. Neste morgen er havna full av te."
+        ],
+        kilde: { tittel: "Fakta: Boston Tea Party", tekst: "Natt til 17. desember 1773 tømte kolonister 342 kister med te i havna i Boston i protest mot teskatten. Mange var kledd ut for ikke å bli gjenkjent. Aksjonen gjorde regjeringen i London rasende." },
+        valg: [{ t: "Vente på svaret fra London.", til: "straffen" }]
+      },
+      kaia: {
+        tekst: [
+          "Fra kaia ser du skyggene på dekket og hører økser mot trekister. Ved siden av deg står en gammel kvinne. «Dette blir dyrt for oss alle», sier hun. «Men noen ganger må man ta en kostnad for friheten.»",
+          "Du vet ikke om du er enig. Men du vet at ingenting blir som før."
+        ],
+        lett: [
+          "Fra kaia ser du at teen blir kastet i sjøen.",
+          "En gammel kvinne sier: «Dette blir dyrt for oss alle.»"
+        ],
+        valg: [{ t: "Vente på svaret fra London.", til: "straffen" }]
+      },
+      straffen: {
+        tekst: [
+          "Svaret fra London kommer i 1774: Havna i Boston blir stengt til teen er betalt. Byen får en militær guvernør, og soldater skal innkvarteres i folks hjem. Kolonistene kaller lovene «de utålelige lovene».",
+          "Våren 1775 går det rykter om at britene skal marsjere til Concord for å ta våpenlagrene til [[milits]]en. Natt til 19. april rir Paul Revere ut for å advare. Dagen etter faller de første skuddene ved Lexington og Concord. Krigen har begynt."
+        ],
+        lett: [
+          "Britene straffer Boston: Havna blir stengt.",
+          "I april 1775 begynner krigen ved Lexington og Concord."
+        ],
+        kilde: { tittel: "Fakta: «de utålelige lovene»", tekst: "Som straff for Boston Tea Party vedtok parlamentet i London i 1774 lover som stengte havna i Boston og innskrenket selvstyret i Massachusetts. I stedet for å skremme kolonistene, fikk lovene dem til å stå sammen. Den første kontinentalkongressen møttes i Philadelphia samme år." },
+        valg: [
+          { t: "Melde deg til militsen.", til: "slutt-bunker" },
+          { t: "Bli i trykkeriet og kjempe med ord.", til: "slutt-sense" }
+        ]
+      },
+      "slutt-bunker": {
+        slutt: "Bunker Hill",
+        tekst: [
+          "17. juni 1775 ligger du i en skanse på Breed's Hill med et gammelt gevær. Britiske soldater i røde uniformer marsjerer opp bakken. «Ikke skyt før dere ser det hvite i øynene deres!» roper offiseren. To ganger driver dere dem tilbake. Den tredje gangen går dere tom for krutt og må flykte.",
+          "Britene vinner slaget – men taper over tusen mann. Du overlever med et sår i armen. For første gang tror du at kolonistene kan vinne.",
+          "**Slik gikk det:** Krigen varte til 1783. Med hjelp fra Frankrike vant amerikanerne, og USA ble et selvstendig land."
+        ],
+        lett: [
+          "Du kjemper i slaget ved Bunker Hill i juni 1775. Britene vinner, men mister mange soldater.",
+          "Du overlever. Nå tror du at kolonistene kan vinne.",
+          "**Slik gikk det:** Krigen varte til 1783. USA ble et selvstendig land."
+        ]
+      },
+      "slutt-sense": {
+        slutt: "Ordene som skapte et land",
+        tekst: [
+          "I januar 1776 kommer et lite hefte til trykkeriet: *Common Sense* av Thomas Paine. Han skriver at det er «absurd» at et kontinent skal styres av en øy, og at kolonistene bør bli helt uavhengige. Dere trykker natt og dag. Heftet blir solgt i over hundre tusen eksemplarer.",
+          "4. juli 1776 vedtar kongressen i Philadelphia uavhengighetserklæringen. Noen dager senere står du på torget i Boston med en nytrykt plakat og hører den bli lest høyt: «Alle mennesker er skapt like …»",
+          "**Tenk over:** Erklæringen sa at alle mennesker er skapt like. Men slaveriet fortsatte, og kvinner og urfolk fikk ikke de samme rettighetene. Hvem var «alle»?"
+        ],
+        lett: [
+          "I 1776 trykker dere heftet *Common Sense*. Det sier at kolonistene bør bli frie fra Storbritannia.",
+          "4. juli 1776 kommer uavhengighetserklæringen: «Alle mennesker er skapt like.»",
+          "**Tenk over:** Gjaldt det virkelig alle? Slaveriet fortsatte."
+        ]
+      },
+      "slutt-halifax": {
+        slutt: "Til Halifax",
+        tekst: [
+          "Krigen kommer, og Boston blir beleiret. I mars 1776 må britene gi opp byen. Mr. Greene pakker trykkpressen i kister, og dere går om bord i et britisk skip sammen med rundt tusen andre lojalister.",
+          "Fra relingen ser du Boston forsvinne. Du kommer aldri tilbake. I Halifax i Canada setter Mr. Greene opp et nytt trykkeri.",
+          "**Slik gikk det:** Under og etter krigen flyttet titusenvis av lojalister fra USA, mange til Canada. For dem var revolusjonen ikke en frigjøring, men et tap av hjem."
+        ],
+        lett: [
+          "I 1776 må britene forlate Boston. Du og mesteren reiser med dem til Halifax i Canada.",
+          "Du kommer aldri tilbake til Boston.",
+          "**Slik gikk det:** Titusenvis av lojalister flyttet fra USA, mange til Canada."
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Hvorfor var Paul Reveres bilde av Boston-massakren propaganda? Hvordan kan et bilde påvirke meningene våre?",
+        "Hva mente kolonistene med «ingen skatt uten representasjon»?",
+        "Hvordan kunne lojalister og patriots oppleve den samme revolusjonen så forskjellig?",
+        "«Alle mennesker er skapt like.» Hvem var ikke med i dette «alle» i 1776?"
+      ],
+      skriv: "Lag to forsider til en avis 17. desember 1773: én skrevet av en patriot og én av en lojalist.",
+      ekte: [
+        [true, "Boston-massakren 1770 og Paul Reveres bilde, Boston Tea Party 16. desember 1773 og lovene i 1774."],
+        [true, "Lexington og Concord (april 1775), Bunker Hill (juni 1775), Common Sense (januar 1776) og uavhengighetserklæringen 4. juli 1776."],
+        [true, "At rundt tusen lojalister forlot Boston med britene i mars 1776."],
+        [false, "Thomas, Mr. Greene og den gamle kvinnen på kaia er oppdiktet."]
+      ]
+    }
+  },
+
+  {
+    id: "flukten", tittel: "Flukten", undertittel: "Fra Valdoria til Norge – i dag", ikon: "🧳", farger: ["#264653", "#e76f51"],
+    tema: "sf9-migrasjon-flyktninger", trinn: 9,
+    kort: "Du er Nour, 15 år, fra det oppdiktede landet Valdoria. Krigen kommer til byen din, og familien må ta et umulig valg. Hvordan kommer du deg i sikkerhet?",
+    rolle: "Du er **Nour**, 15 år. Du bor i hovedstaden i **Valdoria** – et oppdiktet land – sammen med mor, far og lillebroren Sami. Du går i niende klasse og vil bli lege. Men det har vært borgerkrig i landet i to år, og nå nærmer kampene seg byen.",
+    rolleLett: "Du er **Nour**, 15 år, fra landet Valdoria. Landet er oppdiktet. Det er krig, og krigen kommer nærmere.",
+    start: "byen",
+    ord: {
+      "flyktning": "En person som har flyktet fra hjemlandet sitt fordi hen er forfulgt eller i fare, og som har fått beskyttelse i et annet land.",
+      "asylsøker": "En person som har søkt om beskyttelse i et annet land, men som ikke har fått svar ennå.",
+      "flyktningleir": "Et område, ofte med telt eller enkle hus, der mange flyktninger bor midlertidig.",
+      "kvoteflyktning": "En flyktning som et land har sagt ja til å ta imot, etter forslag fra FNs høykommissær for flyktninger (UNHCR).",
+      "UNHCR": "FNs høykommissær for flyktninger – FN-organisasjonen som beskytter og hjelper flyktninger.",
+      "smugler": "Her: en person som tar betalt for å frakte folk ulovlig over grenser.",
+      "mottak": "Et sted der asylsøkere bor mens de venter på svar.",
+      "enslig mindreårig": "En asylsøker under 18 år som kommer uten foreldre eller andre som har foreldreansvar."
+    },
+    noder: {
+      byen: {
+        tekst: [
+          "Skolen din er stengt. Om nettene hører dere eksplosjoner, og strømmen er borte flere timer hver dag. En kveld sitter far lenge ved kjøkkenbordet med telefonen.",
+          "«Onkel Karim reiser over grensen til Kessaria i morgen tidlig», sier han. «Han kan ta med seg én til. Vi har ikke penger til at alle kan reise nå.» Mor ser på deg. Hun gråter ikke, men hendene hennes skjelver."
+        ],
+        lett: [
+          "Det er krig. Skolen er stengt, og om natta hører dere eksplosjoner.",
+          "Onkel Karim skal flykte i morgen. Han kan ta med seg én person. Familien har ikke penger til flere."
+        ],
+        valg: [
+          { t: "Reise med onkel Karim.", til: "grensen" },
+          { t: "Si at du vil bli hos familien.", til: "bli" }
+        ]
+      },
+      bli: {
+        tekst: [
+          "Du blir. Tre uker senere treffer en rakett huset ved siden av. Ingen i familien din blir skadet, men vinduene knuses, og naboens hus er borte.",
+          "Neste morgen pakker dere det dere klarer å bære. Hele familien går sammen med tusenvis av andre mot grensen."
+        ],
+        lett: [
+          "Du blir hjemme. Men en rakett treffer huset ved siden av.",
+          "Hele familien flykter mot grensen sammen med tusenvis av andre."
+        ],
+        valg: [{ t: "Gå mot grensen.", til: "grensen" }]
+      },
+      grensen: {
+        tekst: [
+          "Etter to dager kommer dere til en stor [[flyktningleir]] i nabolandet Kessaria. Det er telt så langt øyet kan se. Vannet hentes i kanner, og det er kø for alt. En mann fra [[UNHCR]] registrerer navnet ditt og tar bilde av deg.",
+          "I leiren går ryktene: Noen sier det tar år å komme videre på lovlig vis. Andre har telefonnummeret til en [[smugler]] som kan ta folk over havet til Europa – for mye penger."
+        ],
+        lett: [
+          "Dere kommer til en stor flyktningleir i nabolandet. Det er telt overalt og kø for alt.",
+          "Noen sier det tar år å komme videre. Andre vil betale en smugler for å komme til Europa."
+        ],
+        kilde: { tittel: "Fakta: flyktninger i verden", tekst: "Ifølge UNHCR var over 120 millioner mennesker i verden drevet på flukt i 2024. De fleste flykter innenfor sitt eget land, eller til et naboland. Bare en liten del kommer til Europa. Mange bor i flyktningleirer i mange år." },
+        valg: [
+          { t: "Bli i leiren og håpe på å bli kvoteflyktning.", til: "kvote" },
+          { t: "Betale en smugler for å komme over havet.", til: "havet" }
+        ]
+      },
+      kvote: {
+        tekst: [
+          "Dagene blir til måneder, og månedene til år. Du hjelper til med å undervise de minste barna i leirteltet som er skole. Etter nesten to år blir dere kalt inn til intervju hos UNHCR, og så hos en delegasjon fra Norge.",
+          "Tre måneder senere kommer svaret: Dere er valgt ut som [[kvoteflyktning]]er. Dere skal til en liten kommune på Vestlandet."
+        ],
+        lett: [
+          "Du venter i leiren i nesten to år. Du hjelper de små barna med skole.",
+          "Så kommer svaret: Dere får komme til Norge som kvoteflyktninger."
+        ],
+        kilde: { tittel: "Fakta: kvoteflyktninger", tekst: "Hvert år bestemmer regjeringen og Stortinget hvor mange [[kvoteflyktning]]er Norge skal ta imot. UNHCR foreslår personer som har særlig behov for beskyttelse – for eksempel barn, syke eller folk som er i fare i landet de har flyktet til. De som kommer, blir bosatt i en kommune og får [[flyktning]]status med en gang." },
+        valg: [{ t: "Reise til Norge.", til: "slutt-skole" }]
+      },
+      havet: {
+        tekst: [
+          "Smugleren tar alle pengene familien har spart. En natt blir dere stuet inn i en gummibåt med femti andre. Den er laget for tjue. Motoren stopper midt på havet, og vannet begynner å komme inn.",
+          "Ved soloppgang ser dere et skip. Det er et redningsskip. Mannskapet trekker dere om bord én etter én. En kvinne legger et teppe rundt deg. Du skjelver og klarer ikke å slutte."
+        ],
+        lett: [
+          "Smugleren tar alle pengene. Dere blir satt i en overfylt gummibåt.",
+          "Motoren stopper, og vannet kommer inn. Et redningsskip finner dere."
+        ],
+        kilde: { tittel: "Fakta: farlige reiser", tekst: "Hvert år dør tusenvis av mennesker på vei over havet til Europa. [[smugler]]e tjener store penger på folk som er desperate, og båtene er ofte overfylte og dårlige. Mange europeiske land har strammet inn grensene, og debatten om hvordan Europa skal ta imot folk på flukt, er en av de vanskeligste i politikken." },
+        valg: [{ t: "Ta deg videre til Norge.", til: "ankomst" }]
+      },
+      ankomst: {
+        tekst: [
+          "Etter flere uker gjennom Europa – med tog, buss og til fots – kommer du til Norge. Du er alene nå; onkel Karim ble igjen i et annet land. Ved ankomstsenteret blir du registrert som [[enslig mindreårig]] [[asylsøker]]. Du får en seng på et [[mottak]] for ungdom.",
+          "Så kommer asylintervjuet. En saksbehandler og en tolk sitter overfor deg. «Fortell hvorfor du flyktet», sier saksbehandleren. Du kjenner at halsen snører seg sammen."
+        ],
+        lett: [
+          "Du kommer alene til Norge. Du søker asyl og bor på et mottak for ungdom.",
+          "Så kommer intervjuet. «Fortell hvorfor du flyktet», sier saksbehandleren."
+        ],
+        kilde: { tittel: "Fakta: å søke asyl i Norge", tekst: "En [[asylsøker]] må forklare hvorfor hen trenger beskyttelse. Utlendingsdirektoratet (UDI) vurderer søknaden etter norsk lov og FNs flyktningkonvensjon. Barn under 15 år som kommer alene, bor på omsorgssentre som barnevernet har ansvar for. Ungdom mellom 15 og 18 bor på egne [[mottak]] for [[enslig mindreårig]]e. Saksbehandlingen kan ta lang tid." },
+        valg: [
+          { t: "Fortelle alt – også det som er vondt å snakke om.", til: "intervju-alt" },
+          { t: "Svare kort fordi du er redd for å si noe feil.", til: "intervju-kort" }
+        ]
+      },
+      "intervju-alt": {
+        tekst: [
+          "Du forteller om eksplosjonene, om naboens hus, om båten. Tolken oversetter rolig. Noen ganger må dere ta en pause. Saksbehandleren skriver og stiller oppfølgingsspørsmål.",
+          "Etter intervjuet er du helt tom. Men du har sagt det."
+        ],
+        lett: [
+          "Du forteller alt. Det er vondt, men tolken og saksbehandleren er rolige.",
+          "Etterpå er du sliten. Men du har sagt det."
+        ],
+        valg: [{ t: "Vente på svaret.", til: "slutt-asyl" }]
+      },
+      "intervju-kort": {
+        tekst: [
+          "Du svarer «ja» og «nei» og «jeg vet ikke». Saksbehandleren legger fra seg pennen. «Det er helt vanlig å være redd her», sier hun. «Men vi trenger å forstå hva som har skjedd med deg. Ta den tiden du trenger.» Tolken nikker til deg.",
+          "Sakte begynner du å fortelle."
+        ],
+        lett: [
+          "Du svarer bare kort. Saksbehandleren sier: «Det er vanlig å være redd. Ta den tiden du trenger.»",
+          "Sakte begynner du å fortelle."
+        ],
+        valg: [{ t: "Vente på svaret.", til: "slutt-asyl" }]
+      },
+      "slutt-asyl": {
+        slutt: "Opphold",
+        tekst: [
+          "Etter åtte måneder på mottaket kommer brevet: Du har fått beskyttelse i Norge. Du blir bosatt i en kommune og begynner i en innføringsklasse på ungdomsskolen. Norsken er vanskelig – særlig alle de ulike måtene å si «jeg» på i dialektene.",
+          "Om kveldene snakker du med mor på video. Lillebroren din spør når du kommer hjem. Du vet ikke hva du skal svare.",
+          "**Tenk over:** Mange som flykter, får beskyttelse – men de mister hjemmet, vennene og ofte familien sin. Å være trygg er ikke det samme som å ha det bra."
+        ],
+        lett: [
+          "Etter åtte måneder får du lov til å bli i Norge. Du begynner på skolen og lærer norsk.",
+          "Du savner familien din. Lillebroren din spør når du kommer hjem.",
+          "**Tenk over:** Å være trygg er ikke det samme som å ha det bra."
+        ]
+      },
+      "slutt-skole": {
+        slutt: "Første skoledag",
+        tekst: [
+          "Det regner da flyet lander i Bergen. En kvinne fra kommunen møter dere med en paraply og et smil. Dere får en leilighet med tre rom, og far begynner på introduksjonsprogrammet for å lære norsk og finne jobb.",
+          "Første skoledag står du utenfor klasserommet. Det er stille da du kommer inn. Så sier en jente på første rad: «Hei! Du kan sitte her.» Hun heter Ingrid, og hun spiller håndball. Neste uke er du med på trening.",
+          "**Tenk over:** Hva kan klassen deres gjøre for at en ny elev skal føle seg velkommen?"
+        ],
+        lett: [
+          "Dere kommer til Norge og får en leilighet. Far begynner på norskkurs.",
+          "Første skoledag sier en jente: «Hei! Du kan sitte her.» Neste uke er du med på håndball.",
+          "**Tenk over:** Hva kan klassen deres gjøre for at nye elever skal føle seg velkomne?"
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Hvilke push- og pull-faktorer finner du i Nours historie?",
+        "Hva er forskjellen på en asylsøker, en flyktning og en kvoteflyktning?",
+        "Hvorfor tror du noen velger å betale smuglere, selv om reisen er farlig?",
+        "Hvordan bør Norge og Europa ta imot folk på flukt? Begrunn svaret ditt."
+      ],
+      skriv: "Skriv Nours første brev hjem til lillebroren Sami etter tre måneder i Norge.",
+      ekte: [
+        [true, "Over 120 millioner mennesker var drevet på flukt i verden i 2024 (UNHCR), og de fleste flykter til nabolandet eller innenfor sitt eget land."],
+        [true, "Ordningen med kvoteflyktninger, asylintervju, mottak for enslige mindreårige og introduksjonsprogrammet."],
+        [true, "At mange omkommer på farlige reiser over havet til Europa."],
+        [false, "Nour, familien, Valdoria og Kessaria er oppdiktet."]
+      ]
+    }
   }
 ];
