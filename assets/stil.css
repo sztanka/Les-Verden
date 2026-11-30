@@ -360,6 +360,7 @@ details.innholdsliste summary { cursor: pointer; font-weight: 700; }
   border-radius: 999px; padding: .2rem .6rem; min-height: 32px;
 }
 .les-avsnitt:hover { color: var(--tekst); }
+h2:has(> .les-avsnitt) { flex-wrap: wrap; overflow-wrap: anywhere; }
 .leses-na { background: var(--gul-lys); border-radius: 6px; box-shadow: 0 0 0 6px var(--gul-lys); }
 
 /* Ordforklaringer */
