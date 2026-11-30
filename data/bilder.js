@@ -24,6 +24,27 @@ LV.lisenser = {
   "byncsa4": ["CC BY-NC-SA 4.0", "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.no"]
 };
 LV.bilder = [
+  // ---------- 1848 – revolusjonsåret (bilder fra Store norske leksikon, bare fri lisens) ----------
+  { id: "r48-berlin-barrikader", fil: "r48-berlin-barrikader.jpg", kreditt: "Ukjent kunstner (1848–1850)", lisens: "pd", kilde: "https://snl.no/februarrevolusjonen", via: "Store norske leksikon",
+    steder: ["tema:sf8-1848:Folkenes vår"],
+    alt: "Fargelagt tegning av folk som kjemper bak en barrikade i en gate om natten, med svart-rød-gule flagg.",
+    nb: "Gatekampene i Berlin i mars 1848. Flagget i svart, rødt og gull var symbolet på drømmen om et samlet og fritt Tyskland." },
+  { id: "r48-thrane-ung", fil: "r48-thrane-ung.jpg", kreditt: "Ukjent kunstner / Roger Berg / Larvik museum", lisens: "bysa4", kilde: "https://snl.no/Marcus_Thrane", via: "Store norske leksikon",
+    steder: ["tema:sf8-1848:Marcus Thrane og arbeiderforeningene"],
+    alt: "Svart-hvitt litografi av en ung mann med mørkt hår og høy krage, i en innrammet ramme.",
+    nb: "Marcus Thrane som ung. Han var lærer og journalist før han startet arbeiderforeningene i 1848." },
+  { id: "r48-arbeiderforeningernes-blad", fil: "r48-arbeiderforeningernes-blad.jpg", kreditt: "Hadeland folkemuseum", lisens: "byncsa4", kilde: "https://snl.no/Marcus_Thrane", via: "Store norske leksikon",
+    steder: ["tema:sf8-1848:Marcus Thrane og arbeiderforeningene"],
+    alt: "Et gammelt, gulnet avisblad med overskriften «Arbeider-Foreningernes Blad».",
+    nb: "Arbeider-Foreningernes Blad var bevegelsens egen avis. På det meste hadde den rundt 6000 abonnenter, og mange flere leste den." },
+  { id: "r48-larvik-fane", fil: "r48-larvik-fane.jpg", kreditt: "Ukjent / Vestfoldarkivet", lisens: "bysa4", kilde: "https://snl.no/Arbeiderforeningene_-_Thranebevegelsen", via: "Store norske leksikon",
+    steder: ["tema:sf8-1848:Thranebevegelsen blir slått ned"],
+    alt: "Fane i silke med blå og røde kanter og et portrett av en mann i en laurbærkrans i midten.",
+    nb: "Fanen til Larvik arbeiderforening med portrett av Marcus Thrane. Selv om bevegelsen ble slått ned, ble Thrane hedret av arbeiderbevegelsen senere." },
+  { id: "r48-thrane-chicago", fil: "r48-thrane-chicago.jpg", kreditt: "Ukjent fotograf / Nasjonalbiblioteket", lisens: "pd", kilde: "https://snl.no/Marcus_Thrane", via: "Store norske leksikon",
+    steder: ["tema:sf8-1848:Thranebevegelsen blir slått ned"],
+    alt: "Gammelt fotografi av en eldre mann med skjegg som sitter i en stol med bena i kors.",
+    nb: "Marcus Thrane i Chicago rundt 1875. Etter sju år i fengsel utvandret han til USA i 1863, der han fortsatte å skrive." },
   // ---------- 1814 og Grunnloven (bilder fra Store norske leksikon, bare fri lisens) ----------
   { id: "g14-kieltraktaten-dansk", fil: "g14-kieltraktaten-dansk.jpg", kreditt: "Tom Jersø / Danmarks riksarkiv", lisens: "bysa2", kilde: "https://snl.no/Kieltraktaten", via: "Store norske leksikon",
     steder: ["tema:sf8-1814-grunnloven:Kielfreden"],
@@ -139,7 +160,7 @@ LV.bilder = [
     alt: "Gammelt bilde av en mann i uniform på en hvit hest, med soldater i bakgrunnen.",
     nb: "Karl Johan – den tidligere franske marskalken Bernadotte – ble svensk kronprins i 1810 og krevde Norge som belønning for å kjempe mot Napoleon." },
   { id: "np-wienerkongressen", fil: "np-wienerkongressen.jpg", kreditt: "Ukjent kunstner", lisens: "pd", kilde: "https://snl.no/Wienkongressen", via: "Store norske leksikon",
-    steder: ["tema:sf8-napoleon:Wienerkongressen"],
+    steder: ["tema:sf8-napoleon:Wienerkongressen", "tema:sf8-1848:Europa etter 1815"],
     alt: "Fargelagt tegning av mange menn i fine uniformer og frakker samlet rundt et bord i en stor sal.",
     nb: "Deltakerne på Wienerkongressen. Under tegningen står det på tysk at Europa blir «gjenfødt» gjennom de store herskerne i Wien." },
   { id: "np-wientraktaten", fil: "np-wientraktaten.jpg", kreditt: "Offisiell utgave av avtalen", lisens: "pd", kilde: "https://snl.no/Wienkongressen", via: "Store norske leksikon",

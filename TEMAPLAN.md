@@ -15,6 +15,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Den franske revolusjonen (`sf8-franske-revolusjonen`) – 1789 til Robespierres fall, videre i *Napoleon*
 - [x] Napoleon og napoleonskrigene (`sf8-napoleon`) – Code Napoléon, Trafalgar, Russland, Norge 1807–1814, Wienerkongressen
 - [x] 1814 og Grunnloven (`sf8-1814-grunnloven`) – Christian Frederik, Eidsvoll ↔ *Democracy in Britain*
+- [x] 1848 – revolusjonsåret (`sf8-1848`) – kortere tema: februarrevolusjonen, folkenes vår, Thranebevegelsen ↔ *Arbeiderbevegelsen* (9. trinn)
 - [x] Unionen med Sverige og 1905 (`sf8-unionen-1905`)
 - [x] Kart og kartlesing (`sf8-kart-og-kartlesing`)
 - [x] Klima- og vegetasjonssoner (`sf8-klima-og-vegetasjon`)

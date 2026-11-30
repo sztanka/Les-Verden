@@ -387,7 +387,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-napoleon", "sf8-opplysningstiden", "sf8-franske-revolusjonen", "sf8-amerikanske-revolusjonen", "sf8-unionen-1905", "en8-democracy-britain", "sf10-demokrati-diktatur"],
+  kobletTil: ["sf8-1848", "sf8-napoleon", "sf8-opplysningstiden", "sf8-franske-revolusjonen", "sf8-amerikanske-revolusjonen", "sf8-unionen-1905", "en8-democracy-britain", "sf10-demokrati-diktatur"],
 
   kilder: [
     { tittel: "Store norske leksikon: 1814 – det selvstendige Norges fødsel", url: "https://snl.no/1814" },

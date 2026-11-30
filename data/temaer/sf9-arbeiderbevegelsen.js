@@ -171,7 +171,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-industrialiseringen", "en9-victorian-era", "sf9-utvandringen", "sf10-mellomkrigstiden"],
+  kobletTil: ["sf8-1848", "sf9-industrialiseringen", "en9-victorian-era", "sf9-utvandringen", "sf10-mellomkrigstiden"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «arbeiderbevegelsen»", url: "https://snl.no/.search?query=arbeiderbevegelsen" },

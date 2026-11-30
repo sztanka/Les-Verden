@@ -67,6 +67,7 @@ LV.kompetansemal = {
     "sf8-franske-revolusjonen": ["s5", "s7"],
     "sf8-napoleon": ["s5", "s7"],
     "sf8-1814-grunnloven": ["s5", "s19"],
+    "sf8-1848": ["s5", "s7", "s19"],
     "sf8-unionen-1905": ["s5", "s7", "s19"],
     "sf8-kart-og-kartlesing": ["s1", "s2"],
     "sf8-klima-og-vegetasjon": ["s6", "s11"],

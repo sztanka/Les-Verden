@@ -1214,6 +1214,25 @@ window.LV.temaer = [
     ]
   },
   {
+    id: "sf8-1848",
+    fag: "samfunnsfag",
+    emne: "historie",
+    trinn: 8,
+    tittel: "1848 – revolusjonsåret",
+    kort: "Barrikader fra Paris til Wien – og Marcus Thrane som samlet husmenn og arbeidere i Norge.",
+    sted: { navn: "Berlin", lat: 52.52, lon: 13.4 },
+    bilde: "assets/bilder/commons/r48-berlin-barrikader.jpg",
+    bildeAlt: "Tegning av folk som kjemper bak en barrikade i Berlin i 1848",
+    kreditt: "Ukjent kunstner (public domain)",
+    kredittUrl: "https://snl.no/februarrevolusjonen",
+    kilde: "Store norske leksikon",
+    kildeUrl: "https://snl.no/februarrevolusjonen",
+    fakta: [
+      "I 1848 brøt det ut revolusjoner i nesten hele Europa på bare noen uker – bare Russland var nesten upåvirket.",
+      "Marcus Thranes arbeiderforeninger fikk på det meste rundt 25 000–30 000 medlemmer."
+    ]
+  },
+  {
     id: "sf8-unionen-1905",
     fag: "samfunnsfag",
     emne: "historie",
