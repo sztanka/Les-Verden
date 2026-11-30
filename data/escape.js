@@ -464,6 +464,80 @@ LV.escape = [
       "Berlin delt i sektorer 1945, blokaden og luftbroen 1948–49, muren 13. august 1961, Kennedys tale 26. juni 1963, muren åpnet 9. november 1989.",
       "Frau Weber, kartet og hendelsene i rommet er oppdiktet."
     ]
+  },
+  {
+    id: "kartrommet", sprak: "nb", ikon: "🧭", farger: ["#23413a", "#e9c46a"], tema: "sf8-kart-og-kartlesing", trinn: 8,
+    tittel: "Kartrommet", sted: "Et gammelt fyr på kysten",
+    kort: "Klassen er på tur til et gammelt fyr. Du går inn i fyrvokterens kartrom – og døra smeller igjen bak deg. Bare den som kan lese kart, kommer seg ut.",
+    intro: "Klassen er på ekskursjon til et gammelt fyr ytterst på kysten. Mens de andre spiser matpakke, sniker du deg opp den smale trappa til fyrvokterens kartrom. Rommet er fullt av gamle kart, et kompass og en kikkert. Plutselig blåser det opp, og døra smeller igjen. Den er låst med fem låser. På innsiden av døra har fyrvokteren skrevet: «Den som vil ut, må kunne lese kart.»",
+    laser: [
+      { tittel: "Lås 1: Kompassrosa", type: "valg",
+        tekst: ["På bordet står et stort messingkompass. Under glasset er det en kompassrose med de fire hovedretningene: **nord** (N), **øst** (Ø), **sør** (S) og **vest** (V). Mellom dem ligger retningene **nordøst**, **sørøst**, **sørvest** og **nordvest**.", "Ved siden av ligger en lapp fra fyrvokteren:", "> Fyret ligger rett nord for byen.\n> Båthuset ligger rett øst for fyret.\n> Jeg står ved båthuset og skal hjem til byen."],
+        oppgave: "Omtrent hvilken retning må fyrvokteren gå fra båthuset for å komme til byen?",
+        valg: ["Nordøst", "Sørvest", "Nordvest", "Sørøst"], riktig: 1,
+        hint: "Tegn en skisse: Byen nederst, fyret rett over byen, og båthuset til høyre for fyret. Hvilken vei må du gå fra båthuset?", forklaring: "Fra båthuset må du gå vestover (tilbake til fyret) og sørover (ned til byen) – altså mot sørvest. På kart er nord nesten alltid opp, øst til høyre, sør ned og vest til venstre." },
+      { tittel: "Lås 2: Målestokken", type: "kode",
+        tekst: ["I en skuff ligger et sjøkart med målestokk **1 : 50 000**. Under målestokken har fyrvokteren skrevet en forklaring:", "> Målestokk 1 : 50 000 betyr at 1 cm på kartet er 50 000 cm i virkeligheten. Det er 500 meter.", "Han har tegnet en blyantstrek fra fyret til uthavna. Du måler streken med linjalen på bordet: **6 cm**.", "Hengelåsen på neste skap har et tallhjul for kilometer."],
+        oppgave: "Hvor mange kilometer er det fra fyret til uthavna i virkeligheten?", svar: ["3", "3 km", "3km", "tre", "3 kilometer"], hint: "1 cm er 500 meter. Hvor mye er 6 cm? Og hvor mange kilometer er det?", forklaring: "6 × 500 m = 3000 m = 3 km. Jo større tallet etter kolon er, jo mer av virkeligheten får plass på kartet – og jo færre detaljer ser du. Turkart har ofte målestokk 1 : 50 000 eller 1 : 25 000." },
+      { tittel: "Lås 3: Tegnforklaringen", type: "par",
+        tekst: ["I skapet ligger et turkart. Tegnforklaringen er revet av, men fyrvokteren har skrevet stikkord på baksiden:", "> Det blå er alt som er vått.\n> De brune, buede linjene viser hvor høyt det er.\n> Små svarte firkanter er hus og andre bygninger.\n> Røde eller oransje streker er de store veiene."],
+        oppgave: "Koble hvert kartsymbol til det det betyr.",
+        par: [["Blå farge", "Vann: hav, innsjøer og elver"], ["Brune, buede linjer", "Høydekurver – viser høyden i terrenget"], ["Små svarte firkanter", "Bygninger"], ["Røde eller oransje streker", "Store veier"]],
+        hint: "Les stikkordene på baksiden av kartet én etter én.", forklaring: "Tegnforklaringen forteller hva fargene og symbolene betyr. De fleste kart har den samme logikken: blått for vann, brunt for terreng og høyde, svart for det mennesker har bygd." },
+      { tittel: "Lås 4: Høydekurvene", type: "kode",
+        tekst: ["På veggen henger et kart over fjellet Varden bak fyret. Nede i hjørnet står det: **Ekvidistanse 20 m.** Fyrvokteren har forklart:", "> Ekvidistansen er høydeforskjellen mellom to høydekurver. Her er det 20 meter mellom hver kurve.\n> Den første kurven er 20 meter over havet.\n> Jo tettere kurvene ligger, jo brattere er det.", "Du teller høydekurvene fra havet og opp til toppen av Varden: Toppen ligger innenfor den **12. kurven**.", "Kodelåsen på kisten har tre siffer."],
+        oppgave: "Hvor mange meter over havet er toppen av Varden – minst?", svar: ["240", "240 m", "240m", "240 meter"], hint: "Hver kurve er 20 meter høyere enn den forrige. Hva er 12 × 20?", forklaring: "12 × 20 m = 240 m. Toppen er minst 240 meter over havet, men lavere enn 260 meter – ellers ville det vært en 13. kurve. På nordsiden ligger kurvene tett: Der er det bratt. Ser du kurvene langt fra hverandre, er det slakt." },
+      { tittel: "Lås 5: Rutenettet", type: "rutenett",
+        tekst: ["I kisten ligger fyrvokterens siste lapp – og et kart delt i ruter med bokstaver og tall:", "> Reservenøkkelen ligger i båthuset.\n> Det er to båthus på kartet, men nøkkelen ligger i det som står rett sør for fyret.\n> Fyret står i rute E2.", "Hver rute har en bokstav (kolonne) og et tall (rad), akkurat som i et koordinatsystem."],
+        oppgave: "Hvilken rute ligger nøkkelen i?",
+        kart: { kolonner: ["A", "B", "C", "D", "E", "F"], rader: ["1", "2", "3", "4", "5"], vann: ["F1", "F2", "F3", "F4", "F5", "C4", "C5"],
+          celler: { A1: "⛰️ Varden", B1: "🌲 Skog", D1: "🌲 Skog", E2: "🗼 Fyr", B2: "🏠 Hus", E3: "🛶 Båthus", A4: "🛶 Båthus", D3: "🐑 Beite", B5: "⛪ Kirke", D5: "🏘️ Byen", E5: "⚓ Uthavn" } },
+        svar: "E3", hint: "Finn fyret i E2. Rett sør betyr samme bokstav, ett tall lenger ned.", forklaring: "Fyret er i E2, og rett sør for det er E3. Rutenett med bokstaver og tall brukes på mange kart, i atlas og på bykart – og koordinater gjør at vi kan beskrive et sted helt presist." }
+    ],
+    slutt: "Nøkkelen passer! Du låser opp døra akkurat idet læreren roper navnet ditt nede i trappa. «Hvor har du vært?» Du holder opp det gamle kartet: «Jeg har lært å lese kart.» Ute har stormen lagt seg, og fra fyrlykta kan du se hele kysten – nord, sør, øst og vest.",
+    kontroller: [
+      "Målestokk 1 : 50 000: 1 cm = 500 m, så 6 cm = 3 km.",
+      "Ekvidistanse 20 m og 12 høydekurver gir minst 240 moh.",
+      "Fargene i tegnforklaringen er forenklet – vis gjerne et ekte turkart.",
+      "Fyret, kartene og fyrvokteren er oppdiktet."
+    ]
+  },
+  {
+    id: "eidsvoll-1814-escape", sprak: "nb", ikon: "📜", farger: ["#7a1f2b", "#f1e3c4"], tema: "sf8-1814-grunnloven", trinn: 8,
+    tittel: "Låst inne på Eidsvoll", sted: "Eidsvoll, mai 1814",
+    kort: "Du er skrivergutt for Riksforsamlingen og har låst deg inne på loftet i Eidsvollsbygningen – med papirer som må fram før Grunnloven skal skrives under.",
+    intro: "Det er mai 1814. I den store hovedbygningen på Eidsvoll verk møtes Riksforsamlingen for å gi Norge en grunnlov. Huset tilhører Carsten Anker, og du er 13 år og skrivergutt. Du skal hente en mappe med reinskrevne papirer fra loftet – men loftsdøra går i lås bak deg. Gamle Anker er glad i gåter, og han har sikret skapene og døra med fem låser. Papirene må fram til salen før Grunnloven skal skrives under!",
+    laser: [
+      { tittel: "Lås 1: Brevene fra 1814", type: "rekke",
+        tekst: ["På skrivepulten ligger fem brev og notater i uorden:", "> 16. mai: Riksforsamlingen vedtar Grunnloven.\n> 14. januar: I Kiel gir den danske kongen Norge til kongen av Sverige.\n> 10. april: Riksforsamlingen samles på Eidsvoll.\n> 16. februar: Christian Frederik møter 21 fremstående menn på Eidsvoll (Notabelmøtet).\n> 17. mai: Christian Frederik blir valgt til konge av Norge.", "Skuffen åpnes bare når brevene ligger i riktig rekkefølge."],
+        oppgave: "Sett hendelsene i riktig rekkefølge.",
+        rekke: ["Kieltraktaten: Norge gis til kongen av Sverige", "Notabelmøtet på Eidsvoll", "Riksforsamlingen samles", "Grunnloven vedtas", "Christian Frederik velges til konge"],
+        hint: "Se på datoene: januar, februar, april og to dager i mai.", forklaring: "Etter Kieltraktaten ville Christian Frederik hindre at Norge ble svensk. På Notabelmøtet ble det bestemt å velge en riksforsamling. Grunnloven ble vedtatt 16. mai og datert og underskrevet 17. mai – samme dag som Christian Frederik ble valgt til konge." },
+      { tittel: "Lås 2: Representantlista", type: "kode",
+        tekst: ["I skuffen ligger lista over alle representantene. Øverst har sekretæren skrevet:", "> Til Riksforsamlingen er det valgt representanter fra hele landet: embetsmenn, bønder, kjøpmenn og offiserer. Fra hæren og flåten kom det egne representanter. Til sammen 112 menn.", "Skapet ved vinduet har en tallås med tre hjul."],
+        oppgave: "Hva er koden?", svar: ["112"], hint: "Hvor mange representanter var det til sammen?", forklaring: "De 112 representantene var valgt på ulike måter. Omtrent en tredjedel var bønder, og mange var embetsmenn. Ingen kvinner var med – og ingen fra Nord-Norge rakk fram i tide." },
+      { tittel: "Lås 3: Valgene i kirkene", type: "valg",
+        tekst: ["I skapet ligger et skriv om hvordan valgene til Riksforsamlingen foregikk:", "> Valget skjer i kirkene etter gudstjenesten. Menighetene sverger først å hevde Norges selvstendighet.\n> Stemme kan menn som er fylt 25 år, og som er embetsmenn, eier eller leier jord som er registrert, eller er borgere i en by.\n> Valgmennene velger så representantene."],
+        oppgave: "Hvem fikk stemme ved valgene i 1814?",
+        valg: ["Menn over 25 år som var embetsmenn, eide eller leide registrert jord, eller var borgere i en by", "Alle menn og kvinner over 21 år", "Alle menn over 18 år", "Bare adelen og prestene"], riktig: 0,
+        hint: "Les den andre linja i skrivet nøye.", forklaring: "Mange menn – for eksempel husmenn, tjenestefolk og arbeidere – fikk ikke stemme. Kvinner fikk ikke stemme ved stortingsvalg før 1913." },
+      { tittel: "Lås 4: Maktfordelingen", type: "par",
+        tekst: ["På baksiden av loftsdøra har Carsten Anker hengt opp et utdrag av Grunnloven – og en forklaring til seg selv:", "> Etter Montesquieus idé skal makten deles i tre, så ingen får for mye makt:\n> **Stortinget** gir lover og bestemmer skattene.\n> **Kongen** styrer landet sammen med regjeringen.\n> **Domstolene** dømmer etter lovene.\n> Og makten kommer fra **folket**, som velger representantene sine."],
+        oppgave: "Koble hver del til riktig makt.",
+        par: [["Stortinget", "Den lovgivende makten"], ["Kongen og regjeringen", "Den utøvende makten"], ["Domstolene", "Den dømmende makten"], ["Folket", "Velger representantene – folkesuverenitet"]],
+        hint: "Lovgivende = lager lover. Utøvende = styrer. Dømmende = dømmer.", forklaring: "Maktfordelingsprinsippet og folkesuvereniteten var to av de viktigste ideene fra opplysningstiden, og de står fortsatt i Grunnloven i dag." },
+      { tittel: "Lås 5: Kladden med feilen", type: "feil",
+        tekst: ["Til slutt finner du mappen med de reinskrevne papirene. Men oppå ligger en kladd som en annen skrivergutt har laget – og den har en alvorlig feil. Først leser du utdraget av Grunnloven som er reinskrevet:", "> § 1: Norge skal være et fritt, selvstendig og udelelig rike.\n> § 2: Den evangelisk-lutherske religion skal være statens offentlige religion. Jøder er fortsatt utelukket fra adgang til riket.\n> § 49: Folket utøver den lovgivende makt gjennom Stortinget.\n> § 100: Det skal være trykkefrihet.", "Døra åpnes når du finner feilen i kladden."],
+        oppgave: "Hvilken setning i kladden er feil?",
+        setninger: ["Norge skal være et fritt og selvstendig rike.", "Folket gir lover gjennom Stortinget.", "Det skal være trykkefrihet.", "Alle religioner og folk har fri adgang til riket.", "Den evangelisk-lutherske religionen er statens religion."], riktig: 3,
+        hint: "Les § 2 i det reinskrevne utdraget nøye.", forklaring: "Grunnloven av 1814 var en av de mest demokratiske i sin tid, men den hadde også «jødeparagrafen» som stengte jøder ute fra Norge. Etter en lang kamp – blant annet av dikteren Henrik Wergeland – ble forbudet opphevet i 1851." }
+    ],
+    slutt: "Nøkkelen sitter i døra. Du løper ned trappa med mappen under armen og glir inn i salen akkurat i tide. Representantene skriver under på Grunnloven, og Christian Frederik blir valgt til konge. Men friheten blir kortvarig: Etter en kort krig om sommeren må Norge gå inn i en union med Sverige i november. Grunnloven får likevel bestå – og den gjelder fortsatt i dag.",
+    kontroller: [
+      "Datoene 14. januar (Kieltraktaten), 16. februar (Notabelmøtet), 10. april (Riksforsamlingen samles), 16. mai (vedtatt) og 17. mai 1814 (underskrevet og kongevalg).",
+      "112 representanter.",
+      "Stemmeretten i 1814 og jødeparagrafen (opphevet 1851).",
+      "Carsten Anker eide Eidsvollsbygningen. Skrivergutten og gåtene er oppdiktet."
+    ]
   }
-
 ];

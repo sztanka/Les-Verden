@@ -59,6 +59,8 @@ les-verden/
 ├── arsak.html              Årsak og virkning: sett kjeder i rekkefølge (data i data/arsak.js)
 ├── exit.html               Exit ticket: avslutningslapper (storskjerm, utskrift, digital)
 ├── kildesok.html          Kildesøk: Lille/Store norske leksikon og Wikipedia via åpne API-er, lenker til Britannica, History.com og FN-sambandet (assets/kildesok.js)
+├── vurdering.html         Vurderingsverkstedet: kjennetegnsbygger og kommentarbank (assets/vurdering.js, data/vurdering.js)
+├── horing.html            Muntlig høring: spørsmål fra temaene, tid, elevvisning (?visning=elev via BroadcastChannel), vurderingsnotater (assets/horing.js)
 ├── tavleskjerm.html       Tavleskjermen: flyttbare widgets (timer, stoppeklokke, klokke, lydmåler, symboler, trafikklys, plan, beskjed, terning, QR, poeng, navnetrekk, dager igjen), last ned/åpne oppsett (assets/tavleskjerm.js)
 ├── lesbarhet.html         Lesbarhetsmåleren: LIX (+ Flesch for engelsk), markering, lengste setninger, ordliste, sammenligning A/B (assets/lesbarhet.js)
 ├── klassekart.html        Klassekart: oppsett (par, trio, grupper, hestesko, rader, blokker, dobbel hestesko), regler, optimalisering, dra og slipp av elever og pulter, lås/legg til/fjern pulter, last ned/åpne fil (assets/klassekart.js)
@@ -606,7 +608,7 @@ Et nytt land: Lag `data/land/<id>.js` etter mønster av de andre, legg landet in
 ### Versjonsnummer (når endringer ikke vises)
 
 Alle `.html`-filene henter CSS og JavaScript med et versjonsnummer, for eksempel
-`assets/stil.css?v=20261126h`. Det samme nummeret står i `LV.versjon` øverst i
+`assets/stil.css?v=20261130a`. Det samme nummeret står i `LV.versjon` øverst i
 `assets/felles.js`. Når nummeret endres, henter nettleseren nye filer i stedet for gamle
 kopier. Hvis du selv endrer CSS eller JavaScript og ikke ser endringen, kan du trykke
 **Ctrl + F5** (Windows) eller **Cmd + Shift + R** (Mac), eller endre versjonsnummeret.

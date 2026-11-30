@@ -349,5 +349,74 @@ LV.mysteriumSaker = [
       "Gåten er oppdiktet, men stedene er ekte. **Berlinmuren** ble bygget fra **13. august 1961**. **Brandenburger Tor** ble stengt og ble et symbol på det delte Berlin. Ved **Checkpoint Charlie** stod amerikanske og sovjetiske stridsvogner mot hverandre i oktober 1961. På **Glienicke-broen** byttet øst og vest spioner, første gang i 1962. **Teufelsberg** er et fjell laget av ruiner etter krigen, der amerikanerne senere bygget en stor avlyttingsstasjon.",
       "Under den kalde krigen hadde begge sider spioner overalt – også i Norge. Den mest kjente norske spionsaken er **Arne Treholt**, som ble dømt for spionasje for Sovjetunionen i 1985. Saken er fortsatt omdiskutert."
     ]
+  },
+  {
+    id: "fyrstikk-1889", tittel: "Den forsvunne streikekassa – Kristiania 1889", sprak: "nb", niva: "medium", ikon: "🔥", tema: "sf9-arbeiderbevegelsen",
+    intro: "Kristiania, november 1889. Nesten 370 fyrstikkarbeidersker har streiket i flere uker mot lavere lønn, bøter og farlig arbeid med fosfor. Folk i hele byen har gitt penger til streikekassa. En kveld går det rykter om at fabrikkeierne vil få tak i pengene – og kassa forsvinner! Det viser seg at en av fire støttespillere har gjemt den for å beskytte den. Hver av dem var på et eget sted og hadde en egen gjenstand.",
+    sporsmal: "Hvem gjemte streikekassa, hvor, og hva ble den gjemt i?",
+    kategorier: [
+      { id: "p", navn: "Personer", elementer: [
+        { id: "jeppesen", navn: "Carl Jeppesen", ikon: "📰", info: "Levde 1858–1930.", hint: "Redaktør av arbeideravisa Social-Demokraten. Han skrev om streiken og kalte inn til det første møtet." },
+        { id: "fernanda", navn: "Fernanda Holst (senere Nissen)", ikon: "✊", info: "Levde 1863–1920.", hint: "Ble valgt til første leder av fyrstikkarbeiderskenes forening i 1889." },
+        { id: "nissen", navn: "Oscar Nissen", ikon: "🩺", info: "Levde 1843–1911.", hint: "Lege. Han tok med arbeidere med fosforskader opp på scenen på et stort møte." },
+        { id: "bjornson", navn: "Bjørnstjerne Bjørnson", ikon: "🎭", info: "Levde 1832–1910.", hint: "Dikter. Han holdt to taler for de streikende og kritiserte fabrikkeierne." }
+      ] },
+      { id: "t", navn: "Gjenstander", elementer: [
+        { id: "avis", navn: "avisbunken", ikon: "🗞️" }, { id: "protokoll", navn: "foreningsprotokollen", ikon: "📒" }, { id: "veske", navn: "legevesken", ikon: "💼" }, { id: "manus", navn: "talemanuset", ikon: "📜" }
+      ] },
+      { id: "s", navn: "Steder", elementer: [
+        { id: "redaksjon", navn: "avisredaksjonen", ikon: "🖋️" }, { id: "samfunnet", navn: "Kristiania Arbeidersamfunn", ikon: "🏛️" }, { id: "etterstad", navn: "Etterstadsletta", ikon: "🌾" }, { id: "bryn", navn: "fabrikkporten på Bryn", ikon: "🏭" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "Redaktøren av Social-Demokraten var der avisene ble laget.", regel: ["med", ["p:jeppesen"], ["s:redaksjon"]] },
+      { tekst: "Legen som viste fram arbeidere med fosforskader, stod ved fabrikkporten.", regel: ["med", ["p:nissen"], ["s:bryn"]] },
+      { tekst: "Foreningsprotokollen lå hos den første lederen av fyrstikkarbeiderskenes forening.", regel: ["med", ["p:fernanda"], ["t:protokoll"]] },
+      { tekst: "Talemanuset var ikke i Arbeidersamfunnet.", regel: ["ikke", ["t:manus"], ["s:samfunnet"]] },
+      { tekst: "Dikteren hadde verken avisbunken eller legevesken.", regel: ["ikke", ["p:bjornson"], ["t:avis", "t:veske"]] },
+      { tekst: "Avisbunken lå ikke ved fabrikkporten.", regel: ["ikke", ["t:avis"], ["s:bryn"]] },
+      { tekst: "Foreningsprotokollen var ikke på Etterstadsletta.", regel: ["ikke", ["t:protokoll"], ["s:etterstad"]] }
+    ],
+    svar: { tekst: "Streikekassa ble funnet gjemt i legevesken – trygt utenfor fabrikkeiernes rekkevidde.", element: "t:veske" },
+    losning: { jeppesen: { t: "avis", s: "redaksjon" }, fernanda: { t: "protokoll", s: "samfunnet" }, nissen: { t: "veske", s: "bryn" }, bjornson: { t: "manus", s: "etterstad" } },
+    historie: [
+      "Gåten er oppdiktet, men personene og streiken er ekte. **Fyrstikkarbeiderstreiken** begynte 23. oktober 1889 ved fabrikkene på Bryn og Grønvolds fabrikk. Nesten 370 kvinnelige pakkersker la ned arbeidet da lønna skulle settes ned med over 20 prosent. De krevde den gamle lønna tilbake, tolv timers arbeidsdag og slutt på bøtesystemet.",
+      "**Carl Jeppesen** og avisa Social-Demokraten skrev om streiken og samlet inn penger. **Fernanda Holst** ble første leder av den nye foreningen for fyrstikkarbeidersker. Legen **Oscar Nissen** viste fram arbeidere med fosfornekrose – en sykdom som ødela kjevebeinet. **Bjørnstjerne Bjørnson** holdt to taler. 24. november var tusenvis samlet til massemøte på Etterstadsletta.",
+      "Etter nesten sju uker gikk arbeiderskene tilbake i begynnelsen av desember. De fikk lite igjen med en gang, men streiken gjorde arbeidsforholdene kjent for hele landet. I 1892 kom Norges første arbeidervernlov."
+    ]
+  },
+  {
+    id: "maanebildet-1969", tittel: "Månebildet – Apollo 11, 1969", sprak: "nb", niva: "hard", ikon: "🌕", tema: "sf10-kalde-krigen",
+    intro: "Noen år etter månelandingen påstår et oppdiktet blad at det berømte bildet av en astronaut på månen er «falskt» og tatt i et filmstudio. Du er journalist og skal sjekke saken. Den 20. juli 1969 hadde hver av fire personer bak Apollo 11 en bestemt gjenstand og var på et bestemt sted. Finn ut hvem som tok bildet – og hvor.",
+    sporsmal: "Hvem tok bildet, med hvilket utstyr, og hvor var de fire?",
+    kategorier: [
+      { id: "p", navn: "Personer", elementer: [
+        { id: "armstrong", navn: "Neil Armstrong", ikon: "👨‍🚀", info: "Levde 1930–2012.", hint: "Sjef for Apollo 11 og det første mennesket som gikk på månen." },
+        { id: "aldrin", navn: "Buzz Aldrin", ikon: "🧑‍🚀", info: "Født 1930.", hint: "Pilot for månelandingsfartøyet Eagle. Den andre som gikk på månen." },
+        { id: "collins", navn: "Michael Collins", ikon: "🛰️", info: "Levde 1930–2021.", hint: "Pilot for kommandomodulen Columbia. Han gikk aldri på månen, men sirklet rundt den." },
+        { id: "kranz", navn: "Gene Kranz", ikon: "🎧", info: "Født 1933.", hint: "Flygeleder i kontrollsenteret på jorda under landingen." }
+      ] },
+      { id: "t", navn: "Utstyr", elementer: [
+        { id: "kamera", navn: "Hasselblad-kameraet", ikon: "📷" }, { id: "seismometer", navn: "seismometeret", ikon: "📈" }, { id: "sekstant", navn: "sekstanten", ikon: "🧭" }, { id: "vest", navn: "den hvite vesten", ikon: "🦺" }
+      ] },
+      { id: "s", navn: "Steder", elementer: [
+        { id: "overflaten", navn: "Stillhetens hav på månen", ikon: "🌑" }, { id: "stigen", navn: "stigen på Eagle", ikon: "🪜" }, { id: "columbia", navn: "Columbia i bane rundt månen", ikon: "🛰️" }, { id: "houston", navn: "kontrollrommet i Houston", ikon: "🖥️" }
+      ] }
+    ],
+    ledetrader: [
+      { tekst: "Mannen som aldri satte foten på månen under ferden, var ikke på jorda heller.", regel: ["ikke", ["p:collins"], ["s:houston", "s:overflaten", "s:stigen"]] },
+      { tekst: "Navigasjonsutstyret var om bord i romskipet som gikk i bane.", regel: ["med", ["t:sekstant"], ["s:columbia"]] },
+      { tekst: "Flygelederen hadde ikke noe av utstyret som ble brukt i rommet.", regel: ["ikke", ["p:kranz"], ["t:kamera", "t:seismometer", "t:sekstant"]] },
+      { tekst: "Den andre mannen på månen hadde ikke kameraet.", regel: ["ikke", ["p:aldrin"], ["t:kamera"]] },
+      { tekst: "Kameraet var ikke på stigen.", regel: ["ikke", ["t:kamera"], ["s:stigen"]] },
+      { tekst: "Den hvite vesten var på jorda.", regel: ["med", ["t:vest"], ["s:houston"]] }
+    ],
+    svar: { tekst: "Bildet ble tatt med Hasselblad-kameraet ute på månens overflate.", element: "t:kamera" },
+    losning: { armstrong: { t: "kamera", s: "overflaten" }, aldrin: { t: "seismometer", s: "stigen" }, collins: { t: "sekstant", s: "columbia" }, kranz: { t: "vest", s: "houston" } },
+    historie: [
+      "Gåten er oppdiktet, men personene og ferden er ekte. **Apollo 11** landet i Stillhetens hav 20. juli 1969. **Neil Armstrong** gikk ut på månen først, og **Buzz Aldrin** fulgte etter omtrent et kvarter senere. De satte blant annet opp et seismometer og en laserreflektor. **Michael Collins** ble igjen i kommandomodulen Columbia i bane rundt månen. **Gene Kranz** var flygeleder i Houston under landingen.",
+      "Armstrong bar kameraet store deler av tiden. Derfor viser de fleste bildene fra månen Aldrin – og nesten ingen viser Armstrong.",
+      "**Kildekritikk:** Påstander om at månelandingen var «falsk», har blitt gjendrevet mange ganger. At det ikke er stjerner på bildene, skyldes kort lukkertid på kameraet. At flagget «vaier», skyldes en vannrett stang og bretter i stoffet. Sovjetunionen – USAs rival i romkappløpet – fulgte ferden og bestred den aldri. Og laserreflektoren brukes fortsatt av forskere for å måle avstanden til månen."
+    ]
   }
 ];

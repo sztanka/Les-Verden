@@ -2550,6 +2550,398 @@ LV.fortellinger = [
       "Sjøtemperatur ca. –2 °C. SOLAS-konvensjonen (1914) og den internasjonale isovervåkingen ble innført etter ulykken.",
       "Nils, Kari og de andre personene er oppdiktet. Norske utvandrere reiste ofte via England (Newcastle/Hull) og tog til Southampton eller Liverpool."
     ]
-  }
+  },
+  {
+    id: "internatet-1936", tittel: "Internatet", undertittel: "Finnmark, 1936", ikon: "🏫", farger: ["#1f3a5f", "#d64545"],
+    tema: "sf9-fornorskingen", trinn: 9,
+    kort: "Du er Elle, åtte år og fra en sjøsamisk familie ved Varangerfjorden. Nå skal du bo på internatskole – der du bare får snakke norsk. Hva gjør du med språket ditt?",
+    rolle: "Du er **Elle**, åtte år. Familien din bor ved Varangerfjorden i Finnmark. Far fisker, mor steller dyrene, og [[áhkku]] – bestemor – snakker bare samisk. Samisk er ditt [[morsmål]]. Du kan bare noen få norske ord. Det er august 1936.",
+    rolleLett: "Du er **Elle**, åtte år. Du bor i Finnmark. Hjemme snakker dere samisk. Du kan nesten ikke norsk. Det er 1936.",
+    start: "reisen",
+    ord: {
+      "áhkku": "Samisk ord for bestemor.",
+      "morsmål": "Det første språket du lærer, som oftest språket foreldrene dine snakker med deg.",
+      "internat": "Et sted der elever bor mens de går på skolen, langt hjemmefra.",
+      "kofte": "Samisk folkedrakt. Fargene og mønstrene viser hvor man kommer fra.",
+      "bestyrer": "Den som ledet internatet og passet på at reglene ble fulgt.",
+      "fornorsking": "Politikk der staten ville at samer, kvener og skogfinner skulle slutte å bruke sitt eget språk og sin kultur og bli «norske».",
+      "joik": "Samisk sangtradisjon. En joik kan handle om en person, et dyr eller et sted.",
+      "Wexelsen-plakaten": "En instruks fra 1898 om at undervisningen i skolen skulle foregå på norsk.",
+      "Sannhets- og forsoningskommisjonen": "En kommisjon Stortinget satte ned i 2018 for å granske fornorskingspolitikken og urett mot samer, kvener og skogfinner."
+    },
+    noder: {
+      reisen: {
+        tekst: [
+          "En dag i august kommer læreren fra bygda med båt. Han snakker norsk med far, og far nikker. Du forstår bare ett ord: «skole».",
+          "Om kvelden forklarer mor på samisk: Du skal bo på [[internat]] hele skoleåret. Det er tre timer med båt. Du kommer hjem til jul og om sommeren.",
+          "Mor har sydd en ny [[kofte]] til deg, med de samme fargene som hennes. Áhkku stryker deg over håret og sier: «Glem ikke hvem du er.»"
+        ],
+        lett: [
+          "En dag kommer læreren. Du skal bo på en skole langt hjemmefra hele året.",
+          "Mor har sydd en ny kofte til deg. Bestemor sier: «Glem ikke hvem du er.»"
+        ],
+        valg: [
+          { t: "Ta på deg den nye kofta på reisen.", til: "kofta" },
+          { t: "La kofta ligge hjemme – du vil ikke skille deg ut.", til: "uten" }
+        ]
+      },
+      kofta: {
+        tekst: [
+          "Du står stolt i båten i den nye kofta. Men da dere kommer fram, ser [[bestyrer]]inna på deg og sier noe kort på norsk. En eldre jente oversetter: «Hun sier at du skal ta på deg vanlige klær. Kofta er for fest.»",
+          "Du bretter kofta forsiktig og legger den under madrassen. Om natta kjenner du den der under deg, som en hemmelighet."
+        ],
+        lett: [
+          "Du har kofta på deg. Men bestyrerinna sier at du må ta på deg «vanlige» klær.",
+          "Du gjemmer kofta under madrassen."
+        ],
+        valg: [{ t: "Gå inn til de andre barna.", til: "ankomst" }]
+      },
+      uten: {
+        tekst: [
+          "Du reiser i den gamle kjolen din. Da båten legger ut, ser du kofta i tankene – den ligger brettet på benken hjemme. Det kjennes som om du har glemt igjen en bit av deg selv.",
+          "På kaia står internatet: et stort, hvitt hus med mange vinduer. Det er det største huset du har sett."
+        ],
+        lett: [
+          "Du reiser uten kofta. Det kjennes som om du har glemt noe viktig.",
+          "Internatet er et stort, hvitt hus."
+        ],
+        valg: [{ t: "Gå inn til de andre barna.", til: "ankomst" }]
+      },
+      ankomst: {
+        tekst: [
+          "Det bor over førti barn på internatet. Noen er samiske som deg, noen er kvenske, og noen er norske. Første kveld samler bestyreren alle i spisesalen. Han snakker lenge, og en lærer gjentar det viktigste – på norsk, sakte:",
+          "«Her snakker vi norsk. På skolen, i spisesalen og på soverommet. Det er for deres eget beste.»",
+          "I senga ved siden av ligger Inga. Hun er fra en reindriftsfamilie, og hun gråter stille. Du vet at hun ikke kan mer norsk enn deg."
+        ],
+        lett: [
+          "Det bor over førti barn her. Bestyreren sier: «Her snakker vi bare norsk. Også om kvelden.»",
+          "Jenta i senga ved siden av heter Inga. Hun gråter. Hun kan heller ikke norsk."
+        ],
+        kilde: { tittel: "Fakta: internatene i Finnmark", tekst: "Fra 1902 bygde staten internatskoler i Finnmark. De to første åpnet i Sør-Varanger i 1905. Før krigen i 1940 fantes det nesten 50 kommunale og statlige internater i Finnmark og Nord-Troms. Internatene skulle gi barna skolegang, men var også et viktig verktøy i [[fornorsking]]spolitikken: Barna skulle lære norsk og bli «norske». Mange internater ble gjenoppbygd etter krigen, og systemet varte helt til slutten av 1990-tallet." },
+        valg: [
+          { t: "Hviske til Inga på samisk at det skal gå bra.", til: "hvisking" },
+          { t: "Ligge stille og prøve å tenke på norsk, slik læreren sa.", til: "norsk" }
+        ]
+      },
+      hvisking: {
+        tekst: [
+          "«Ale čiero», hvisker du – ikke gråt. Inga snur seg mot deg og smiler gjennom tårene. Dere hvisker til langt på natt om reinsdyr, fisk og hvem som er sterkest av fedrene deres.",
+          "Plutselig står bestyrerinna i døra med en lampe. «Hva var det jeg sa?» Dere må stå i gangen resten av kvelden, og dagen etter får dere ikke dessert. Men noe har skjedd: Du har fått en venn."
+        ],
+        lett: [
+          "Du hvisker til Inga på samisk. Hun smiler. Dere snakker lenge.",
+          "Bestyrerinna hører dere. Dere blir straffet. Men nå har du en venn."
+        ],
+        kilde: { tittel: "Fakta: språkreglene i skolen", tekst: "Allerede i 1880 bestemte myndighetene at norsk skulle være undervisningsspråket i de nordligste fylkene. Samisk kunne bare brukes som hjelpespråk. Med den såkalte [[Wexelsen-plakaten]] fra 1898 ble reglene strengere. Den forbød ikke samisk med ord, men i praksis forsvant samisk og kvensk fra undervisningen de fleste steder. Først i 1959 ble samisk igjen tillatt i undervisningen. Noen elever ble straffet for å bruke morsmålet sitt." },
+        valg: [
+          { t: "Fortsette å snakke samisk med Inga – i hemmelighet.", til: "hemmelig" },
+          { t: "Slutte. Det er ikke verdt straffen.", til: "norsk" }
+        ]
+      },
+      norsk: {
+        tekst: [
+          "Du lærer fort. Etter noen måneder kan du lese norske bøker, og læreren roser deg foran klassen: «Elle snakker nesten som en norsk jente!» Du blir varm i kinnene – både av stolthet og av noe annet du ikke har ord for.",
+          "Før jul skal alle barna skrive brev hjem. Læreren leser brevene før de sendes. Men áhkku kan ikke lese norsk."
+        ],
+        lett: [
+          "Du lærer norsk fort. Læreren roser deg.",
+          "Nå skal alle skrive brev hjem. Men bestemor kan ikke lese norsk."
+        ],
+        valg: [
+          { t: "Skrive brevet på norsk, slik læreren vil.", til: "brev" },
+          { t: "Tegne en tegning til áhkku i stedet.", til: "tegning" }
+        ]
+      },
+      hemmelig: {
+        tekst: [
+          "Dere finner et sted bak vedskjulet der ingen voksne kommer. Der snakker dere samisk, og en søndag lærer Inga deg [[joik]]en til farens reinflokk. Dere joiker lavt, så ingen skal høre.",
+          "På skolen snakker du norsk. Bak vedskjulet snakker du samisk. Det er som å ha to rom inni seg – og en dør du må passe på."
+        ],
+        lett: [
+          "Bak vedskjulet snakker dere samisk. Inga lærer deg en joik.",
+          "På skolen snakker du norsk. Bak vedskjulet snakker du samisk."
+        ],
+        valg: [{ t: "Vente på sommeren.", til: "sommer" }]
+      },
+      brev: {
+        tekst: [
+          "Du skriver: «Kjære mor og far. Jeg har det bra. Maten er god. Jeg lærer mye norsk.» Læreren setter et rødt kryss for en skrivefeil og nikker fornøyd.",
+          "Du lurer på hvem som skal lese brevet høyt for áhkku. Og om hun vil kjenne deg igjen i det."
+        ],
+        lett: [
+          "Du skriver et pent brev på norsk.",
+          "Du lurer på hvem som skal lese det for bestemor."
+        ],
+        valg: [{ t: "Vente på sommeren.", til: "sommer" }]
+      },
+      tegning: {
+        tekst: [
+          "Du tegner fjorden, båten til far og áhkku i kofte foran gammen. Læreren ser på tegningen og sier: «Fint, men du må skrive litt også.» Under tegningen skriver du tre norske ord: «Jeg savner deg.»",
+          "Du vet at áhkku ikke kan lese ordene. Men tegningen vil hun forstå."
+        ],
+        lett: [
+          "Du tegner fjorden og bestemor. Under skriver du: «Jeg savner deg.»",
+          "Bestemor kan ikke lese det. Men hun vil forstå tegningen."
+        ],
+        valg: [{ t: "Vente på sommeren.", til: "sommer" }]
+      },
+      sommer: {
+        tekst: [
+          "Endelig er det sommer. Du hopper i land på kaia hjemme, og áhkku står der. «Buorre beaivi, Elle!» sier hun.",
+          "«Hei, bestemor», svarer du – på norsk, uten å tenke. Áhkku blir stående helt stille. Så tar hun hånda di og går hjem uten å si noe mer.",
+          "Om kvelden sitter du ved bålet og hører de voksne snakke samisk. Noen av ordene har du glemt."
+        ],
+        lett: [
+          "Det er sommer, og du er hjemme. Bestemor hilser på samisk.",
+          "Du svarer på norsk uten å tenke. Bestemor blir lei seg.",
+          "Du merker at du har glemt noen samiske ord."
+        ],
+        kilde: { tittel: "Fakta: hvorfor fornorsking?", tekst: "På 1800-tallet var nasjonalismen sterk: Mange mente at et land skulle ha ett folk og ett språk. Myndighetene var også redde for at Finland og Russland skulle få innflytelse i nord. I tillegg mente mange at samisk og kvensk kultur var «mindre verdt» – tanker som i dag kalles rasisme. Jordsalgsloven fra 1902 sa at bare norske statsborgere som brukte norsk til daglig, kunne kjøpe jord i Finnmark." },
+        valg: [
+          { t: "Si til áhkku at du lover å aldri glemme samisk.", til: "slutt-sprak" },
+          { t: "Si at norsk er framtida – det sier jo læreren.", til: "slutt-tapt" }
+        ]
+      },
+      "slutt-sprak": {
+        slutt: "Språket ble med deg",
+        tekst: [
+          "Du lærer deg norsk på skolen, men om somrene og bak vedskjulet holder du samisken ved like. Det er slitsomt å leve i to språk – men du gir deg ikke.",
+          "Mange år senere, etter at samisk igjen blir tillatt i skolen i 1959, blir du lærer. Du står foran en klasse med samiske barn og sier: «Her kan dere snakke det språket dere vil.» En gutt på første rad begynner å gråte, og du forstår hvorfor.",
+          "**Slik gikk det:** Fra 1990-tallet fikk samiske elever rett til opplæring i og på samisk. Likevel har mange samer, kvener og skogfinner mistet språket i familien sin."
+        ],
+        lett: [
+          "Du lærer norsk, men du glemmer ikke samisk.",
+          "Mange år senere blir du lærer. Du sier til elevene: «Her kan dere snakke samisk.»",
+          "**Slik gikk det:** I dag har samiske elever rett til å lære samisk på skolen."
+        ]
+      },
+      "slutt-tapt": {
+        slutt: "Språket som ble borte",
+        tekst: [
+          "Du blir flink på skolen, og senere får du jobb i byen. Du snakker norsk med mannen din og med barna dine. Det føles tryggest slik – ingen kan kalle dem «finner» eller «lapper» i skolegården.",
+          "Først som gammel forstår du hva som gikk tapt. Barnebarnet ditt lærer samisk på skolen og vil snakke med deg på samisk. Du skjønner ordene, men får dem ikke ut.",
+          "I 2018 setter Stortinget ned [[Sannhets- og forsoningskommisjonen]]. Du forteller historien din til kommisjonen – sammen med hundrevis av andre.",
+          "**Slik gikk det:** Kommisjonen leverte rapporten sin i juni 2023. Den slo fast at fornorskingspolitikken fikk alvorlige følger for samer, kvener og skogfinner, og at mange mistet språket og kulturen sin."
+        ],
+        lett: [
+          "Du snakker bare norsk med barna dine. Det føles tryggest.",
+          "Som gammel vil barnebarnet ditt snakke samisk med deg. Du får ikke ordene ut.",
+          "**Slik gikk det:** I 2023 slo en kommisjon fast at fornorskingen skadet samer, kvener og skogfinner."
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Hvorfor ville myndighetene at samiske barn skulle bo på internat og bare snakke norsk?",
+        "Hvordan ser du at Elles forhold til språket og familien endrer seg i løpet av fortellingen?",
+        "Bestyreren sa at reglene var «for barnas eget beste». Hva tenker du om det?",
+        "Hvorfor tror du det var viktig for mange å fortelle historien sin til Sannhets- og forsoningskommisjonen?"
+      ],
+      skriv: "Skriv brevet Elle sender hjem til jul – eller brevet hun skulle ønske at hun kunne sende.",
+      ekte: [
+        [true, "Internatskolene i Finnmark, de to første i Sør-Varanger i 1905, og nesten 50 internater før 1940."],
+        [true, "Språkreglene fra 1880 og Wexelsen-plakaten fra 1898, og at samisk igjen ble tillatt i undervisningen i 1959."],
+        [true, "Jordsalgsloven fra 1902 og Sannhets- og forsoningskommisjonen (satt ned 2018, rapport i juni 2023)."],
+        [false, "Elle, Inga, áhkku og det bestemte internatet i fortellingen."]
+      ]
+    }
+  },
 
+  {
+    id: "meldingen", tittel: "Meldingen", undertittel: "I dag", ikon: "📱", farger: ["#2b2d42", "#ef8354"],
+    tema: "sf8-grenser-press", trinn: 8,
+    kort: "Du er Alex, 14 år. En ukjent konto vil bli kjent med deg, og i klassechatten deler noen et bilde av en klassekamerat. Hva gjør du?",
+    rolle: "Du er **Alex**, 14 år og går i 8. klasse. Du har mobilen nesten alltid med deg, og du følger mange på sosiale medier. Det er en helt vanlig tirsdag.",
+    rolleLett: "Du er **Alex**, 14 år. Du har mobilen nesten alltid med deg.",
+    start: "foresporsel",
+    ord: {
+      "falsk profil": "En konto der noen later som de er en annen enn de er, for eksempel med andres bilder eller falsk alder.",
+      "utpressing": "Når noen truer deg for å få penger, bilder eller noe annet – for eksempel ved å true med å dele et bilde.",
+      "samtykke": "At noen sier tydelig ja, frivillig. Du må ha samtykke for å dele bilder av andre.",
+      "skjermbilde": "Et bilde av det som vises på skjermen din.",
+      "nettpatrulje": "Politifolk som er til stede på sosiale medier, og som du kan kontakte der.",
+      "helsesykepleier": "Sykepleier på skolen som du kan snakke med om alt som er vanskelig."
+    },
+    noder: {
+      foresporsel: {
+        tekst: [
+          "Etter skolen får du en følgeforespørsel fra **noah.k_15**. Profilbildet viser en smilende gutt på din alder. «Hei! Vi har noen felles venner 😊 Går du på skolen ved sjøen?»",
+          "Han virker hyggelig. Dere sender meldinger hele kvelden – om musikk, gaming og lærere som er urettferdige. Han synes alt du sier, er morsomt."
+        ],
+        lett: [
+          "En ukjent konto, noah.k_15, vil følge deg. Han skriver: «Hei! Vi har felles venner.»",
+          "Dere chatter hele kvelden. Han er veldig hyggelig."
+        ],
+        valg: [
+          { t: "Fortsette å chatte – han virker grei.", til: "prat" },
+          { t: "Sjekke profilen hans nærmere først.", til: "sjekk" }
+        ]
+      },
+      sjekk: {
+        tekst: [
+          "Du ser nøyere på profilen. Kontoen ble laget for tre uker siden. Det er bare seks bilder, og alle ser ut som de er tatt av en fotograf. Ingen av de «felles vennene» kjenner ham, når du spør.",
+          "Du søker opp profilbildet på nettet. Det samme bildet dukker opp på en reklameside – under et helt annet navn."
+        ],
+        lett: [
+          "Kontoen er bare tre uker gammel. Ingen av vennene dine kjenner ham.",
+          "Du finner det samme bildet på nettet – med et annet navn."
+        ],
+        kilde: { tittel: "Fakta: falske profiler", tekst: "En [[falsk profil]] kan være laget av noen som vil lure deg – for eksempel for å få deg til å sende bilder, penger eller personlige opplysninger. Tegn å se etter: kontoen er ny, har få bilder som ser «for perfekte» ut, personen vil raskt flytte samtalen til en annen app, gir deg mye skryt og vil at dere skal ha hemmeligheter. Du kan rapportere og blokkere falske profiler i appen." },
+        valg: [
+          { t: "Blokkere og rapportere kontoen.", til: "blokkert" },
+          { t: "Fortsette å chatte – kanskje det finnes en forklaring.", til: "prat" }
+        ]
+      },
+      blokkert: {
+        tekst: [
+          "Du trykker på «rapporter» og velger «later som han er en annen». Så blokkerer du kontoen. Det kjennes litt dumt – han var jo hyggelig. Men magefølelsen sier at du gjorde det riktige.",
+          "Du forteller det til storesøsteren din. «Bra», sier hun. «Det samme skjedde med en venninne av meg. Han ba om bilder etter to dager.»"
+        ],
+        lett: [
+          "Du rapporterer og blokkerer kontoen.",
+          "Storesøsteren din sier at du gjorde det riktige."
+        ],
+        valg: [{ t: "Neste dag: sjekke klassechatten.", til: "chatten" }]
+      },
+      prat: {
+        tekst: [
+          "Dere chatter hver kveld i en uke. Han skriver at du er den eneste han kan snakke ordentlig med. Så kommer meldingen:",
+          "«Kan du ikke sende et privat bilde? Bare til meg 🙈 Jeg sletter det med en gang. Hvis du stoler på meg, altså.»",
+          "Hjertet ditt slår fort. Du vil ikke virke barnslig. Men du vil heller ikke sende noe."
+        ],
+        lett: [
+          "Etter en uke skriver han: «Kan du sende et privat bilde? Bare til meg.»",
+          "Du vil ikke virke barnslig. Men du vil ikke sende noe heller."
+        ],
+        valg: [
+          { t: "Skrive «Nei» og slutte å svare.", til: "nei" },
+          { t: "Sende et bilde du egentlig ikke vil sende.", til: "sendt" }
+        ]
+      },
+      nei: {
+        tekst: [
+          "«Nei. Det vil jeg ikke.» Svaret kommer med en gang: «Seriøst? Du er så kjedelig. Alle andre gjør det.» Så blir det stille.",
+          "Du sitter lenge med mobilen i hånda. Du gjorde jo ingenting galt – likevel føler du deg dum og skamfull."
+        ],
+        lett: [
+          "Du skriver: «Nei.» Han svarer: «Du er så kjedelig.»",
+          "Du gjorde ingenting galt, men du føler deg dum."
+        ],
+        valg: [
+          { t: "Fortelle det til en voksen du stoler på.", til: "voksen" },
+          { t: "Blokkere ham og ikke si det til noen.", til: "blokkert" }
+        ]
+      },
+      sendt: {
+        tekst: [
+          "Du sender et bilde. I det samme du trykker «send», angrer du. Han svarer ikke den kvelden.",
+          "Neste morgen ligger det en melding fra ham: «Send 1000 kr innen kl. 18, ellers deler jeg bildet med alle følgerne dine. Ikke si det til noen.» Under er det et [[skjermbilde]] av følgerlista di.",
+          "Du kjenner at du blir kald i hele kroppen."
+        ],
+        lett: [
+          "Du sender et bilde. Du angrer med en gang.",
+          "Neste dag skriver han: «Send 1000 kr, ellers deler jeg bildet med alle.»"
+        ],
+        kilde: { tittel: "Fakta: utpressing på nett", tekst: "[[utpressing]] med bilder er en alvorlig forbrytelse. Det er alltid den som presser og truer, som gjør noe galt – ikke du. Råd fra hjelpetjenestene: Fortell det til en voksen du stoler på med en gang. Ikke send flere bilder. Ta [[skjermbilde]] av meldinger og brukernavn, og kontakt politiet. Det er også ulovlig å dele seksualiserte bilder av personer under 18 år." },
+        valg: [
+          { t: "Betale – du vil bare at det skal gå over.", til: "betale" },
+          { t: "Fortelle det til en voksen med en gang.", til: "voksen" }
+        ]
+      },
+      betale: {
+        tekst: [
+          "Du overfører pengene du har spart til sommerferien. To timer senere kommer en ny melding: «Takk. Nå vil jeg ha 2000 til.»",
+          "Du skjønner det nå: Det kommer ikke til å stoppe av seg selv."
+        ],
+        lett: [
+          "Du betaler. Han vil ha mer penger.",
+          "Du forstår at det ikke stopper av seg selv."
+        ],
+        valg: [{ t: "Gå til en voksen og fortelle alt.", til: "voksen" }]
+      },
+      voksen: {
+        tekst: [
+          "Det er det vanskeligste du har gjort. Du går til [[helsesykepleier]]en på skolen – og så ringer dere mora di sammen. Ingen blir sint på deg. «Takk for at du sa ifra», sier helsesykepleieren. «Det er ikke du som har gjort noe galt.»",
+          "Dere tar skjermbilder av alle meldingene og brukernavnet. Mora di tipser politiet, og dere rapporterer kontoen i appen. Kontoen blir stengt. Etterpå kjennes det som om du kan puste igjen."
+        ],
+        lett: [
+          "Du forteller det til helsesykepleieren og mora di. Ingen blir sint på deg.",
+          "Dere tar skjermbilder, tipser politiet og rapporterer kontoen. Kontoen blir stengt."
+        ],
+        kilde: { tittel: "Fakta: her kan du få hjelp", tekst: "**Alarmtelefonen for barn og unge:** ring 116 111 (gratis) eller chat på 116111.no. **Slettmeg.no:** hjelp hvis noe er delt av deg på nett – ring 911 29 392. **Politiet:** ring 02800, bruk Tips politiet på politiet.no eller kontakt politiets [[nettpatrulje]]. **Ung.no:** chat og spørsmål til fagfolk. Og på skolen: en lærer, kontaktlærer eller helsesykepleier." },
+        valg: [{ t: "Noen dager senere: sjekke klassechatten.", til: "chatten" }]
+      },
+      chatten: {
+        tekst: [
+          "I klassechatten har noen lagt ut et bilde av Jonas fra garderoben etter gymmen – han står bøyd over sekken og ser rar ut. Noen har skrevet en stygg tekst over bildet. Det har allerede kommet 14 latter-emojier.",
+          "Jonas er ikke med i chatten. Du vet at han ikke vet om bildet ennå."
+        ],
+        lett: [
+          "Noen har lagt ut et stygt bilde av Jonas i klassechatten. Mange ler.",
+          "Jonas vet ikke om bildet ennå."
+        ],
+        kilde: { tittel: "Fakta: å dele bilder av andre", tekst: "Du trenger [[samtykke]] for å dele bilder av andre. Å dele bilder som krenker eller latterliggjør noen, kan være både mobbing og lovbrudd. Skolen har plikt til å gripe inn når en elev ikke har det trygt – også når det skjer på nett. De som ser på uten å si fra, har mer makt enn de tror." },
+        valg: [
+          { t: "Sende en latter-emoji – alle andre gjør det.", til: "slutt-medlop" },
+          { t: "Skrive i chatten: «Ikke kult. Slett det.»", til: "slutt-sifra" },
+          { t: "Sende en melding til Jonas og si fra til kontaktlæreren.", til: "slutt-stotte" }
+        ]
+      },
+      "slutt-medlop": {
+        slutt: "Med strømmen",
+        tekst: [
+          "Du sender en 😂. Det tar to sekunder. Bildet blir delt videre, og neste dag vet hele trinnet om det.",
+          "Jonas er borte fra skolen resten av uka. Når han kommer tilbake, sitter han alene i friminuttet. Du ser på ham og tenker på emojien din.",
+          "**Tenk over:** Det er aldri for sent å si fra – også etter at du har vært med. Du kan fortsatt snakke med Jonas eller en voksen."
+        ],
+        lett: [
+          "Du sender en latter-emoji. Bildet blir delt videre.",
+          "Jonas blir borte fra skolen. Når han kommer tilbake, sitter han alene.",
+          "**Tenk over:** Det er aldri for sent å si fra."
+        ]
+      },
+      "slutt-sifra": {
+        slutt: "Du sa ifra",
+        tekst: [
+          "«Ikke kult. Slett det.» Det blir stille i chatten. Så skriver en annen: «Enig.» Og en til. Den som la ut bildet, skriver «chill, det var bare tull» – men sletter det.",
+          "Noen kaller deg «klassens mamma» i friminuttet. Det svir litt. Men da Jonas kommer bort og sier «takk», vet du at det var verdt det.",
+          "**Tenk over:** Ofte er det mange som synes noe er galt, men ingen tør å være først. Én som sier fra, kan få flere til å følge etter."
+        ],
+        lett: [
+          "Du skriver: «Ikke kult. Slett det.» Flere er enige. Bildet blir slettet.",
+          "Jonas sier takk til deg.",
+          "**Tenk over:** Når én sier fra, tør ofte flere."
+        ]
+      },
+      "slutt-stotte": {
+        slutt: "Du stod ved siden av",
+        tekst: [
+          "Du skriver til Jonas: «Det ligger et stygt bilde av deg i klassechatten. Jeg synes det er drittdårlig gjort. Jeg sier fra til læreren.» Han svarer bare: «ok. takk.»",
+          "Kontaktlæreren tar det på alvor. Bildet blir slettet, og hun snakker med klassen om deling av bilder. Den som la ut bildet, må beklage.",
+          "Dagen etter setter Jonas seg ved siden av deg i kantina. Dere snakker ikke om det. Det trengs ikke.",
+          "**Tenk over:** Å si fra til en voksen er ikke å «sladre» – det er å stå opp for noen."
+        ],
+        lett: [
+          "Du sier fra til Jonas og til læreren.",
+          "Læreren tar det på alvor. Bildet blir slettet.",
+          "**Tenk over:** Å si fra til en voksen er ikke å sladre."
+        ]
+      }
+    },
+    etterpaa: {
+      sporsmal: [
+        "Hvilke tegn kunne avslørt at noah.k_15 var en falsk profil?",
+        "Hvorfor tror du det er så vanskelig å si nei – og så vanskelig å fortelle det til en voksen etterpå?",
+        "Hvem har ansvaret når et bilde blir spredt: den som tok det, den som delte det, eller de som så på?",
+        "Hva kan klassen deres gjøre for at alle skal være trygge på nett?"
+      ],
+      skriv: "Skriv en kort veiledning til elever på 7. trinn: «Fem ting du bør vite før du får mobil.»",
+      ekte: [
+        [true, "Falske profiler og utpressing med bilder skjer – og det er alltid den som presser, som gjør noe galt."],
+        [true, "Hjelpetjenestene: Alarmtelefonen for barn og unge (116 111), Slettmeg.no, politiet (02800 og nettpatruljen) og ung.no."],
+        [true, "Det er ulovlig å dele seksualiserte bilder av personer under 18 år."],
+        [false, "Alex, noah.k_15, Jonas og klassechatten er oppdiktet."]
+      ]
+    }
+  }
 ];
