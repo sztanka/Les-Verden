@@ -425,7 +425,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-befolkning-urbanisering", "sf8-1848", "sf9-arbeiderbevegelsen", "sf9-utvandringen", "sf9-titanic", "sf9-kolonialisme", "sf10-klimaendringer", "en9-victorian-era"],
+  kobletTil: ["sf8-befolkning-urbanisering", "sf8-1848", "sf9-arbeiderbevegelsen", "sf9-utvandringen", "sf9-titanic", "sf9-kolonialisme", "sf10-klimaendringer", "en9-victorian-era", "sf9-forste-verdenskrig"],
 
   kilder: [
     { tittel: "Store norske leksikon: Den industrielle revolusjon", url: "https://snl.no/den_industrielle_revolusjon" },

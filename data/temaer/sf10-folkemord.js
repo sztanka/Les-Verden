@@ -185,7 +185,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-holocaust", "sf10-fn-menneskerettigheter", "sf10-konfliktlosning", "sf9-kolonialisme", "sf10-avkolonisering", "sf10-ekstremisme-terror"],
+  kobletTil: ["sf10-holocaust", "sf10-fn-menneskerettigheter", "sf10-konfliktlosning", "sf9-kolonialisme", "sf10-avkolonisering", "sf10-ekstremisme-terror", "sf9-forste-verdenskrig"],
 
   kilder: [
     { tittel: "Store norske leksikon: folkemordet i Rwanda", url: "https://snl.no/folkemordet_i_Rwanda" },

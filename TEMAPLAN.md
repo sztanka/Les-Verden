@@ -53,7 +53,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Fornorskingen av samene (`sf9-fornorskingen`) ↔ *Australia / Indigenous Peoples*
 - [x] Nasjonale minoriteter (`sf9-nasjonale-minoriteter`) – jøder, kvener/norskfinner, rom, romanifolket/taterne, skogfinner
 - [x] Titanic – et samfunn i miniatyr (`sf9-titanic`) – kortere tema: overgangen til 1900-tallet, modernisering og klasseskiller ↔ filmen *Titanic*
-- [x] Første verdenskrig (`sf9-forste-verdenskrig`)
+- [x] Første verdenskrig (`sf9-forste-verdenskrig`) – det største historietemaet på 9. trinn: årsak og konsekvens, MANI, skuddene i Sarajevo, julikrisen, jubel, krigens gang, Versailles ↔ filmen *1917*
 - [x] Den russiske revolusjonen (`sf9-russiske-revolusjonen`)
 - [x] Næringsveier (`sf9-naeringsveier`)
 - [x] Globalisering (`sf9-globalisering`)

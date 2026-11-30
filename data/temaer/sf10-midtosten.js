@@ -188,7 +188,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-konfliktlosning", "sf10-fn-menneskerettigheter", "sf10-holocaust", "sf10-ekstremisme-terror", "sf9-medier-pavirkning", "sf10-avkolonisering"],
+  kobletTil: ["sf10-konfliktlosning", "sf10-fn-menneskerettigheter", "sf10-holocaust", "sf10-ekstremisme-terror", "sf9-medier-pavirkning", "sf10-avkolonisering", "sf9-forste-verdenskrig"],
 
   kilder: [
     { tittel: "Store norske leksikon: Israel–Palestina-konflikten", url: "https://snl.no/.search?query=Israel-Palestina-konflikten" },

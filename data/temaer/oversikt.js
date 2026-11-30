@@ -730,7 +730,7 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 9,
     tittel: "Første verdenskrig",
-    kort: "Skuddene i Sarajevo, livet i skyttergravene og krigen som forandret Europa.",
+    kort: "MANI, skuddene i Sarajevo, jubel og skyttergraver – årsaker til og konsekvenser av krigen som forandret Europa.",
     sted: { navn: "Verdun", lat: 49.16, lon: 5.38 },
     bilde: "assets/bilder/unsplash-1527615532814-540d0d97d938.jpg",
     bildeAlt: "En åker full av røde valmuer",
@@ -740,7 +740,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Den røde valmuen er et minnesymbol for første verdenskrig, fordi valmuer vokste på slagmarkene i Flandern.",
-      "Våpenhvilen trådte i kraft den 11. dagen i den 11. måneden klokka 11 i 1918."
+      "Våpenhvilen trådte i kraft den 11. dagen i den 11. måneden klokka 11 i 1918.",
+      "Versaillestraktaten ble undertegnet 28. juni 1919 – fem år på dagen etter skuddene i Sarajevo."
     ]
   },
   {

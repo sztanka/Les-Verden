@@ -441,7 +441,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-mellomkrigstiden", "sf10-holocaust", "sf10-okkupasjonen", "sf10-kalde-krigen", "sf10-fn-menneskerettigheter", "en10-leading-following"],
+  kobletTil: ["sf10-mellomkrigstiden", "sf10-holocaust", "sf10-okkupasjonen", "sf10-kalde-krigen", "sf10-fn-menneskerettigheter", "en10-leading-following", "sf9-forste-verdenskrig"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «andre verdenskrig»", url: "https://snl.no/.search?query=andre+verdenskrig" },
