@@ -134,9 +134,9 @@
       const en = tema.sprak === "en";
       const knapp = (v, ikon, nb, eng) => '<button type="button" class="knapp liten" data-tekstniva="' + v + '" aria-pressed="' + (niva === v) + '">' + ikon + " " + (en ? eng : nb) + "</button>";
       h += '<div class="tekstniva" role="group" aria-label="' + (en ? "Text level" : "Tekstnivå") + '"><span class="etikett">' + (en ? "Text:" : "Tekst:") + "</span>" +
-        (harLett ? knapp("lett", "🌱", "Lettere tekst", "Easier text") : "") + knapp("vanlig", "📄", "Vanlig tekst", "Standard text") + (harUtf ? knapp("utfordring", "🚀", "Utfordring", "Challenge") : "") +
-        '<span class="tekstniva-info">' + (en ? (harLett ? "The easier text is shorter and uses simpler words. " : "") + (harUtf ? "The challenge text goes deeper, with more context, different interpretations and more advanced language. " : "") + "The tasks are the same."
-          : (harLett ? "Den lettere teksten er kortere og har enklere ord. " : "") + (harUtf ? "Utfordringsteksten går dypere, med mer sammenheng, ulike tolkninger og et mer avansert språk. " : "") + "Oppgavene er de samme.") + "</span></div>";
+        (harLett ? knapp("lett", "🌱", "Lett", "Easy") : "") + knapp("vanlig", "📄", "Middels", "Intermediate") + (harUtf ? knapp("utfordring", "🚀", "Avansert", "Advanced") : "") +
+        '<span class="tekstniva-info">' + (en ? (harLett ? "Easy: shorter text with simpler words. " : "") + (harUtf ? "Advanced: goes deeper, with more context, different interpretations and more advanced language. " : "") + "The tasks are the same."
+          : (harLett ? "Lett: kortere tekst med enklere ord. " : "") + (harUtf ? "Avansert: går dypere, med mer sammenheng, ulike tolkninger og et mer avansert språk. " : "") + "Oppgavene er de samme.") + "</span></div>";
     }
 
     // Forklar hvorfor-kort (elaborerende spørsmål etter hvert avsnitt)
