@@ -274,7 +274,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-napoleon", "sf8-franske-revolusjonen", "sf8-1814-grunnloven", "sf9-arbeiderbevegelsen", "sf8-industrielle-revolusjonen", "sf9-utvandringen"],
+  kobletTil: ["sf8-napoleon", "sf8-franske-revolusjonen", "sf8-1814-grunnloven", "sf9-arbeiderbevegelsen", "sf8-industrielle-revolusjonen", "sf9-utvandringen", "sf8-italia-tyskland"],
 
   kilder: [
     { tittel: "Store norske leksikon: Februarrevolusjonen", url: "https://snl.no/februarrevolusjonen" },

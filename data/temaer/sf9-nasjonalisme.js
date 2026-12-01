@@ -154,7 +154,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-fornorskingen", "sf9-forste-verdenskrig", "sf10-demokrati-diktatur", "sf10-okkupasjonen"],
+  kobletTil: ["sf9-fornorskingen", "sf9-forste-verdenskrig", "sf10-demokrati-diktatur", "sf10-okkupasjonen", "sf8-italia-tyskland"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «nasjonalromantikken»", url: "https://snl.no/.search?query=nasjonalromantikken" },

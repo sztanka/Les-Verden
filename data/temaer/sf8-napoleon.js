@@ -423,7 +423,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-1848", "sf8-franske-revolusjonen", "sf8-1814-grunnloven", "sf8-opplysningstiden", "sf8-unionen-1905"],
+  kobletTil: ["sf8-1848", "sf8-franske-revolusjonen", "sf8-1814-grunnloven", "sf8-opplysningstiden", "sf8-unionen-1905", "sf8-italia-tyskland"],
 
   kilder: [
     { tittel: "Store norske leksikon: Napoleon 1. Bonaparte", url: "https://snl.no/Napoleon_1._Bonaparte" },

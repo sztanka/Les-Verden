@@ -17,6 +17,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] 1814 og Grunnloven (`sf8-1814-grunnloven`) – Christian Frederik, Eidsvoll ↔ *Democracy in Britain*
 - [x] Den industrielle revolusjonen (`sf8-industrielle-revolusjonen`) – flyttet fra 9. trinn, stort tema ↔ *The Victorian Era*
 - [x] 1848 – revolusjonsåret (`sf8-1848`) – kortere tema: februarrevolusjonen, folkenes vår, Thranebevegelsen ↔ *Arbeiderbevegelsen* (9. trinn)
+- [x] Italias og Tysklands samling (`sf8-italia-tyskland`) – 7 avsnitt om hvert land + sammenligning: Cavour, Garibaldi, Preussen, Bismarck, Wilhelm 1. og 2. ↔ *1848*, *Første verdenskrig*
 - [x] Unionen med Sverige og 1905 (`sf8-unionen-1905`)
 - [x] Kart og kartlesing (`sf8-kart-og-kartlesing`)
 - [x] Klima- og vegetasjonssoner (`sf8-klima-og-vegetasjon`)

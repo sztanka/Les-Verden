@@ -1254,6 +1254,25 @@ window.LV.temaer = [
     ]
   },
   {
+    id: "sf8-italia-tyskland",
+    fag: "samfunnsfag",
+    emne: "historie",
+    trinn: 8,
+    tittel: "Italias og Tysklands samling",
+    kort: "Fra mange små fyrstedømmer til to nye stormakter – med Garibaldi, Bismarck og keiserne Wilhelm 1. og 2.",
+    sted: { navn: "Versailles", lat: 48.805, lon: 2.12 },
+    bilde: "assets/bilder/commons/sam-keiserproklamasjonen.jpg",
+    bildeAlt: "Maleri av keiserutropingen i Speilsalen i Versailles i 1871",
+    kreditt: "Anton von Werner (public domain)",
+    kredittUrl: "https://snl.no/Otto_von_Bismarck",
+    kilde: "Store norske leksikon",
+    kildeUrl: "https://snl.no/Otto_von_Bismarck",
+    fakta: [
+      "Tysk keiser ble utropt i Speilsalen i Versailles i 1871 – og i den samme salen ble Versaillestraktaten undertegnet i 1919.",
+      "Italia og Tyskland ble begge samlet i løpet av bare tolv år, fra 1859 til 1871."
+    ]
+  },
+  {
     id: "sf8-unionen-1905",
     fag: "samfunnsfag",
     emne: "historie",
