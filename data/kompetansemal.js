@@ -70,7 +70,7 @@ LV.kompetansemal = {
     "sf8-1848": ["s5", "s7", "s19"],
     "sf8-italia-tyskland": ["s5", "s7", "s3"],
     "sf8-unionen-1905": ["s5", "s7", "s19"],
-    "sf8-kart-og-kartlesing": ["s1", "s2"],
+    "sf8-kart-og-kartlesing": ["s1", "s2", "s3", "s4", "s6"],
     "sf8-klima-og-vegetasjon": ["s6", "s11"],
     "sf8-naturressurser": ["s11", "s6", "s7"],
     "sf8-befolkning-urbanisering": ["s6"],

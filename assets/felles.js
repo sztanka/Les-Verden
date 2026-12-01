@@ -183,7 +183,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261201a";
+  LV.versjon = "20261201b";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -362,10 +362,13 @@ window.LV = window.LV || {};
       laerer: { navn: "For lærere", grupper: [
         ["Planlegge", [
           ["laerer.html", "👩‍🏫", "Lærerveiledning", "Alt innholdet forklart"],
-          ["planlegger.html", "🗓️", "Planleggeren", "Økter, perioder og kompetansemål"]]],
+          ["planlegger.html", "🗓️", "Planleggeren", "Økter, perioder og kompetansemål"],
+          ["vikarmappe.html", "🧳", "Vikarmappe", "Ferdig opplegg til vikaren"],
+          ["ukebrev.html", "📰", "Ukebrev", "Til elever og foresatte"]]],
         ["I klasserommet", [
           ["klassesvar.html", "📊", "Klassesvar", "Avstemning, ordsky og quiz på mobilen"],
           ["tavleskjerm.html", "🖥️", "Tavleskjermen", "Timer, lydmåler, plan og mer på tavla"],
+          ["forventningsplakat.html", "🪧", "Forventningsplakat", "Lydnivå og forventninger på tavla"],
           ["lesbarhet.html", "📏", "Lesbarhetsmåleren", "LIX, lange setninger og vanskelige ord"],
           ["vurdering.html", "✅", "Vurderingsverkstedet", "Kjennetegn og kommentarbank"],
           ["horing.html", "🎤", "Muntlig høring", "Trekk spørsmål, ta tid og noter"],

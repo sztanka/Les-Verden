@@ -1354,7 +1354,7 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 8,
     tittel: "Kart og kartlesing",
-    kort: "Målestokk, koordinater og kartprojeksjoner – og hvorfor ingen kart er nøytrale.",
+    kort: "Kart og globus, lengde- og breddegrader, tidssoner og naturlige grenser – og hvorfor ingen kart er nøytrale.",
     sted: { navn: "Greenwich", lat: 51.477, lon: 0.0 },
     bilde: "assets/bilder/unsplash-1516503424803-708327384b90.jpg",
     bildeAlt: "Et gammelt kompass i nærbilde",
@@ -1364,7 +1364,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "På et Mercator-kart ser Grønland nesten like stort ut som Afrika – men Afrika er omtrent 14 ganger større.",
-      "Nullmeridianen går gjennom Greenwich i London."
+      "Nullmeridianen går gjennom Greenwich i London.",
+      "Vardø ligger lenger øst enn både St. Petersburg og Kyiv."
     ]
   },
   {

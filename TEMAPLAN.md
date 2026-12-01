@@ -19,7 +19,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] 1848 – revolusjonsåret (`sf8-1848`) – kortere tema: februarrevolusjonen, folkenes vår, Thranebevegelsen ↔ *Arbeiderbevegelsen* (9. trinn)
 - [x] Italias og Tysklands samling (`sf8-italia-tyskland`) – 7 avsnitt om hvert land + sammenligning: Cavour, Garibaldi, Preussen, Bismarck, Wilhelm 1. og 2. ↔ *1848*, *Første verdenskrig*
 - [x] Unionen med Sverige og 1905 (`sf8-unionen-1905`)
-- [x] Kart og kartlesing (`sf8-kart-og-kartlesing`)
+- [x] Kart og kartlesing (`sf8-kart-og-kartlesing`) – 23 avsnitt på tre nivåer: kart og globus, kart til ulike formål, ekvator, lengde- og breddegrader, tidssoner, naturlige grenser i Europa og Norge ↔ *Napoleon*, *Andre verdenskrig*
 - [x] Klima- og vegetasjonssoner (`sf8-klima-og-vegetasjon`)
 - [x] Naturressurser (`sf8-naturressurser`)
 - [x] Naturkrefter og naturfare (`sf8-naturkrefter`) – platetektonikk, skred og flom

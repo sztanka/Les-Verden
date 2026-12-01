@@ -502,7 +502,8 @@ window.LV.tema = {
     "sf8-opplysningstiden",
     "sf8-amerikanske-revolusjonen",
     "sf8-1814-grunnloven",
-    "sf10-demokrati-diktatur"
+    "sf10-demokrati-diktatur",
+    "sf8-kart-og-kartlesing"
   ],
   "kilder": [
     {

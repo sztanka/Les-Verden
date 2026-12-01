@@ -171,7 +171,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en10-indigenous-peoples", "en9-australia", "sf9-nasjonalisme", "sf10-fn-menneskerettigheter"],
+  kobletTil: ["en10-indigenous-peoples", "en9-australia", "sf9-nasjonalisme", "sf10-fn-menneskerettigheter", "sf8-kart-og-kartlesing"],
 
   kilder: [
     { tittel: "Sametinget", url: "https://sametinget.no/" },

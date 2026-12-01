@@ -172,7 +172,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en9-british-empire", "sf8-industrielle-revolusjonen", "en10-oppression", "en10-indigenous-peoples", "en9-india", "sf9-forste-verdenskrig", "sf8-italia-tyskland"],
+  kobletTil: ["en9-british-empire", "sf8-industrielle-revolusjonen", "en10-oppression", "en10-indigenous-peoples", "en9-india", "sf9-forste-verdenskrig", "sf8-italia-tyskland", "sf8-kart-og-kartlesing"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «imperialisme»", url: "https://snl.no/.search?query=imperialisme" },
