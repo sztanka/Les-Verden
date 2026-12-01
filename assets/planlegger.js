@@ -273,7 +273,10 @@
       '<p class="fo-merk">Svarene dine lagres ikke på siden. Kopier dem til et dokument når du er ferdig.</p>';
   }
 
+  // Kompetansemålkartet bruker den samme ressurslista
+  LV.planRessurser = { lag: lagRessurser, typer: TYPER };
   document.addEventListener("DOMContentLoaded", function () {
+    if (window.LV_BARE_RESSURSER) return;
     if (!LV.kompetansemal) { $("innhold").innerHTML = '<p class="melding">Fant ikke kompetansemålene.</p>'; return; }
     lesAdresse();
     const R = lagRessurser();

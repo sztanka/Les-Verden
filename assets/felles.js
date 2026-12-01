@@ -183,7 +183,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261201d";
+  LV.versjon = "20261201e";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -364,11 +364,14 @@ window.LV = window.LV || {};
           ["laerer.html", "👩‍🏫", "Lærerveiledning", "Alt innholdet forklart"],
           ["planlegger.html", "🗓️", "Planleggeren", "Økter, perioder og kompetansemål"],
           ["vikarmappe.html", "🧳", "Vikarmappe", "Ferdig opplegg til vikaren"],
-          ["ukebrev.html", "📰", "Ukebrev", "Til elever og foresatte"]]],
+          ["ukebrev.html", "📰", "Ukebrev", "Til elever og foresatte"],
+          ["kompetansemal.html", "🗺️", "Kompetansemålkart", "Målene og innholdet – se hullene"]]],
         ["I klasserommet", [
           ["klassesvar.html", "📊", "Klassesvar", "Avstemning, ordsky og quiz på mobilen"],
           ["tavleskjerm.html", "🖥️", "Tavleskjermen", "Timer, lydmåler, plan og mer på tavla"],
           ["forventningsplakat.html", "🪧", "Forventningsplakat", "Lydnivå og forventninger på tavla"],
+          ["hjernepauser.html", "⚡", "Hjernepauser", "1–4 minutter med energi eller ro"],
+          ["stasjoner.html", "🔄", "Stasjonsundervisning", "Rotasjonsplan, stasjonskort og nedtelling"],
           ["lesbarhet.html", "📏", "Lesbarhetsmåleren", "LIX, lange setninger og vanskelige ord"],
           ["vurdering.html", "✅", "Vurderingsverkstedet", "Kjennetegn og kommentarbank"],
           ["horing.html", "🎤", "Muntlig høring", "Trekk spørsmål, ta tid og noter"],
@@ -420,6 +423,8 @@ window.LV = window.LV || {};
         '<button class="knapp" id="skrift-knapp" aria-pressed="false">Lesevennlig skrift</button>' +
         '<button class="knapp" id="tema-knapp" aria-pressed="false">Mørk modus</button>' +
         '<button class="knapp" id="linjal-knapp" aria-pressed="false" title="En lys stripe følger musa eller fingeren, resten av siden dempes. Flytt med Alt + piltastene.">📏 Leselinjal</button>' +
+        '<span class="ll-valg" id="linjal-valg" hidden><label>Høyde <select id="linjal-hoyde"><option value="2">Smal</option><option value="3" selected>Middels</option><option value="5">Bred</option></select></label>' +
+        '<label>Farge <select id="linjal-farge"><option value="">Ingen</option><option value="g">Gul</option><option value="b">Blå</option><option value="n">Grønn</option><option value="r">Rosa</option></select></label></span>' +
         '<button class="knapp" id="fokus-knapp" aria-pressed="false" title="Skjuler menyer og annet som forstyrrer, og gjør teksten smalere">🎯 Fokusmodus</button>' +
         (LV.morsmal ? '<label class="mm-valg"><span>Begreper på morsmål:</span><select id="morsmal-valg"><option value="">Ingen</option>' + LV.morsmal.sprak.map(s => '<option value="' + s.kode + '">' + LV.esc(s.navn) + " – " + LV.esc(s.eget) + "</option>").join("") + "</select></label>" : "") +
       "</div>";
@@ -461,6 +466,8 @@ window.LV = window.LV || {};
         const v = Number(b.dataset.skala);
         skalaIndeks = v === 0 ? 1 : Math.min(skalaer.length - 1, Math.max(0, skalaIndeks + v));
         document.documentElement.style.setProperty("--skala", skalaer[skalaIndeks]);
+        if (linjal) settLinjal(true);
+        lagreLs();
       });
     });
 
@@ -470,6 +477,7 @@ window.LV = window.LV || {};
       skrift.setAttribute("aria-pressed", String(pa));
       if (pa) document.documentElement.dataset.skrift = "lesevennlig";
       else delete document.documentElement.dataset.skrift;
+      lagreLs();
     });
 
     // Leselinjal: en stripe som følger musa/fingeren, resten dempes
@@ -481,6 +489,8 @@ window.LV = window.LV || {};
       linjalY = Math.max(0, Math.min(window.innerHeight, y));
       linjal.firstChild.style.height = Math.max(0, linjalY - h / 2) + "px";
       linjal.lastChild.style.top = (linjalY + h / 2) + "px";
+      const st = linjal.querySelector(".ll-stripe");
+      if (st) { st.style.top = (linjalY - h / 2) + "px"; st.style.height = h + "px"; }
     }
     const flyttMus = e => { if (e.pointerType !== "touch" || e.type === "pointerdown") plasserLinjal(e.clientY); };
     const flyttTast = e => {
@@ -488,28 +498,35 @@ window.LV = window.LV || {};
       e.preventDefault();
       plasserLinjal(linjalY + (e.key === "ArrowDown" ? 1 : -1) * linjal.dataset.h * 0.6);
     };
-    linjalKnapp.addEventListener("click", function () {
-      const pa = linjalKnapp.getAttribute("aria-pressed") !== "true";
+    const linjalValg = panel.querySelector("#linjal-valg"), linjalHoyde = panel.querySelector("#linjal-hoyde"), linjalFarge = panel.querySelector("#linjal-farge");
+    const FARGE = { g: "rgba(255, 221, 0, .28)", b: "rgba(80, 160, 255, .25)", n: "rgba(90, 200, 120, .25)", r: "rgba(255, 120, 170, .25)" };
+    function settLinjal(pa) {
       linjalKnapp.setAttribute("aria-pressed", String(pa));
-      if (pa) {
-        linjal = document.createElement("div");
-        linjal.className = "leselinjal";
-        linjal.setAttribute("aria-hidden", "true");
-        linjal.innerHTML = '<div class="ll-over"></div><div class="ll-under"></div>';
-        linjal.dataset.h = Math.round(parseFloat(getComputedStyle(document.documentElement).fontSize) * 3 * (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--skala")) || 1));
-        document.body.appendChild(linjal);
-        plasserLinjal(window.innerHeight * 0.45);
-        document.addEventListener("pointermove", flyttMus);
-        document.addEventListener("pointerdown", flyttMus);
-        document.addEventListener("keydown", flyttTast);
-      } else {
-        document.removeEventListener("pointermove", flyttMus);
-        document.removeEventListener("pointerdown", flyttMus);
-        document.removeEventListener("keydown", flyttTast);
-        if (linjal) linjal.remove();
-        linjal = null;
-      }
-    });
+      linjalValg.hidden = !pa;
+      if (linjal) linjal.remove();
+      linjal = null;
+      document.removeEventListener("pointermove", flyttMus);
+      document.removeEventListener("pointerdown", flyttMus);
+      document.removeEventListener("keydown", flyttTast);
+      if (!pa) return;
+      const y = linjalY || window.innerHeight * 0.45;
+      linjal = document.createElement("div");
+      linjal.className = "leselinjal";
+      linjal.setAttribute("aria-hidden", "true");
+      linjal.innerHTML = '<div class="ll-over"></div><span class="ll-stripe"></span><div class="ll-under"></div>';
+      const rot = getComputedStyle(document.documentElement);
+      linjal.dataset.h = Math.round(parseFloat(rot.fontSize) * (+linjalHoyde.value || 3) * (parseFloat(rot.getPropertyValue("--skala")) || 1));
+      const farge = FARGE[linjalFarge.value];
+      if (farge) linjal.children[1].style.background = farge; else linjal.children[1].remove();
+      document.body.appendChild(linjal);
+      plasserLinjal(y);
+      document.addEventListener("pointermove", flyttMus);
+      document.addEventListener("pointerdown", flyttMus);
+      document.addEventListener("keydown", flyttTast);
+    }
+    linjalKnapp.addEventListener("click", function () { settLinjal(linjalKnapp.getAttribute("aria-pressed") !== "true"); lagreLs(); });
+    linjalHoyde.addEventListener("change", () => { settLinjal(true); lagreLs(); });
+    linjalFarge.addEventListener("change", () => { settLinjal(true); lagreLs(); });
 
     // Morsmål: viser oversatte begreper ved forklaringene. Valget følger med
     // i lenker til andre sider (?mm=…), men lagres ikke.
@@ -540,6 +557,7 @@ window.LV = window.LV || {};
       fokus.setAttribute("aria-pressed", String(pa));
       if (pa) document.documentElement.dataset.fokus = "pa";
       else delete document.documentElement.dataset.fokus;
+      lagreLs();
     });
 
     const tema = panel.querySelector("#tema-knapp");
@@ -548,7 +566,44 @@ window.LV = window.LV || {};
       tema.setAttribute("aria-pressed", String(pa));
       if (pa) document.documentElement.dataset.tema = "mork";
       else delete document.documentElement.dataset.tema;
+      lagreLs();
     });
+
+    // Lesestøtten følger med fra side til side (?ls=…), uten at noe lagres.
+    // Koden: s0–s4 = tekststørrelse, f = lesevennlig skrift, m = mørk modus,
+    // l2/l3/l5 = leselinjal med høyde, cg/cb/cn/cr = farge på linjalen, k = fokusmodus
+    function lsKode() {
+      const d = document.documentElement.dataset, k = [];
+      if (skalaIndeks !== 1) k.push("s" + skalaIndeks);
+      if (d.skrift) k.push("f");
+      if (d.tema === "mork") k.push("m");
+      if (linjal) { k.push("l" + linjalHoyde.value); if (linjalFarge.value) k.push("c" + linjalFarge.value); }
+      if (d.fokus) k.push("k");
+      return k.join(".");
+    }
+    function lagreLs() {
+      try { const u = new URL(location.href), k = lsKode(); if (k) u.searchParams.set("ls", k); else u.searchParams.delete("ls"); history.replaceState(history.state, "", u.pathname.split("/").pop() + u.search + u.hash); } catch (e) { /* ignorer */ }
+    }
+    document.addEventListener("click", e => {
+      const a = e.target.closest("a[href]"), k = lsKode();
+      if (!a || !k || a.target === "_blank") return;
+      const h = a.getAttribute("href");
+      if (!/^[\w-]+\.html/.test(h) || /[?&]ls=/.test(h)) return;
+      const [sti, hash] = h.split("#");
+      a.setAttribute("href", sti + (sti.includes("?") ? "&" : "?") + "ls=" + k + (hash != null ? "#" + hash : ""));
+    }, true);
+    const ls = (LV.param("ls") || "").split(".").filter(Boolean);
+    if (ls.length) {
+      ls.forEach(t => {
+        if (/^s[0-4]$/.test(t)) { skalaIndeks = +t[1]; document.documentElement.style.setProperty("--skala", skalaer[skalaIndeks]); }
+        else if (t === "f") { skrift.setAttribute("aria-pressed", "true"); document.documentElement.dataset.skrift = "lesevennlig"; }
+        else if (t === "m") { tema.setAttribute("aria-pressed", "true"); document.documentElement.dataset.tema = "mork"; }
+        else if (t === "k") { fokus.setAttribute("aria-pressed", "true"); document.documentElement.dataset.fokus = "pa"; }
+        else if (/^c[gbnr]$/.test(t)) linjalFarge.value = t[1];
+        else if (/^l[235]$/.test(t)) linjalHoyde.value = t[1];
+      });
+      if (ls.some(t => /^l[235]$/.test(t))) settLinjal(true);
+    }
   }
 
   function lagFot() {
