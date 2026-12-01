@@ -183,7 +183,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261201c";
+  LV.versjon = "20261201d";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -382,6 +382,9 @@ window.LV = window.LV || {};
           ["exit.html", "🎟️", "Exit ticket", "Avslutningslapper"],
           ["repetisjon.html", "🔁", "Repetisjonsstart", "Blandede spørsmål"]]],
         ["Lag opplegg", [
+          ["provemaker.html", "📝", "Prøvemaker", "Prøve fra temaene – A/B og fasit"],
+          ["kortmaker.html", "🃏", "Kortmaker", "Begrepskort, memory, jeg har – hvem har"],
+          ["skjemabank.html", "🗂️", "Skjemabanken", "VØL, Venn, Frayer, tankekart og flere"],
           ["leseloype.html", "📍", "QR-leseløype", "Poster med QR-koder"],
           ["tegneserie.html", "💬", "Tegneseriemaker", "Fortell som tegneserie"],
           ["lag.html", "🛠️", "Lag selv", "Quiz, tidslinje og ordkort"]]]
