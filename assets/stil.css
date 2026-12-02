@@ -5980,3 +5980,20 @@ body.fp-tavle-aapen { overflow: hidden; }
 .st-t-s { display: flex; align-items: center; gap: .3em; min-width: 0; }
 .st-t-s b { flex: none; display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--st); color: #fff; margin-right: .2em; }
 .st-t-ferdig { font-size: 1.5em; text-align: center; margin: auto; max-width: 30em; }
+
+/* ---------- Oversett ord (ov-) ---------- */
+.mm-hint { font: .85rem var(--font-ui); color: var(--tekst-dempet); }
+.mm-hint[hidden] { display: none; }
+.ov-boks { position: fixed; z-index: 300; width: min(22rem, calc(100vw - 16px)); background: var(--flate); color: var(--tekst); border: 1px solid var(--linje); border-top: 4px solid #2a6f97; border-radius: 12px; box-shadow: 0 8px 28px rgb(0 0 0 / .25); padding: .55rem .8rem .65rem; font-family: var(--font-ui); font-size: .95rem; }
+.ov-hode { display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; }
+.ov-hode strong { font-size: 1.05rem; overflow-wrap: anywhere; }
+.ov-x { border: 0; background: transparent; color: inherit; cursor: pointer; min-width: 32px; min-height: 32px; border-radius: 50%; font-size: 1rem; margin: -.3rem -.4rem 0 0; }
+.ov-x:hover { background: rgb(0 0 0 / .08); }
+.ov-etikett { margin: .45rem 0 0; font-size: .8rem; color: var(--tekst-dempet); }
+.ov-svar { margin: .1rem 0 .2rem; font-size: 1.35rem; line-height: 1.35; font-family: system-ui, "Segoe UI", "Noto Sans", "Noto Sans Arabic", sans-serif; overflow-wrap: anywhere; }
+.ov-merk { margin: .3rem 0; font-size: .82rem; color: var(--tekst-dempet); }
+.ov-les { font: inherit; font-size: .85rem; padding: .25rem .6rem; border-radius: 999px; border: 1px solid var(--linje); background: var(--bakgrunn); color: var(--tekst); cursor: pointer; }
+.ov-google { margin: .5rem 0 0; padding-top: .45rem; border-top: 1px solid var(--linje); display: grid; gap: .1rem; }
+.ov-google a { font-weight: 600; }
+.ov-google small { color: var(--tekst-dempet); font-size: .78rem; }
+@media print { .ov-boks { display: none; } }

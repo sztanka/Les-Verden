@@ -131,6 +131,7 @@ les-verden/
 ├── assets/
 │   ├── stil.css            All styling (farger øverst i fila)
 │   ├── felles.js           Toppmeny, lesestøtte, bunntekst
+│   ├── oversett.js         Marker/dobbeltklikk et ord og få det oversatt til morsmålet (lastes når morsmål er valgt)
 │   ├── forside.js          Verdenskart, «Visste du at …?» og temakort
 │   ├── tema.js             Bygger temasiden fra datafila
 │   ├── samle.js            Henter innhold fra alle temaene

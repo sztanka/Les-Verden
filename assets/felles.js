@@ -93,6 +93,14 @@ window.LV = window.LV || {};
       '<p class="km-kilde">Kilde: ' + planer.map(p => '<a href="' + p.url + '" target="_blank" rel="noopener">Læreplan i ' + p.navn.toLowerCase() + " (" + p.kode + ")</a>").join(", ") + ', gjelder fra 1.8.2026. <a href="planlegger.html">Se alle målene i planleggeren →</a></p></details>';
   };
 
+  // Morsmålene – samme liste som i data/morsmal.js, så valget finnes på alle sidene
+  LV.MM_SPRAK = [
+    { kode: "ar", navn: "Arabisk", eget: "العربية", rtl: true, tale: "ar" },
+    { kode: "uk", navn: "Ukrainsk", eget: "Українська", tale: "uk-UA" },
+    { kode: "tr", navn: "Tyrkisk", eget: "Türkçe", tale: "tr-TR" },
+    { kode: "pl", navn: "Polsk", eget: "Polski", tale: "pl-PL" }
+  ];
+
   // Begreper på morsmål (data/morsmal.js må være lastet på siden)
   LV.morsmalHtml = function (term) {
     const m = LV.morsmal; if (!m) return "";
@@ -183,7 +191,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261201e";
+  LV.versjon = "20261201f";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -426,7 +434,8 @@ window.LV = window.LV || {};
         '<span class="ll-valg" id="linjal-valg" hidden><label>Høyde <select id="linjal-hoyde"><option value="2">Smal</option><option value="3" selected>Middels</option><option value="5">Bred</option></select></label>' +
         '<label>Farge <select id="linjal-farge"><option value="">Ingen</option><option value="g">Gul</option><option value="b">Blå</option><option value="n">Grønn</option><option value="r">Rosa</option></select></label></span>' +
         '<button class="knapp" id="fokus-knapp" aria-pressed="false" title="Skjuler menyer og annet som forstyrrer, og gjør teksten smalere">🎯 Fokusmodus</button>' +
-        (LV.morsmal ? '<label class="mm-valg"><span>Begreper på morsmål:</span><select id="morsmal-valg"><option value="">Ingen</option>' + LV.morsmal.sprak.map(s => '<option value="' + s.kode + '">' + LV.esc(s.navn) + " – " + LV.esc(s.eget) + "</option>").join("") + "</select></label>" : "") +
+        '<label class="mm-valg"><span>Morsmål:</span><select id="morsmal-valg"><option value="">Ingen</option>' + (LV.morsmal ? LV.morsmal.sprak : LV.MM_SPRAK).map(s => '<option value="' + s.kode + '">' + LV.esc(s.navn) + " – " + LV.esc(s.eget) + "</option>").join("") + "</select></label>" +
+        '<span class="mm-hint" id="mm-hint" hidden>👆 Marker eller dobbeltklikk et ord på siden for å få det oversatt.</span>' +
       "</div>";
     document.body.prepend(topp);
 
@@ -533,8 +542,10 @@ window.LV = window.LV || {};
     const mmValg = panel.querySelector("#morsmal-valg");
     if (mmValg) {
       const settMm = kode => {
-        if (kode && LV.morsmal.sprak.some(s => s.kode === kode)) document.documentElement.dataset.morsmal = kode; else { delete document.documentElement.dataset.morsmal; kode = ""; }
+        if (kode && (LV.morsmal ? LV.morsmal.sprak : LV.MM_SPRAK).some(s => s.kode === kode)) document.documentElement.dataset.morsmal = kode; else { delete document.documentElement.dataset.morsmal; kode = ""; }
         mmValg.value = kode;
+        panel.querySelector("#mm-hint").hidden = !kode;
+        if (kode && !LV.oversett) LV.lastSkript("assets/oversett.js").catch(() => {});
         try { const u = new URL(location.href); if (kode) u.searchParams.set("mm", kode); else u.searchParams.delete("mm"); history.replaceState(null, "", u.pathname.split("/").pop() + u.search + u.hash); } catch (e) { /* ignorer */ }
         document.dispatchEvent(new CustomEvent("lv-morsmal", { detail: kode }));
       };
