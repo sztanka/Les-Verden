@@ -132,6 +132,7 @@ les-verden/
 │   ├── stil.css            All styling (farger øverst i fila)
 │   ├── felles.js           Toppmeny, lesestøtte, bunntekst
 │   ├── oversett.js         Marker/dobbeltklikk et ord og få det oversatt til morsmålet (lastes når morsmål er valgt)
+│   ├── (forside.js)        Forsidekartet kan zoomes; detaljkartet data/kart-detalj.js lastes ved zoom
 │   ├── forside.js          Verdenskart, «Visste du at …?» og temakort
 │   ├── tema.js             Bygger temasiden fra datafila
 │   ├── samle.js            Henter innhold fra alle temaene
@@ -606,6 +607,7 @@ severdigheter, tidslinje, **kartquiz** (kartspillet bygd inn på siden), flerval
 - Innholdet for hvert land står i `data/land/<id>.js` (`uk`, `ireland`, `usa`, `australia`,
   `newzealand`, `southafrica`, `india`, `singapore`, `canada`, `jamaica`, `nigeria`).
 - Kartene lages med `node verktoy/lag-kart.mjs` (Natural Earth). Landene står i `lagLand(...)`-kallene, og byer og kjente steder i `verktoy/kartsett.mjs`.
+- Det detaljerte forsidekartet (landegrenser og landnavn når man zoomer) lages med `node verktoy/lag-forsidekart.mjs` og skrives til `data/kart-detalj.js`.
 - Quizspørsmål skrives slik: `{ s: "Spørsmål?", valg: ["Riktig", "Feil", "Feil", "Feil"], riktig: 0, forklaring: "…" }`.
   Svaralternativene stokkes automatisk, så det riktige kan gjerne stå først.
 - Legg til `&laerer=1` i adressen for å se opplysninger som bør kontrolleres.

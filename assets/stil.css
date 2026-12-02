@@ -5997,3 +5997,54 @@ body.fp-tavle-aapen { overflow: hidden; }
 .ov-google a { font-weight: 600; }
 .ov-google small { color: var(--tekst-dempet); font-size: .78rem; }
 @media print { .ov-boks { display: none; } }
+
+/* ---------- Forsidekart: zoom ---------- */
+.kart { touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.kart.zoomet { touch-action: none; }
+.kart.drar { cursor: grabbing; }
+.kart .kart-naler, .kart .kart-landnavn { position: absolute; inset: 0; pointer-events: none; }
+.kart .kart-naler .nal { pointer-events: auto; }
+.kart svg .land, .kart svg .grenser, .kart svg .ekvator { vector-effect: non-scaling-stroke; }
+.kart .land.detalj, .kart .grenser { display: none; }
+.kart.detaljert .land.enkel { display: none; }
+.kart.detaljert .land.detalj { display: inline; }
+.kart.detaljert .grenser { display: inline; fill: none; stroke: var(--kart-kant); stroke-width: 1; stroke-dasharray: 4 3; }
+.kart.detaljert .land.detalj { stroke-width: 1; }
+.kart-landnavn span {
+  position: absolute; transform: translate(-50%, -50%); white-space: nowrap;
+  font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--tekst-dempet); opacity: .85;
+}
+.kart.beveger .kart-landnavn { display: none; }
+.kart.beveger .nal .navnelapp { display: none; }
+.kart.beveger .nal .prikk::after { animation: none; }
+.kart-zoom {
+  position: absolute; top: .6rem; right: .6rem; z-index: 4; display: flex; flex-direction: column;
+  background: var(--flate); border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.18); overflow: hidden;
+}
+.kart-zoom button {
+  width: 40px; height: 40px; border: 0; background: none; color: var(--tekst); font: 700 1.25rem/1 var(--font-ui); cursor: pointer;
+}
+.kart-zoom button + button { border-top: 1px solid var(--linje); }
+.kart-zoom button:hover:not(:disabled) { background: var(--flate-2); }
+.kart-zoom button:disabled { color: var(--tekst-dempet); opacity: .45; cursor: default; }
+.kart-zoom button:focus-visible { outline: 3px solid var(--aksent); outline-offset: -3px; }
+.kart-omrader { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; padding: .7rem 1rem 0; font-size: .9rem; color: var(--tekst-dempet); }
+.kart-omrader .brikke { min-height: 34px; padding: .25rem .75rem; border-radius: 999px; border: 1px solid var(--linje); background: var(--flate); color: var(--tekst); font: 600 .85rem var(--font-ui); cursor: pointer; }
+.kart-omrader .brikke:hover { background: var(--flate-2); }
+.kart-tips {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 6; margin: 0;
+  background: rgba(20,24,32,.82); color: #fff; padding: .5rem .9rem; border-radius: 10px; font-size: .9rem; pointer-events: none;
+}
+@media (max-width: 640px) {
+  .kart-zoom { top: .35rem; right: .35rem; flex-direction: row; }
+  .kart-zoom button { width: 36px; height: 36px; font-size: 1.1rem; }
+  .kart-zoom button + button { border-top: 0; border-left: 1px solid var(--linje); }
+  .kart-landnavn span { font-size: .6rem; }
+}
+@media (max-width: 640px) {
+  .kart.zoomet:not(.mange) .nal:not(.lapp-skjult) .navnelapp { display: block; font-size: .72rem; padding: .1rem .45rem; }
+}
+@media (max-width: 640px) {
+  .kart { aspect-ratio: 1000 / 620; }
+}
