@@ -204,6 +204,15 @@
         }
       });
       if (aLett || aUtf) h += "</div>";
+      // Video til avsnittet: { youtube, tittel, kilde, avsnitt, tekst } i tema.videoer. Lastes først ved klikk.
+      (tema.videoer || []).forEach(function (v, vi) {
+        if (v.avsnitt !== a.tittel || !/^[\w-]{6,20}$/.test(v.youtube || "")) return;
+        const en = tema.sprak === "en";
+        h += '<figure class="tv-video"><div class="tv-ramme" id="tv-ramme-' + vi + '"><button type="button" class="tv-spill" data-video="' + vi + '"><span aria-hidden="true">▶</span> ' +
+          (en ? "Play video" : "Spill av video") + '<small>' + LV.esc(v.tittel) + "</small></button></div><figcaption>" +
+          (v.tekst ? LV.esc(v.tekst) + " " : "") + '<span class="tv-kilde">' + LV.esc(v.kilde || "YouTube") + " · " +
+          (en ? "The video is loaded from YouTube (youtube-nocookie.com) when you press play." : "Videoen hentes fra YouTube (youtube-nocookie.com) først når du trykker på den.") + "</span></figcaption></figure>";
+      });
       h += "</section>";
       {
         const en = tema.sprak === "en", t = a.tittel;
@@ -421,6 +430,14 @@
     });
   }
   function kobleOrdforklaringer() {
+    // Video i avsnitt: bytt knappen med en YouTube-spiller (nocookie) først når eleven trykker
+    document.addEventListener("click", function (e) {
+      const k = e.target.closest(".tv-spill"); if (!k) return;
+      const v = (tema.videoer || [])[+k.dataset.video]; if (!v) return;
+      const ramme = k.parentElement;
+      ramme.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v.youtube) + '?autoplay=1&rel=0" title="' + LV.esc(v.tittel) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+      const f = ramme.querySelector("iframe"); if (f) f.focus();
+    });
     document.addEventListener("click", function (e) {
       const knapp = e.target.closest(".ord");
       if (!knapp) { if (!e.target.closest(".ordforklaring")) lukkAlleOrd(); return; }

@@ -235,6 +235,7 @@ Kryss av når et tema er ferdig.
 | `maal` | Liste med 2–3 læringsmål |
 | `startsporsmal` | Spørsmål eleven tenker på før lesingen |
 | `avsnitt` | Fagteksten: liste med `{ tittel, tekst: [avsnitt, …], stoppOgTenk }` |
+| `videoer` | Valgfritt: `[{ youtube, avsnitt, tittel, tekst, kilde }]` – en YouTube-video under avsnittet med samme tittel. Lastes først ved klikk (youtube-nocookie.com). |
 | `ord` | Ordforklaringer: `{ "ord": "forklaring" }` |
 | `sammendrag` | 5–6 enkle setninger |
 | `oppgaver` | Nivå `1`, `2` og `3`, hver med `finn`, `forsta` og `diskuter` |

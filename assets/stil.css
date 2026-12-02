@@ -6048,3 +6048,14 @@ body.fp-tavle-aapen { overflow: hidden; }
 @media (max-width: 640px) {
   .kart { aspect-ratio: 1000 / 620; }
 }
+
+/* Video i et avsnitt på temasiden (lastes først ved klikk) */
+.tv-video { margin: 1.2rem 0; }
+.tv-ramme { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: linear-gradient(135deg, #10263d, #1f5f7a); display: flex; align-items: center; justify-content: center; }
+.tv-ramme iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.tv-spill { display: flex; flex-direction: column; align-items: center; gap: .3rem; font: 700 1.1rem var(--font-ui); padding: .9rem 1.5rem; border-radius: 20px; border: 0; background: #fff; color: #111; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.4); max-width: 85%; }
+.tv-spill > span { color: #c62828; }
+.tv-spill small { font-weight: 500; font-size: .85rem; color: #333; }
+.tv-spill:focus-visible { outline: 3px solid #f2c94c; outline-offset: 3px; }
+.tv-video figcaption { font-size: .85rem; color: var(--tekst-dempet); margin-top: .4rem; }
+.tv-kilde { display: block; }

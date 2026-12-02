@@ -417,6 +417,14 @@ window.LV.tema = {
     }
   ],
 
+  // Video som vises i avsnittet med samme tittel. Lastes først når eleven trykker (youtube-nocookie.com).
+  videoer: [
+    { youtube: "vJ5p3pZlBi4", avsnitt: "Fra noen millioner til åtte milliarder",
+      tittel: "Verdens befolkning gjennom tidene – American Museum of Natural History (engelsk)",
+      tekst: "Se hvordan verdens befolkning har vokst. Legg merke til når veksten virkelig tar av.",
+      kilde: "American Museum of Natural History via YouTube" }
+  ],
+
   tidslinje: [
     { dato: "ca. 10 000 fvt.", tekst: "Rundt fire millioner mennesker lever på jorda. Jordbruket begynner å spre seg." },
     { dato: "ca. år 1", tekst: "Jordas befolkning er rundt 200 millioner." },
