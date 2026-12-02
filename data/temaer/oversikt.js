@@ -864,7 +864,7 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 9,
     tittel: "Migrasjon og flyktninger",
-    kort: "Hvorfor flytter folk? Om push og pull, flyktninger, asylsøkere og integrering i Norge.",
+    kort: "Hvorfor flytter folk? Om push og pull, flyktninger, arbeidsinnvandring og integrering i Norge.",
     sted: { navn: "Sinjar", lat: 36.32, lon: 41.87 },
     bilde: "assets/bilder/unsplash-1619569124496-4f35021bdbf1.jpg",
     bildeAlt: "Hvite telt i en leir for internt fordrevne i Sinjar i Irak",
@@ -1430,7 +1430,7 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 8,
     tittel: "Befolkning og urbanisering",
-    kort: "Fra én til åtte milliarder mennesker – og hvorfor stadig flere bor i byer.",
+    kort: "Demografi: fødte, døde og flyttinger, fruktbarhet, levealder, befolkningspyramider, eldrebølgen – og hvorfor stadig flere bor i byer.",
     sted: { navn: "Tokyo", lat: 35.68, lon: 139.69 },
     bilde: "assets/bilder/unsplash-1639037179118-d1a475030792.jpg",
     bildeAlt: "Et travelt gatekryss i en storby sett ovenfra",
@@ -1440,7 +1440,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Jordas befolkning passerte åtte milliarder i 2022.",
-      "Siden 2007 har over halvparten av verdens befolkning bodd i byer."
+      "Siden 2007 har over halvparten av verdens befolkning bodd i byer.",
+      "I 1840 døde ett av sju barn i Norge før de fylte ett år. I dag er det under to av tusen.",
+      "Rundt 2030 blir det for første gang flere eldre enn barn og unge i Norge."
     ]
   },
   {
