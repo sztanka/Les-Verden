@@ -172,7 +172,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-forste-verdenskrig", "sf8-industrielle-revolusjonen", "sf10-mellomkrigstiden", "sf10-kalde-krigen", "sf10-demokrati-diktatur"],
+  kobletTil: ["sf9-forste-verdenskrig", "sf8-industrielle-revolusjonen", "sf9-mellomkrigstiden", "sf10-kalde-krigen", "sf10-demokrati-diktatur"],
 
   kilder: [
     { tittel: "Store norske leksikon: søk på «den russiske revolusjonen»", url: "https://snl.no/.search?query=den+russiske+revolusjonen" },

@@ -3128,7 +3128,7 @@ LV.fortellinger = [
 
   {
     id: "krakket-1929", tittel: "Krakket", undertittel: "Skien, 1929–1935", ikon: "📉", farger: ["#2f3e46", "#c9a227"],
-    tema: "sf10-mellomkrigstiden", trinn: 10,
+    tema: "sf9-mellomkrigstiden", trinn: 9,
     kort: "Du er Arne, 15 år, og faren din er sjauer på Menstad kai i Skien. Krisa fra Amerika kommer til Norge – og snart står arbeidere og politi mot hverandre.",
     rolle: "Du er **Arne Halvorsen**, 15 år. Faren din er [[sjauer]] på Menstad, der Norsk Hydro laster kunstgjødsel om bord i skip. Mor vasker for andre. Dere bor i et lite hus ved elva i Skien. Det er oktober 1929.",
     rolleLett: "Du er **Arne**, 15 år. Faren din laster skip på kaia i Skien. Det er 1929.",

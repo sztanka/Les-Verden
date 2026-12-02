@@ -149,7 +149,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-polarisering", "sf10-mellomkrigstiden", "sf10-kalde-krigen", "sf10-fn-menneskerettigheter", "en10-democracy-citizenship"],
+  kobletTil: ["sf10-polarisering", "sf9-mellomkrigstiden", "sf10-kalde-krigen", "sf10-fn-menneskerettigheter", "en10-democracy-citizenship"],
 
   kilder: [
     { tittel: "Stortinget: Om Stortinget og demokratiet", url: "https://www.stortinget.no/no/Stortinget-og-demokratiet/" },

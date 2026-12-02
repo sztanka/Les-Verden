@@ -550,7 +550,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-titanic", "sf8-industrielle-revolusjonen", "sf9-kolonialisme", "sf9-nasjonalisme", "sf9-russiske-revolusjonen", "sf10-mellomkrigstiden", "sf10-andre-verdenskrig", "sf10-midtosten", "sf10-folkemord", "sf8-italia-tyskland"],
+  kobletTil: ["sf9-titanic", "sf8-industrielle-revolusjonen", "sf9-kolonialisme", "sf9-nasjonalisme", "sf9-russiske-revolusjonen", "sf9-mellomkrigstiden", "sf10-andre-verdenskrig", "sf10-midtosten", "sf10-folkemord", "sf8-italia-tyskland"],
 
   kilder: [
     { tittel: "Store norske leksikon: Første verdenskrig", url: "https://snl.no/f%C3%B8rste_verdenskrig" },

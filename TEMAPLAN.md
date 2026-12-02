@@ -85,7 +85,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 ## 10. trinn – 1900-tallet og i dag
 
 ### Samfunnsfag
-- [x] Mellomkrigstiden (`sf10-mellomkrigstiden`)
+- [x] Mellomkrigstiden (`sf9-mellomkrigstiden`, flyttet fra 10. trinn desember 2026)
 - [x] Andre verdenskrig (`sf10-andre-verdenskrig`) – Hitler, Churchill
 - [x] Holocaust (`sf10-holocaust`)
 - [x] Norge under okkupasjonen (`sf10-okkupasjonen`) – Quisling, Max Manus

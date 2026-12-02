@@ -103,7 +103,7 @@ LV.kompetansemal = {
     "sf9-kriminalitet-straff": ["s18"],
     "sf9-medier-pavirkning": ["s2", "s17", "s14"],
     // Samfunnsfag 10. trinn
-    "sf10-mellomkrigstiden": ["s7", "s3"],
+    "sf9-mellomkrigstiden": ["s7", "s3"],
     "sf10-andre-verdenskrig": ["s7", "s4"],
     "sf10-holocaust": ["s8", "s3"],
     "sf10-okkupasjonen": ["s7", "s5", "s3"],

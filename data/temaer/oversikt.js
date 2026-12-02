@@ -235,12 +235,12 @@ window.LV.temaer = [
     ]
   },
   {
-    id: "sf10-mellomkrigstiden",
+    id: "sf9-mellomkrigstiden",
     fag: "samfunnsfag",
     emne: "historie",
-    trinn: 10,
+    trinn: 9,
     tittel: "Mellomkrigstiden",
-    kort: "Fra håp om fred til krise og diktatur: hvordan verden gikk fra én verdenskrig til den neste.",
+    kort: "De glade tjueårene, forbudstiden og Al Capone, krakket i 1929, Mussolini og fascismen, hyperinflasjonen, Hitlers vei til makten, appeasement – og Norge i krisetid.",
     sted: { navn: "München", lat: 48.14, lon: 11.58 },
     bilde: "assets/bilder/unsplash-1703381132774-caeab4f6a9db.jpg",
     bildeAlt: "Gamle aviser stablet oppå hverandre",
@@ -249,8 +249,10 @@ window.LV.temaer = [
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
-      "Under krakket på børsen i New York 29. oktober 1929 – «svarte tirsdag» – ble det solgt rundt 16 millioner aksjer på én dag.",
-      "I 1923 var inflasjonen i Tyskland så høy at et brød kunne koste 200 milliarder mark."
+      "Under krakket på børsen i New York 29. oktober 1929 – «svarte tirsdag» – ble det solgt over 16 millioner aksjer på én dag.",
+      "I 1923 var inflasjonen i Tyskland så høy at et brød kunne koste 200 milliarder mark.",
+      "Gangsteren Al Capone ble aldri dømt for vold – han ble tatt for skattesvik.",
+      "Mussolini var ikke selv med på marsjen mot Roma. Han tok nattoget dit da han visste at han skulle få makten."
     ]
   },
   {

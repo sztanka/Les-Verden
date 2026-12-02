@@ -19,7 +19,7 @@ LV.arsakskjeder = [
     "Alliansene trekker de andre stormaktene inn i krigen",
     "Krigen låser seg fast i skyttergravene i Frankrike"
   ], forklaring: "Spenningene (MAIN) var den langsiktige årsaken, skuddene i Sarajevo den utløsende. Alliansene gjorde en lokal konflikt til en verdenskrig." },
-  { id: "ww2", tema: "sf10-mellomkrigstiden", fag: "samfunnsfag", trinn: 10, tittel: "Fra Versailles til ny krig", ledd: [
+  { id: "ww2", tema: "sf9-mellomkrigstiden", fag: "samfunnsfag", trinn: 9, tittel: "Fra Versailles til ny krig", ledd: [
     "Tyskland får skylden og harde straffer i Versailles-freden",
     "Den økonomiske krisen på 1930-tallet gir stor arbeidsledighet",
     "Mange tyskere støtter Hitler, som lover arbeid og oppreisning",

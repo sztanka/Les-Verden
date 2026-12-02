@@ -71,14 +71,14 @@ LV.hverdagsbilder = [
       "Det er 11. november. Etter over fire år har det blitt våpenhvile på vestfronten."
     ],
     forklaring: "Første verdenskrig sluttet med våpenhvilen 11. november 1918. Samtidig herjet spanskesyken, som tok livet av rundt 15 000 mennesker i Norge." },
-  { id: "wall-street-1929", ar: 1929, tema: "sf10-mellomkrigstiden", sprak: "en", trinn: 10, tittel: "Black Tuesday",
+  { id: "wall-street-1929", ar: 1929, tema: "sf9-mellomkrigstiden", sprak: "en", trinn: 9, tittel: "Black Tuesday",
     ledetrader: [
       "A crowd has gathered outside the stock exchange in New York. Men in hats and long coats stare at the building in silence. Some of them have lost everything they owned in a single morning.",
       "For years, everybody has been buying shares – waiters, shoe-shine boys, teachers – often with borrowed money. Prices only went up. Now everyone is trying to sell at the same time, and nobody wants to buy.",
       "It is Tuesday, 29 October. The crash will be followed by the Great Depression."
     ],
     forklaring: "The Wall Street Crash in October 1929 started the Great Depression, a worldwide economic crisis. Millions lost their jobs in the 1930s – also in Norway." },
-  { id: "kriseforliket-1935", ar: 1935, tema: "sf10-mellomkrigstiden", sprak: "nb", trinn: 10, tittel: "Kriseforliket",
+  { id: "kriseforliket-1935", ar: 1935, tema: "sf9-mellomkrigstiden", sprak: "nb", trinn: 9, tittel: "Kriseforliket",
     ledetrader: [
       "Faren din har vært arbeidsløs i to år. Han står i kø for å få gratis melk til barna. Mange gårder er tvangsauksjonert fordi bøndene ikke klarer å betale gjelda si.",
       "Arbeiderpartiet, som en gang ville ha revolusjon, har nå inngått et forlik med Bondepartiet. Sammen skal de bruke statens penger til å skape arbeid og hjelpe bøndene.",

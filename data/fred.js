@@ -105,7 +105,7 @@ LV.fred = {
     },
     {
       id: "versailles-1919", tittel: "Fredskonferansen i Paris", sted: "Paris og Versailles", dato: "1919", ikon: "🕊️", farger: ["#3b3a35", "#b8a46a"],
-      tema: "sf9-forste-verdenskrig", koblet: ["sf10-mellomkrigstiden", "sf10-andre-verdenskrig"], trinn: 9,
+      tema: "sf9-forste-verdenskrig", koblet: ["sf9-mellomkrigstiden", "sf10-andre-verdenskrig"], trinn: 9,
       intro: "Første verdenskrig er over. Rundt 17 millioner mennesker er døde, og store deler av Frankrike og Belgia er ødelagt. I januar 1919 møtes seierherrene i Paris for å skrive freden. Hele verden følger med. Kan de skape en fred som varer?",
       bakgrunn: [
         "Tyskland ga opp i november 1918 og trodde freden skulle bygge på den amerikanske presidenten Woodrow Wilsons «fjorten punkter» – blant annet at folk skulle få bestemme over seg selv, og at et folkeforbund skulle hindre nye kriger.",

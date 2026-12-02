@@ -51,7 +51,7 @@ LV.hvaom = [
     ],
     spor: ["Noen britiske politikere foreslo faktisk at koloniene kunne få representanter – men forslaget fikk aldri flertall.", "Kanskje hadde uavhengigheten bare kommet senere og mer fredelig, slik som for Canada og Australia.", "Men uenigheten handlet om mer enn skatt: Mange kolonister ville styre seg selv."],
     kontroller: [] },
-  { id: "versailles-mild", tema: "sf10-mellomkrigstiden", trinn: 10, sprak: "nb", ikon: "🕊️",
+  { id: "versailles-mild", tema: "sf9-mellomkrigstiden", trinn: 9, sprak: "nb", ikon: "🕊️",
     sporsmal: "Hva om Versailles-freden i 1919 hadde vært mildere mot Tyskland?",
     hendelse: "Versailles-traktaten ga Tyskland skylden for første verdenskrig. Tyskland mistet land og kolonier, fikk en liten hær og måtte betale enorme summer i erstatning. Mange tyskere følte seg ydmyket. Under den økonomiske krisen på 1930-tallet fikk Adolf Hitler og nazistene stor oppslutning med løftet om å «rive i stykker» avtalen.",
     arsaker: [

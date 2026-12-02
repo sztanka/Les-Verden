@@ -154,7 +154,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-arbeidsliv", "sf9-naeringsveier", "sf9-fattigdom-ulikhet", "sf10-mellomkrigstiden"],
+  kobletTil: ["sf9-arbeidsliv", "sf9-naeringsveier", "sf9-fattigdom-ulikhet", "sf9-mellomkrigstiden"],
 
   kilder: [
     { tittel: "Norges Bank: pengepolitikk", url: "https://www.norges-bank.no/tema/pengepolitikk/" },
