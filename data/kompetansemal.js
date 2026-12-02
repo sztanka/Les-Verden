@@ -75,6 +75,7 @@ LV.kompetansemal = {
     "sf8-naturressurser": ["s11", "s6", "s7"],
     "sf8-befolkning-urbanisering": ["s6"],
     "sf8-naturkrefter": ["s6", "s11", "s1"],
+    "sf8-hva-er-et-samfunn": ["s18", "s13", "s19"],
     "sf8-identitet-sosialisering": ["s15", "s13"],
     "sf8-grenser-press": ["s15", "s14", "s18"],
     "sf8-demokratiet-i-norge": ["s19", "s16"],

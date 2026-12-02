@@ -1446,6 +1446,26 @@ window.LV.temaer = [
     ]
   },
   {
+    id: "sf8-hva-er-et-samfunn",
+    fag: "samfunnsfag",
+    emne: "samfunnskunnskap",
+    trinn: 8,
+    tittel: "Hva er et samfunn?",
+    kort: "Limet i samfunnet: normer, oppdragelse, familie, arbeid, styring, religion, kommunikasjon og tillit – og hvordan du sammenligner to samfunn.",
+    bilde: "https://images.unsplash.com/photo-1789171198020-4192aacdbe5e?w=800&q=80&auto=format&fit=crop",
+    bildeAlt: "Mange mennesker går på et solfylt fortau i en storby",
+    kreditt: "Romell Avendaño",
+    kredittUrl: "https://unsplash.com/@xavendano?utm_source=les_verden&utm_medium=referral",
+    kilde: "Unsplash",
+    kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
+    fakta: [
+      "Ordet «samfunn» kommer fra norrønt og betyr «sammenkomst».",
+      "I de eldste norske lovene fra 1000-tallet var det påbudt å brygge øl til jul.",
+      "Hos yanomamiene i regnskogen kan opptil 400 mennesker bo under samme tak.",
+      "For 150 år siden jobbet de fleste nordmenn i jordbruk og fiske. I dag jobber omtrent fire av fem med tjenester."
+    ]
+  },
+  {
     id: "sf8-identitet-sosialisering",
     fag: "samfunnsfag",
     emne: "samfunnskunnskap",
