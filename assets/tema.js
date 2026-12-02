@@ -204,14 +204,20 @@
         }
       });
       if (aLett || aUtf) h += "</div>";
-      // Video til avsnittet: { youtube, tittel, kilde, avsnitt, tekst } i tema.videoer. Lastes først ved klikk.
+      // Video til avsnittet (tema.videoer). Se README: youtube / bygginn / lenke.
       (tema.videoer || []).forEach(function (v, vi) {
-        if (v.avsnitt !== a.tittel || !/^[\w-]{6,20}$/.test(v.youtube || "")) return;
+        if (v.avsnitt !== a.tittel) return;
+        const kilde = videoKilde(v); if (!kilde) return;
         const en = tema.sprak === "en";
-        h += '<figure class="tv-video"><div class="tv-ramme" id="tv-ramme-' + vi + '"><button type="button" class="tv-spill" data-video="' + vi + '"><span aria-hidden="true">▶</span> ' +
+        if (kilde.lenke) {
+          h += '<p class="tv-lenke"><a class="knapp" href="' + LV.esc(kilde.lenke) + '" target="_blank" rel="noopener noreferrer">▶ ' + LV.esc(v.tittel) + " ↗</a>" +
+            '<small>' + (v.tekst ? LV.esc(v.tekst) + " " : "") + LV.esc(v.kilde || kilde.navn) + " · " + (en ? "Opens in a new tab." : "Åpnes i en ny fane.") + "</small></p>";
+          return;
+        }
+        h += '<figure class="tv-video"><div class="tv-ramme"><button type="button" class="tv-spill" data-video="' + vi + '"><span aria-hidden="true">▶</span> ' +
           (en ? "Play video" : "Spill av video") + '<small>' + LV.esc(v.tittel) + "</small></button></div><figcaption>" +
-          (v.tekst ? LV.esc(v.tekst) + " " : "") + '<span class="tv-kilde">' + LV.esc(v.kilde || "YouTube") + " · " +
-          (en ? "The video is loaded from YouTube (youtube-nocookie.com) when you press play." : "Videoen hentes fra YouTube (youtube-nocookie.com) først når du trykker på den.") + "</span></figcaption></figure>";
+          (v.tekst ? LV.esc(v.tekst) + " " : "") + '<span class="tv-kilde">' + LV.esc(v.kilde || kilde.navn) + " · " +
+          (en ? "The video is loaded from " + kilde.navn + " only when you press play." : "Videoen hentes fra " + kilde.navn + " først når du trykker på den.") + "</span></figcaption></figure>";
       });
       h += "</section>";
       {
@@ -429,13 +435,39 @@
       document.getElementById(b.getAttribute("aria-controls")).hidden = true;
     });
   }
+  // Hvilke videokilder som kan bygges inn. Andre adresser vises bare som lenke.
+  const VIDEOVERTER = {
+    "www.youtube-nocookie.com": "YouTube", "player.vimeo.com": "Vimeo",
+    "static.nrk.no": "NRK", "tv.nrk.no": "NRK", "www.nrk.no": "NRK", "nrk.no": "NRK",
+    "ndla.no": "NDLA", "www.ndla.no": "NDLA", "players.brightcove.net": "NDLA (Brightcove)"
+  };
+  function videoKilde(v) {
+    if (v.youtube && /^[\w-]{6,20}$/.test(v.youtube))
+      return { src: "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(v.youtube) + "?autoplay=1&rel=0", navn: "YouTube" };
+    if (v.bygginn) {
+      // Godtar både en adresse og hele <iframe …>-koden fra «Bygg inn»/«Del»
+      const m = String(v.bygginn).match(/src=["']([^"']+)["']/);
+      let u; try { u = new URL(m ? m[1] : v.bygginn); } catch (e) { return null; }
+      if (u.protocol !== "https:") return null;
+      if (u.hostname === "www.youtube.com" || u.hostname === "youtube.com") u.hostname = "www.youtube-nocookie.com";
+      const navn = VIDEOVERTER[u.hostname];
+      if (navn) return { src: u.href, navn: navn };
+      return { lenke: u.href, navn: u.hostname };
+    }
+    if (v.lenke && /^https:\/\//.test(v.lenke)) {
+      let navn = ""; try { navn = VIDEOVERTER[new URL(v.lenke).hostname] || new URL(v.lenke).hostname.replace(/^www\./, ""); } catch (e) {}
+      return { lenke: v.lenke, navn: navn };
+    }
+    return null;
+  }
   function kobleOrdforklaringer() {
-    // Video i avsnitt: bytt knappen med en YouTube-spiller (nocookie) først når eleven trykker
+    // Video i avsnitt: bytt knappen med spilleren først når eleven trykker
     document.addEventListener("click", function (e) {
       const k = e.target.closest(".tv-spill"); if (!k) return;
       const v = (tema.videoer || [])[+k.dataset.video]; if (!v) return;
       const ramme = k.parentElement;
-      ramme.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v.youtube) + '?autoplay=1&rel=0" title="' + LV.esc(v.tittel) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+      const kilde = videoKilde(v); if (!kilde || !kilde.src) return;
+      ramme.innerHTML = '<iframe src="' + LV.esc(kilde.src) + '" title="' + LV.esc(v.tittel) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
       const f = ramme.querySelector("iframe"); if (f) f.focus();
     });
     document.addEventListener("click", function (e) {

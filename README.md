@@ -235,7 +235,7 @@ Kryss av når et tema er ferdig.
 | `maal` | Liste med 2–3 læringsmål |
 | `startsporsmal` | Spørsmål eleven tenker på før lesingen |
 | `avsnitt` | Fagteksten: liste med `{ tittel, tekst: [avsnitt, …], stoppOgTenk }` |
-| `videoer` | Valgfritt: `[{ youtube, avsnitt, tittel, tekst, kilde }]` – en YouTube-video under avsnittet med samme tittel. Lastes først ved klikk (youtube-nocookie.com). |
+| `videoer` | Valgfritt. Video under avsnittet med samme tittel: `{ avsnitt, tittel, tekst, kilde }` pluss én av: `youtube: "ID"` (det som står etter `v=` eller `embed/`), `bygginn: "…"` (hele iframe-koden eller adressen fra «Bygg inn» – NRK, NDLA og Vimeo spilles av på siden, ukjente kilder blir lenke) eller `lenke: "https://…"` (åpnes i ny fane, f.eks. NRK TV). Spilleren lastes først når eleven trykker. |
 | `ord` | Ordforklaringer: `{ "ord": "forklaring" }` |
 | `sammendrag` | 5–6 enkle setninger |
 | `oppgaver` | Nivå `1`, `2` og `3`, hver med `finn`, `forsta` og `diskuter` |

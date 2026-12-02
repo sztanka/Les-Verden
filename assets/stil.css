@@ -2032,6 +2032,8 @@ a.sp-landmerke:hover { outline: 2px solid var(--engelsk); }
 .meny-panel { position: absolute; left: 0; right: 0; top: 0; background: var(--flate); border-bottom: 1px solid var(--linje); box-shadow: 0 14px 24px rgba(0,0,0,.12); z-index: 25; }
 .meny-panel[hidden] { display: none; }
 .mp-grupper { max-width: 1180px; margin: 0 auto; padding: .9rem 1rem .6rem; display: grid; gap: .3rem 1.4rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
+.mp-grupper.mp-kolonner { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.mp-kolonne { display: grid; align-content: start; gap: .3rem; }
 .mp-tittel { font-family: var(--font-ui); font-size: .76rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--tekst-dempet); margin: .2rem .7rem .3rem; padding-bottom: .3rem; border-bottom: 1px solid var(--linje); }
 .meny-panel ul { list-style: none; margin: 0 0 .5rem; padding: 0; display: grid; gap: .1rem; }
 .mp-alle { max-width: 1180px; margin: 0 auto; padding: 0 1.7rem .9rem; font-family: var(--font-ui); font-weight: 700; }
@@ -2063,7 +2065,7 @@ a.sp-landmerke:hover { outline: 2px solid var(--engelsk); }
   #lesestotte-knapp { margin-left: 0; }
   .meny-knapp { padding: .35rem .65rem; font-size: .9rem; }
   .meny-panel { position: static; box-shadow: none; }
-  .mp-grupper { grid-template-columns: 1fr; padding: .5rem .6rem .4rem; gap: 0; max-height: 70vh; overflow-y: auto; }
+  .mp-grupper, .mp-grupper.mp-kolonner { grid-template-columns: 1fr; padding: .5rem .6rem .4rem; gap: 0; max-height: 70vh; overflow-y: auto; }
   .meny-panel ul { grid-template-columns: 1fr 1fr; gap: .1rem; }
   .meny-panel ul a { padding: .35rem .45rem; gap: .4rem; }
   .mp-alle { padding: 0 1rem .7rem; }
@@ -6059,3 +6061,5 @@ body.fp-tavle-aapen { overflow: hidden; }
 .tv-spill:focus-visible { outline: 3px solid #f2c94c; outline-offset: 3px; }
 .tv-video figcaption { font-size: .85rem; color: var(--tekst-dempet); margin-top: .4rem; }
 .tv-kilde { display: block; }
+.tv-lenke { margin: 1rem 0; display: grid; gap: .3rem; justify-items: start; }
+.tv-lenke small { color: var(--tekst-dempet); font-size: .85rem; }

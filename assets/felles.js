@@ -191,7 +191,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261202c";
+  LV.versjon = "20261202d";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -367,44 +367,54 @@ window.LV = window.LV || {};
           ["eksamen.html#fraser", "🗨️", "Nyttige fraser", "Til presentasjon og samtale"],
           ["eksamen.html#sjekkliste", "✅", "Sjekkliste", "Er du klar?"]]]
       ] },
-      laerer: { navn: "For lærere", grupper: [
+      laerer: { navn: "For lærere", alle: ["laerer.html", "Gå til lærerveiledningen →"],
+        // Grupper som står i samme kolonne (indekser i «grupper»)
+        kolonner: [[0, 1], [2], [3], [4]],
+        grupper: [
         ["Planlegge", [
           ["laerer.html", "👩‍🏫", "Lærerveiledning", "Alt innholdet forklart"],
           ["planlegger.html", "🗓️", "Planleggeren", "Økter, perioder og kompetansemål"],
+          ["kompetansemal.html", "🗺️", "Kompetansemålkart", "Målene og innholdet – se hullene"],
           ["vikarmappe.html", "🧳", "Vikarmappe", "Ferdig opplegg til vikaren"],
-          ["ukebrev.html", "📰", "Ukebrev", "Til elever og foresatte"],
-          ["kompetansemal.html", "🗺️", "Kompetansemålkart", "Målene og innholdet – se hullene"]]],
-        ["I klasserommet", [
-          ["klassesvar.html", "📊", "Klassesvar", "Avstemning, ordsky og quiz på mobilen"],
+          ["ukebrev.html", "📰", "Ukebrev", "Til elever og foresatte"]]],
+        ["Vurdere", [
+          ["vurdering.html", "✅", "Vurderingsverkstedet", "Kjennetegn og kommentarbank"],
+          ["provemaker.html", "📝", "Prøvemaker", "Prøve fra temaene – A/B og fasit"],
+          ["horing.html", "🎤", "Muntlig høring", "Trekk spørsmål, ta tid og noter"]]],
+        ["Klasseledelse", [
           ["tavleskjerm.html", "🖥️", "Tavleskjermen", "Timer, lydmåler, plan og mer på tavla"],
           ["forventningsplakat.html", "🪧", "Forventningsplakat", "Lydnivå og forventninger på tavla"],
-          ["hjernepauser.html", "⚡", "Hjernepauser", "1–4 minutter med energi eller ro"],
-          ["stasjoner.html", "🔄", "Stasjonsundervisning", "Rotasjonsplan, stasjonskort og nedtelling"],
-          ["lesbarhet.html", "📏", "Lesbarhetsmåleren", "LIX, lange setninger og vanskelige ord"],
-          ["vurdering.html", "✅", "Vurderingsverkstedet", "Kjennetegn og kommentarbank"],
-          ["horing.html", "🎤", "Muntlig høring", "Trekk spørsmål, ta tid og noter"],
-          ["klassekart.html", "🗺️", "Klassekart", "Hvem sitter hvor – med regler"],
-          ["navnehjul.html", "🎡", "Navnehjulet", "Snurr hjulet og trekk med spenning"],
+          ["klassekart.html", "🪑", "Klassekart", "Hvem sitter hvor – med regler"],
           ["gruppetrekker.html", "🎲", "Gruppetrekker", "Tilfeldige grupper og trekk en elev"],
+          ["navnehjul.html", "🎡", "Navnehjulet", "Snurr hjulet og trekk med spenning"],
           ["sosiogram.html", "🕸️", "Sosiogram", "Relasjoner og grupper i klassen"],
+          ["hjernepauser.html", "⚡", "Hjernepauser", "1–4 minutter med energi eller ro"]]],
+        ["Aktiviteter i timen", [
+          ["klassesvar.html", "📊", "Klassesvar", "Avstemning, ordsky og quiz på mobilen"],
           ["klassequiz.html", "📺", "Klassequiz", "Spørsmål på storskjerm"],
+          ["repetisjon.html", "🔁", "Repetisjonsstart", "Blandede spørsmål"],
           ["hjorner.html", "🧭", "Fire hjørner", "Påstander og argumenter"],
           ["tenkerutiner.html", "💭", "Tenkerutiner", "Se – tenk – undre på storskjerm"],
-          ["exit.html", "🎟️", "Exit ticket", "Avslutningslapper"],
-          ["repetisjon.html", "🔁", "Repetisjonsstart", "Blandede spørsmål"]]],
+          ["stasjoner.html", "🔄", "Stasjonsundervisning", "Rotasjonsplan, stasjonskort og nedtelling"],
+          ["exit.html", "🎟️", "Exit ticket", "Avslutningslapper"]]],
         ["Lag opplegg", [
-          ["provemaker.html", "📝", "Prøvemaker", "Prøve fra temaene – A/B og fasit"],
           ["kortmaker.html", "🃏", "Kortmaker", "Begrepskort, memory, jeg har – hvem har"],
           ["skjemabank.html", "🗂️", "Skjemabanken", "VØL, Venn, Frayer, tankekart og flere"],
           ["leseloype.html", "📍", "QR-leseløype", "Poster med QR-koder"],
           ["tegneserie.html", "💬", "Tegneseriemaker", "Fortell som tegneserie"],
+          ["lesbarhet.html", "📏", "Lesbarhetsmåleren", "Sjekk hvor lett en tekst er"],
           ["lag.html", "🛠️", "Lag selv", "Quiz, tidslinje og ordkort"]]]
       ] }
     };
     const menyKnapp = id => '<button type="button" class="meny-knapp" id="meny-' + id + '" aria-expanded="false" aria-controls="panel-' + id + '"' + (aktiv(id) ? ' aria-current="page"' : "") + ">" + MENYER[id].navn + ' <span class="meny-pil" aria-hidden="true">▾</span></button>';
-    const menyPanel = id => '<div class="meny-panel" id="panel-' + id + '" hidden><div class="mp-grupper">' + MENYER[id].grupper.map(([tittel, lenker, gsp], gi) =>
+    const menyGruppe = (id, [tittel, lenker, gsp], gi) =>
       '<div class="mp-gruppe"><p class="mp-tittel" id="mp-' + id + "-" + gi + '"' + (gsp ? ' lang="' + gsp + '"' : "") + ">" + LV.esc(tittel) + '</p><ul aria-labelledby="mp-' + id + "-" + gi + '">' + lenker.map(([h, ikon, t, kort, sp]) =>
-      '<li><a href="' + h + '"' + (sp ? ' lang="' + sp + '"' : "") + '><span class="mp-ikon" aria-hidden="true">' + ikon + '</span><span><strong>' + LV.esc(t) + "</strong><small>" + LV.esc(kort) + "</small></span></a></li>").join("") + "</ul></div>").join("") + "</div>" +
+      '<li><a href="' + h + '"' + (sp ? ' lang="' + sp + '"' : "") + '><span class="mp-ikon" aria-hidden="true">' + ikon + '</span><span><strong>' + LV.esc(t) + "</strong><small>" + LV.esc(kort) + "</small></span></a></li>").join("") + "</ul></div>";
+    // Med «kolonner» kan flere grupper stables i samme kolonne
+    const menyPanel = id => '<div class="meny-panel" id="panel-' + id + '" hidden><div class="mp-grupper' + (MENYER[id].kolonner ? " mp-kolonner" : "") + '">' +
+      (MENYER[id].kolonner
+        ? MENYER[id].kolonner.map(k => '<div class="mp-kolonne">' + k.map(gi => menyGruppe(id, MENYER[id].grupper[gi], gi)).join("") + "</div>").join("")
+        : MENYER[id].grupper.map((g, gi) => menyGruppe(id, g, gi)).join("")) + "</div>" +
       (MENYER[id].alle ? '<p class="mp-alle"><a href="' + MENYER[id].alle[0] + '">' + LV.esc(MENYER[id].alle[1]) + "</a></p>" : "") + "</div>";
 
     const topp = document.createElement("header");
