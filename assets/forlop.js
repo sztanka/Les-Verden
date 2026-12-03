@@ -125,7 +125,8 @@
     if (typer.length !== n) typer = FORLOP[n];
     const bytt = {};
     (p.get("v") || "").split(",").forEach(x => { const m = x.match(/^(\d+)\.(\d+)\.(\d+)$/); if (m) bytt[m[1] + "." + m[2]] = +m[3]; });
-    return { tema: p.get("tema") || "", n: n, min: [45, 60, 90].includes(+p.get("min")) ? +p.get("min") : 60, fokus: p.get("fokus") || "", vurd: VURD[p.get("vurd")] ? p.get("vurd") : "skriftlig", typer: typer, bytt: bytt, elev: p.get("elev") === "forlop", okt: p.get("okt") };
+    return { tema: p.get("tema") || "", n: n, min: [45, 60, 90].includes(+p.get("min")) ? +p.get("min") : 60, fokus: p.get("fokus") || "", vurd: VURD[p.get("vurd")] ? p.get("vurd") : "skriftlig", typer: typer, bytt: bytt, elev: p.get("elev") === "forlop", okt: p.get("okt"),
+      vg: (p.get("vg") || "").slice(0, 1500), vgn: (p.get("vgn") || "").slice(0, 120), frist: /^\d{4}-\d{2}-\d{2}$/.test(p.get("frist") || "") ? p.get("frist") : "" };
   }
   function adresse(o, ekstra) {
     const p = new URLSearchParams();
@@ -133,8 +134,19 @@
     p.set("n", o.n); p.set("min", o.min); if (o.fokus) p.set("fokus", o.fokus); p.set("vurd", o.vurd);
     if (o.typer !== FORLOP[o.n]) p.set("o", o.typer);
     const v = Object.keys(o.bytt).map(k => k + "." + o.bytt[k]); if (v.length) p.set("v", v.join(","));
+    if (o.vg) { p.set("vg", o.vg); if (o.vgn) p.set("vgn", o.vgn); }
+    if (o.frist) p.set("frist", o.frist);
     Object.keys(ekstra || {}).forEach(k => p.set(k, ekstra[k]));
     return "planlegger.html?" + p.toString();
+  }
+
+  // Vurdering fra Vurderingsgeneratoren (vg = oppsettet, vgn = navn, frist = dato)
+  const fristTekst = (d, en) => d ? new Date(d + "T12:00:00").toLocaleDateString(en ? "en-GB" : "nb-NO", { weekday: "long", day: "numeric", month: "long" }) : "";
+  function vurdBoks(o, laerer, en) {
+    if (!o.vg && !o.frist) return "";
+    return '<div class="fl-vurdboks"><p><strong>🧾 ' + (en ? "Assessment: " : "Vurdering: ") + "</strong>" + esc(o.vgn || (en ? "See the task from your teacher" : "Se oppgaven fra læreren")) + "</p>" +
+      (o.frist ? "<p><strong>📅 " + (en ? "Deadline / presentation: " : "Innlevering / framføring: ") + "</strong>" + esc(fristTekst(o.frist, en)) + "</p>" : "") +
+      (laerer && o.vg ? '<p><a href="vurderingsgenerator.html#' + esc(o.vg) + '" target="_blank" rel="noopener">Åpne oppgaven i Vurderingsgeneratoren →</a></p>' : "") + "</div>";
   }
 
   const temaValg = valgt => '<select id="fl-tema"><option value="">Velg et tema …</option>' +
@@ -168,9 +180,10 @@
     h += '<section class="fl-oversikt" aria-label="Forløpet"><h2>' + esc(tema.tittel) + ": " + o.n + " økter à " + o.min + ' minutter</h2>' +
       '<ol class="fl-tidslinje">' + F.map((k, i) => '<li><a href="#okt-' + (i + 1) + '"><span aria-hidden="true">' + k.ikon + "</span> Økt " + (i + 1) + "<small>" + esc(k.navn) + "</small></a></li>").join("") + "</ol>" +
       '<p class="fl-knapper"><button type="button" class="knapp hoved" id="fl-elev">🔗 Kopier elevlenke</button> <button type="button" class="knapp" id="fl-lenke">📌 Kopier lenke til planen</button> <button type="button" class="knapp" id="fl-tekst">📋 Kopier som tekst</button> <button type="button" class="knapp" id="fl-skriv">🖨️ Skriv ut</button> <a class="knapp" href="tema.html?id=' + encodeURIComponent(tema.id) + '" target="_blank" rel="noopener">📚 Åpne temaet</a></p><p class="pl-status" id="fl-status" role="status" aria-live="polite"></p></section>';
+    h += vurdBoks(o, true, false);
     h += F.map((k, i) => '<article class="fl-okt fl-' + k.type + '" id="okt-' + (i + 1) + '"><header class="fl-okt-hode"><h2><span aria-hidden="true">' + k.ikon + "</span> Økt " + (i + 1) + ": " + esc(k.navn) + "</h2>" +
       '<label class="fl-type">Type økt<select data-type="' + i + '">' + Object.keys(TYPER).map(t => '<option value="' + t + '"' + (t === k.type ? " selected" : "") + ">" + TYPER[t].navn + "</option>").join("") + "</select></label></header>" +
-      '<p class="fl-hva">' + esc(k.hva) + "</p>" +
+      '<p class="fl-hva">' + esc(k.hva) + "</p>" + (i === F.length - 1 ? vurdBoks(o, true, false) : "") +
       (k.maal ? '<p class="fl-maal"><strong>Læringsmål:</strong> <span' + (en ? ' lang="en"' : "") + ">" + esc(k.maal) + "</span></p>" : "") +
       (k.avsnitt.length ? '<p class="fl-les"><strong>Les:</strong> ' + k.avsnitt.map(j => '<a href="tema.html?id=' + encodeURIComponent(tema.id) + "#avsnitt-" + j + '" target="_blank" rel="noopener"' + (en ? ' lang="en"' : "") + ">" + esc(tema.avsnitt[j].tittel) + "</a>").join(" · ") + "</p>" : "") +
       '<ol class="fl-plasser">' + k.plasser.map((p, s) => {
@@ -202,7 +215,7 @@
     $("fl-lenke").addEventListener("click", () => kopier(location.href, "Lenken til planen er kopiert."));
     $("fl-skriv").addEventListener("click", () => window.print());
     $("fl-tekst").addEventListener("click", () => {
-      const t = tema.tittel + " – " + o.n + " økter à " + o.min + " min\n\n" + F.map((k, i) => "ØKT " + (i + 1) + ": " + k.navn + (k.maal ? "\nLæringsmål: " + k.maal : "") + (k.avsnitt.length ? "\nLes: " + k.avsnitt.map(j => tema.avsnitt[j].tittel).join(", ") : "") + "\n" +
+      const t = tema.tittel + " – " + o.n + " økter à " + o.min + " min\n" + (o.vgn ? "Vurdering: " + o.vgn + (o.frist ? " – " + fristTekst(o.frist, false) : "") + "\n" : "") + "\n" + F.map((k, i) => "ØKT " + (i + 1) + ": " + k.navn + (k.maal ? "\nLæringsmål: " + k.maal : "") + (k.avsnitt.length ? "\nLes: " + k.avsnitt.map(j => tema.avsnitt[j].tittel).join(", ") : "") + "\n" +
         k.plasser.filter(p => p.a).map(p => "  " + p.tid + " min – " + p.plass + ": " + p.a.navn + "\n    " + abs(p.a.url)).join("\n")).join("\n\n");
       kopier(t, "Planen er kopiert som tekst.");
     });
@@ -211,7 +224,7 @@
 
   function gaa(o, hash) { location.href = adresse(o) + (hash || ""); }
   function kobleValg(o) {
-    const ny = () => { o.tema = $("fl-tema").value; o.n = +$("fl-n").value; o.min = +$("fl-min").value; o.vurd = $("fl-vurd").value; o.fokus = $("fl-fokus").value; o.typer = FORLOP[o.n]; o.bytt = {}; gaa(o); };
+    const ny = () => { if ($("fl-tema").value !== o.tema) { o.vg = ""; o.vgn = ""; o.frist = ""; } o.tema = $("fl-tema").value; o.n = +$("fl-n").value; o.min = +$("fl-min").value; o.vurd = $("fl-vurd").value; o.fokus = $("fl-fokus").value; o.typer = FORLOP[o.n]; o.bytt = {}; gaa(o); };
     ["fl-tema", "fl-n", "fl-min", "fl-vurd", "fl-fokus"].forEach(id => $(id).addEventListener("change", ny));
     $("fl-valg").addEventListener("submit", e => e.preventDefault());
   }
@@ -227,7 +240,7 @@
     document.title = (vis.length === 1 ? "Økt " + (vis[0] + 1) + ": " : "") + tema.tittel + " – " + (LV.config ? LV.config.navn : "Les verden");
     document.body.classList.add("pl-elevside");
     rot.innerHTML = '<header class="sidehode"><p class="overlinje">' + (en ? "Work plan" : "Arbeidsplan") + '</p><h1' + (en ? ' lang="en"' : "") + ">" + esc(tema.tittel) + (vis.length === 1 ? " – " + (en ? "lesson " : "økt ") + (vis[0] + 1) : "") + "</h1></header>" +
-      vis.map(i => { const k = F[i]; return '<section class="fl-elevokt"><h2>' + k.ikon + " " + (en ? "Lesson " : "Økt ") + (i + 1) + "</h2>" + (k.maal ? '<p class="fl-maal"' + (en ? ' lang="en"' : "") + "><strong>" + (en ? "Goal: " : "Mål: ") + "</strong>" + esc(k.maal) + "</p>" : "") +
+      vis.map(i => { const k = F[i]; return '<section class="fl-elevokt"><h2>' + k.ikon + " " + (en ? "Lesson " : "Økt ") + (i + 1) + "</h2>" + (i === F.length - 1 ? vurdBoks(o, false, en) : "") + (k.maal ? '<p class="fl-maal"' + (en ? ' lang="en"' : "") + "><strong>" + (en ? "Goal: " : "Mål: ") + "</strong>" + esc(k.maal) + "</p>" : "") +
         (k.avsnitt.length ? '<p class="fl-les"><strong>' + (en ? "Read: " : "Les: ") + "</strong>" + k.avsnitt.map(j => '<a href="tema.html?id=' + encodeURIComponent(tema.id) + "#avsnitt-" + j + '"' + (en ? ' lang="en"' : "") + ">" + esc(tema.avsnitt[j].tittel) + "</a>").join(" · ") + "</p>" : "") +
         '<ol class="pl-elevliste">' + k.plasser.filter(p => p.a).map(p => { const a = p.a; const url = a.elevUrl || a.url; return a.klasse && !a.elevUrl ? '<li><div class="pl-elevkort fl-klasse"><span class="pl-ikon" aria-hidden="true">' + a.ikon + "</span><span><strong>" + esc(a.navn) + "</strong><small>" + (en ? "Together with the class" : "Sammen med klassen") + "</small></span></div></li>" :
           '<li><a class="pl-elevkort" href="' + url + '"><span class="pl-ikon" aria-hidden="true">' + a.ikon + "</span><span><strong" + (a.en ? ' lang="en"' : "") + ">" + esc(a.navn) + "</strong>" + (a.tekst ? "<small" + (a.en ? ' lang="en"' : "") + ">" + esc(a.tekst) + "</small>" : "") + "</span></a></li>"; }).join("") + "</ol></section>"; }).join("") +

@@ -6063,3 +6063,82 @@ body.fp-tavle-aapen { overflow: hidden; }
 .tv-kilde { display: block; }
 .tv-lenke { margin: 1rem 0; display: grid; gap: .3rem; justify-items: start; }
 .tv-lenke small { color: var(--tekst-dempet); font-size: .85rem; }
+
+/* ---------- Vurderingsgenerator ---------- */
+.vg-side { max-width: 1200px; }
+.vg-oppsett { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+@media (max-width: 700px) { .vg-oppsett { grid-template-columns: minmax(0, 1fr); } }
+.vg-steg { background: var(--flate); border: 1px solid var(--linje); border-radius: 12px; padding: .9rem 1rem; }
+.vg-steg h2 { font-size: 1.05rem; margin: 0 0 .6rem; display: flex; align-items: center; gap: .5rem; font-family: var(--font-ui); }
+.vg-bred { grid-column: 1 / -1; }
+.vg-nr { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--fag); color: #fff; font-size: .9rem; }
+:root[data-tema="mork"] .vg-nr { color: #10141a; }
+.vg-valg { border: 0; padding: 0; margin: 0 0 .7rem; display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-family: var(--font-ui); }
+.vg-valg legend { font-weight: 600; margin-bottom: .3rem; padding: 0; }
+.vg-valg label { display: inline-flex; align-items: center; gap: .35rem; cursor: pointer; }
+.vg-med, .vg-problist { flex-direction: column; flex-wrap: nowrap; }
+.vg-problist label { align-items: flex-start; }
+.vg-problist input { margin-top: .25rem; }
+.vg-detaljer { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: .4rem 1.2rem; align-items: start; }
+.vg-typer { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: .5rem; }
+.vg-type { position: relative; display: flex; gap: .6rem; align-items: flex-start; border: 2px solid var(--linje); border-radius: 10px; padding: .55rem .7rem; cursor: pointer; font-family: var(--font-ui); background: var(--bakgrunn, var(--flate)); }
+.vg-type input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.vg-type:has(input:focus-visible) { outline: 3px solid var(--fag); outline-offset: 2px; }
+.vg-type.valgt, .vg-type:has(input:checked) { border-color: var(--fag); background: color-mix(in srgb, var(--fag) 10%, var(--flate)); }
+.vg-type-ikon { font-size: 1.5rem; line-height: 1; }
+.vg-type strong { display: block; }
+.vg-type small { display: block; color: var(--tekst-dempet); font-size: .85rem; margin-top: .15rem; }
+.vg-verktoy { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1rem 0 .3rem; position: sticky; top: 0; z-index: 5; background: var(--bakgrunn, #fff); padding: .5rem 0; }
+.vg-resultat { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1.2rem; align-items: start; }
+.vg-dok { background: #fff; color: #111; border: 1px solid var(--linje); border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,.08); padding: 2rem 2.2rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .98rem; line-height: 1.5; min-height: 300px; }
+.vg-ark-wrap { min-width: 0; }
+.vg-dok { overflow-x: auto; overflow-wrap: anywhere; position: relative; }
+.vg-dok:focus { outline: 3px solid var(--fag); outline-offset: 3px; }
+.vg-dok h1 { font-size: 1.5rem; margin: 0 0 .7rem; }
+.vg-dok h2 { font-size: 1.12rem; margin: 1.3rem 0 .4rem; }
+.vg-dok h3 { font-size: 1rem; margin: .9rem 0 .3rem; }
+.vg-dok ul, .vg-dok ol { padding-left: 1.4rem; margin: .2rem 0 .6rem; }
+.vg-dok table { border-collapse: collapse; width: 100%; margin: .4rem 0 .8rem; font-size: .9rem; }
+.vg-dok th, .vg-dok td { border: 1px solid #888; padding: .4rem .55rem; vertical-align: top; text-align: left; }
+.vg-dok thead th { background: #eef1f4; }
+.vg-meta th { width: 16%; background: #f4f5f7; }
+.vg-sjekk { list-style: none; padding-left: 0 !important; }
+.vg-flervalg li { margin-bottom: .7rem; }
+.vg-tom { color: #555; font-style: italic; }
+.vg-laerer { background: var(--flate); border: 1px solid var(--linje); border-radius: 12px; padding: .9rem 1rem; font-family: var(--font-ui); font-size: .92rem; position: sticky; top: 4rem; }
+.vg-laerer h2 { font-size: 1.05rem; margin: 0 0 .4rem; }
+.vg-laerer h3 { font-size: .95rem; margin: .8rem 0 .25rem; }
+.vg-laerer ul { padding-left: 1.1rem; margin: .2rem 0; }
+@media (max-width: 860px) {
+  .vg-resultat { grid-template-columns: minmax(0, 1fr); }
+  .vg-dok { font-size: .92rem; }
+  .vg-dok th, .vg-dok td { padding: .3rem .35rem; }
+  .vg-laerer { position: static; }
+  .vg-dok { padding: 1.2rem 1rem; }
+  .vg-verktoy { position: static; }
+}
+@media print {
+  .vg-oppsett, .vg-verktoy, .vg-laerer, .vg-ark-wrap > .rv-merk, .sidehode, .brodsmuler { display: none !important; }
+  .vg-resultat { display: block; }
+  .vg-dok { border: 0; box-shadow: none; padding: 0; }
+}
+.vg-kritliste { display: flex; flex-direction: column; gap: .3rem; }
+.vg-egenkrit { display: inline-flex; align-items: center; gap: .4rem; }
+.vg-nykrit { display: flex; gap: .4rem; margin-top: .5rem; flex-wrap: wrap; }
+.vg-nykrit input { flex: 1 1 12rem; min-width: 0; font: inherit; padding: .4rem .55rem; border-radius: 8px; border: 1px solid var(--linje); background: var(--flate); color: var(--tekst); }
+.vg-tilbake { margin-top: 2rem; background: var(--flate); border: 1px solid var(--linje); border-radius: 12px; padding: 1rem 1.2rem; }
+.vg-tilbake h2 { margin-top: 0; font-size: 1.2rem; }
+.vg-tilbake textarea { font-family: var(--font-ui); }
+.vg-tb-wrap { overflow-x: auto; margin: .6rem 0 1rem; position: relative; }
+.vg-tb { border-collapse: collapse; width: 100%; min-width: 640px; font-family: var(--font-ui); font-size: .88rem; }
+.vg-tb th, .vg-tb td { border: 1px solid var(--linje); padding: .35rem .45rem; vertical-align: top; text-align: left; }
+.vg-tb thead th { background: color-mix(in srgb, var(--tekst) 7%, var(--flate)); }
+.vg-tb tbody th { width: 15%; }
+.vg-tb td:nth-child(2) { width: 6.5rem; }
+.vg-tb-valg { display: flex; gap: .4rem; align-items: flex-start; cursor: pointer; }
+.vg-tb-valg input { margin-top: .2rem; flex: none; }
+.vg-tb td:has(input:checked) { background: color-mix(in srgb, var(--fag) 14%, var(--flate)); }
+.vg-ordliste th { width: 28%; }
+.fl-vurdboks { border: 2px solid var(--fag); border-radius: 12px; padding: .7rem 1rem; margin: .8rem 0; background: color-mix(in srgb, var(--fag) 7%, var(--flate)); font-family: var(--font-ui); }
+.fl-vurdboks p { margin: .2rem 0; }
+@media print { .vg-tilbake { display: none !important; } }

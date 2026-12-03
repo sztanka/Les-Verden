@@ -191,7 +191,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261203a";
+  LV.versjon = "20261203c";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -378,6 +378,7 @@ window.LV = window.LV || {};
           ["vikarmappe.html", "🧳", "Vikarmappe", "Ferdig opplegg til vikaren"],
           ["ukebrev.html", "📰", "Ukebrev", "Til elever og foresatte"]]],
         ["Vurdere", [
+          ["vurderingsgenerator.html", "🧾", "Vurderingsgenerator", "Ferdig oppgave med vurderingsmatrise"],
           ["vurdering.html", "✅", "Vurderingsverkstedet", "Kjennetegn og kommentarbank"],
           ["provemaker.html", "📝", "Prøvemaker", "Prøve fra temaene – A/B og fasit"],
           ["horing.html", "🎤", "Muntlig høring", "Trekk spørsmål, ta tid og noter"]]],
