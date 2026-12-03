@@ -156,7 +156,7 @@ export const HENDELSER = [
   ["Massakren ved Wounded Knee (1890)", 43.14, -102.36, "Amerikanske soldater dreper hundrevis av lakota-indianere.", "en10-indigenous-peoples"],
   ["Skuddene i Sarajevo (1914)", 43.86, 18.41, "Drapet på den østerrikske tronfølgeren utløser første verdenskrig.", "sf9-forste-verdenskrig"],
   ["Den russiske revolusjonen (1917)", 59.94, 30.31, "Kommunistene tar makten i Petrograd (St. Petersburg).", "sf9-russiske-revolusjonen"],
-  ["Gandhis saltmarsj (1930)", 21.00, 72.63, "Gandhi går 390 km til havet i protest mot britisk styre i India.", "en10-leading-following"],
+  ["Gandhis saltmarsj (1930)", 21.00, 72.63, "Gandhi går 390 km til havet i protest mot britisk styre i India.", "en9-india"],
   ["Pearl Harbor (1941)", 21.36, -157.95, "Japan angriper den amerikanske flåten. USA går inn i andre verdenskrig.", "sf10-andre-verdenskrig"],
   ["Slaget ved Midway (1942)", 28.21, -177.37, "Vendepunktet i krigen i Stillehavet.", "sf10-andre-verdenskrig"],
   ["Slaget om Stalingrad (1942–43)", 48.71, 44.51, "Vendepunktet på østfronten i andre verdenskrig.", "sf10-andre-verdenskrig"],

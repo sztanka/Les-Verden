@@ -1089,7 +1089,7 @@ window.LV.temaer = [
     trinn: 9,
     sprak: "en",
     tittel: "India – the World’s Largest Democracy",
-    kort: "1.4 billion people, hundreds of languages, the road to independence – and the role of English.",
+    kort: "From «the jewel in the crown» of the British Empire to the world’s largest democracy – with Gandhi, the Salt March and the struggle for freedom.",
     sted: { navn: "Mumbai", lat: 19.08, lon: 72.88 },
     bilde: "assets/bilder/unsplash-1728325444513-f6f7bdd0950a.jpg",
     bildeAlt: "A busy street with shops and a mosque in Mumbai, India",
@@ -1099,7 +1099,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "In 2023, India passed China as the country with the most people in the world.",
-      "Gandhi’s Salt March in 1930 was about 385 kilometres long."
+      "Gandhi’s Salt March in 1930 was about 385 kilometres long.",
+      "Around 1700, India produced about a quarter of all the goods in the world.",
+      "In the election in 2024, about 970 million people had the right to vote."
     ]
   },
   {

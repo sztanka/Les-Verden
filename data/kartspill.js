@@ -945,7 +945,7 @@ window.LV.kartspill = [
      186.7
     ],
     "info": "Gandhi går 390 km til havet i protest mot britisk styre i India.",
-    "tema": "en10-leading-following"
+    "tema": "en9-india"
    },
    {
     "id": "hd:Pearl Harbor (1941)",
