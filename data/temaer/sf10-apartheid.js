@@ -191,7 +191,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en10-oppression", "sf10-avkolonisering", "sf10-fn-menneskerettigheter", "sf9-kolonialisme", "en10-leading-following", "en8-sports"],
+  kobletTil: ["en10-apartheid", "sf10-avkolonisering", "sf10-fn-menneskerettigheter", "sf9-kolonialisme", "en10-leading-following", "en8-sports"],
 
   kilder: [
     { tittel: "Store norske leksikon: apartheid", url: "https://snl.no/apartheid" },

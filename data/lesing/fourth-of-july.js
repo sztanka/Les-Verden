@@ -75,7 +75,7 @@ LV.lesetekst = {
   laerer: {
     innhold: "Sterk tale mot slaveriet med omtale av pisking, salg av mennesker og splittede familier. Ordet «Negro» brukes på datidens måte. Passer for 10. trinn.",
     tips: [
-      "Passer til temaet Oppression og som oppfølging av «Learning to Read and Write».",
+      "Passer til temaet Slavery and Oppression (9. trinn) og som oppfølging av «Learning to Read and Write».",
       "Utdraget er hentet fra vedlegget til Douglass’ «My Bondage and My Freedom» (1855) via Project Gutenberg. Hele talen er mye lengre.",
       "Fin tekst for retorikk: retoriske spørsmål, kontraster, pronomen og ironi."
     ]

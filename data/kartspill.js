@@ -1066,7 +1066,7 @@ window.LV.kartspill = [
      365.8
     ],
     "info": "Nelson Mandela løslates fra fengsel i Cape Town etter 27 år.",
-    "tema": "en10-oppression"
+    "tema": "en10-apartheid"
    },
    {
     "id": "hd:Terrorangrepet 11. september (2001)",

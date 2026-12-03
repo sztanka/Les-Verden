@@ -146,7 +146,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en10-narrated-stories", "en10-oppression", "en10-identity-stereotypes"],
+  kobletTil: ["en10-narrated-stories", "en10-civil-rights", "en10-identity-stereotypes"],
 
   kilder: [
     { tittel: "Louis Sachar – official website", url: "https://www.louissachar.com/" },

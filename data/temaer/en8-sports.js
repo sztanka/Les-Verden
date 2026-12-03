@@ -144,7 +144,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en8-school-youth-culture", "en9-british-empire", "en10-oppression", "en9-new-zealand"],
+  kobletTil: ["en8-school-youth-culture", "en9-british-empire", "en10-civil-rights", "en10-apartheid", "en9-new-zealand"],
 
   kilder: [
     { tittel: "Britannica: football", url: "https://www.britannica.com/sports/football-soccer" },

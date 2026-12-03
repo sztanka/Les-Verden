@@ -43,7 +43,7 @@ window.LV.tekstpar = [
     ],
     venn: ["Only Douglass", "Both", "Only Zitkala-Ša"],
     skriv: "Write a short text (150–250 words) comparing what education meant for Frederick Douglass and Zitkala-Ša. Use at least one quote from each text.",
-    tema: "en10-oppression"
+    tema: "en9-slavery"
   },
   {
     id: "freedom-for-whom", ikon: "🗽", trinn: "10", sp: "en", fag: ["engelsk", "samfunnsfag"],

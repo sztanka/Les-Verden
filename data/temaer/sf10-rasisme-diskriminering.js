@@ -179,7 +179,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-nasjonale-minoriteter", "sf10-holocaust", "sf10-ekstremisme-terror", "en10-oppression", "en10-civil-rights", "sf10-apartheid"],
+  kobletTil: ["sf9-nasjonale-minoriteter", "sf10-holocaust", "sf10-ekstremisme-terror", "en9-slavery", "en10-civil-rights", "en10-apartheid", "sf10-apartheid"],
 
   kilder: [
     { tittel: "Likestillings- og diskrimineringsombudet", url: "https://www.ldo.no/" },

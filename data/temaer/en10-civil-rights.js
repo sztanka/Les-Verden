@@ -38,12 +38,12 @@ window.LV.tema = {
       del: "From slavery to segregation",
       tittel: "Freedom on paper",
       lett: [
-        "In the topic **Oppression**, you read about slavery in America. After the [[Civil War]] (1861–1865), slavery was finally **abolished**. About **four million** people became free.",
+        "In the topic **Slavery and Oppression**, you read about slavery in America. After the [[Civil War]] (1861–1865), slavery was finally **abolished**. About **four million** people became free.",
         "Three new [[amendments|amendment]] (changes) to the Constitution gave Black Americans new rights: freedom, **citizenship** and, for men, the **right to vote**.",
         "In the years after the war, Black men were elected to Congress for the first time. This time is called **Reconstruction**."
       ],
       tekst: [
-        "In the topic «Oppression», you read about slavery in America. After the [[Civil War]] (1861–1865), the [[13th Amendment]] to the Constitution abolished slavery in 1865. About four million enslaved people were now free. Two more amendments followed: The 14th Amendment (1868) made everyone born in the USA a citizen with «equal protection of the laws», and the 15th Amendment (1870) said that no man could be denied the right to vote because of his race.",
+        "In the topic «Slavery and Oppression», you read about slavery in America. After the [[Civil War]] (1861–1865), the [[13th Amendment]] to the Constitution abolished slavery in 1865. About four million enslaved people were now free. Two more amendments followed: The 14th Amendment (1868) made everyone born in the USA a citizen with «equal protection of the laws», and the 15th Amendment (1870) said that no man could be denied the right to vote because of his race.",
         "The years from 1865 to 1877 are called [[Reconstruction]]. Soldiers from the North stayed in the South to make sure the new laws were followed. Formerly enslaved people started schools and churches, searched for family members who had been sold away, and voted for the first time. Hundreds of Black men were elected to state governments, and some to Congress. In 1870, Hiram Revels from Mississippi became the first Black member of the US Senate.",
         "But many white Southerners refused to accept that Black people were their equals. Freedom had been written into the Constitution – the question was whether it would be real."
       ],
@@ -760,7 +760,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en10-oppression", "sf10-rasisme-diskriminering", "sf10-apartheid", "en10-american-dream", "en10-democracy-citizenship", "en10-leading-following", "sf10-fn-menneskerettigheter", "sf10-kalde-krigen", "en8-sports"],
+  kobletTil: ["en9-slavery", "sf10-rasisme-diskriminering", "en10-apartheid", "sf10-apartheid", "en10-american-dream", "en10-democracy-citizenship", "en10-leading-following", "sf10-fn-menneskerettigheter", "sf10-kalde-krigen", "en8-sports"],
 
   kilder: [
     { tittel: "NDLA: From Slavery to Civil Rights", url: "https://ndla.no/nb/r/engelsk-sf/from-slavery-to-civil-rights/cc1cc3e9b1" },

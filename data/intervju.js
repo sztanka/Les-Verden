@@ -51,7 +51,7 @@ window.LV.intervju = [
     etterpa: "Etter Nansens død fikk Folkeforbundets flyktningkontor navnet Nansenkontoret. Det fikk selv Nobels fredspris i 1938."
   },
   {
-    id: "frederick-douglass", navn: "Frederick Douglass", levde: "c. 1818–1895", ikon: "📰", sp: "en", tema: "en10-oppression",
+    id: "frederick-douglass", navn: "Frederick Douglass", levde: "c. 1818–1895", ikon: "📰", sp: "en", tema: "en9-slavery",
     om: "Escaped from slavery and became one of the most famous speakers and writers in American history.",
     sted: "Rochester, New York, 1852 – just after his Fourth of July speech",
     q: [

@@ -100,23 +100,22 @@ window.LV.temaer = [
     ]
   },
   {
-    id: "en10-oppression",
+    id: "en9-slavery",
     fag: "engelsk",
-    trinn: 10,
-    tittel: "Oppression: From Slavery to Civil Rights and Apartheid",
-    kort: "Slavery, segregation and apartheid – and the people who fought back, from Rosa Parks to Nelson Mandela.",
-    sted: { navn: "Montgomery, Alabama", lat: 32.37, lon: -86.3 },
-    bilde: "assets/bilder/unsplash-1788350964414-cf854dcf5dd8.jpg",
-    bildeAlt: "Minnesmerket over Martin Luther King Jr. i Washington, D.C., hugget i stein",
-    kreditt: "Charles Nouwen",
-    kredittUrl: "https://unsplash.com/@charlesnouwen?utm_source=les_verden&utm_medium=referral",
-    kilde: "Unsplash",
-    kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
+    trinn: 9,
+    tittel: "Slavery and Oppression",
+    kort: "The Atlantic slave trade, life on the plantations, Denmark-Norway's role – and the people who fought for freedom, from Harriet Tubman to Frederick Douglass.",
+    sted: { navn: "Accra, Ghana", lat: 5.55, lon: -0.18 },
+    bilde: "assets/bilder/commons/sl-christiansborg.jpg",
+    bildeAlt: "Den hvite festningen Christiansborg ved havet i Accra i Ghana",
+    kreditt: "Twi inaccr",
+    kilde: "Wikimedia Commons",
+    kildeUrl: "https://commons.wikimedia.org/wiki/File:Osu_Castle_(also_known_as_Fort_Christiansborg_or_Christiansborg_Castle)_in_Accra,_Ghana.jpg",
     sprak: "en",
     fakta: [
-      "The Montgomery Bus Boycott, which started when Rosa Parks was arrested, lasted for 381 days.",
-      "Martin Luther King Jr. was only 35 years old when he won the Nobel Peace Prize in 1964.",
-      "Nelson Mandela spent 27 years in prison before he became South Africa’s first Black president."
+      "About 100,000 Africans were taken across the Atlantic on Danish and Norwegian ships.",
+      "Harriet Tubman went back to the South about thirteen times and led around 70 people to freedom.",
+      "Haiti became independent in 1804 – the first country founded after a successful slave revolution."
     ]
   },
   {
@@ -136,6 +135,25 @@ window.LV.temaer = [
       "In Louisiana, the number of registered Black voters fell from more than 130,000 in 1896 to about 1,300 in 1904.",
       "The Montgomery Bus Boycott lasted for 381 days.",
       "In Mississippi, the share of Black adults registered to vote rose from about 7 percent in 1964 to about 60 percent in 1967."
+    ]
+  },
+  {
+    id: "en10-apartheid",
+    fag: "engelsk",
+    trinn: 10,
+    tittel: "Apartheid in South Africa",
+    kort: "How apartheid was built and how it worked – and how Mandela, Biko, Tutu, the students of Soweto and people all over the world brought it down.",
+    sted: { navn: "Soweto, South Africa", lat: -26.24, lon: 27.86 },
+    bilde: "assets/bilder/commons/ap-museum.jpg",
+    bildeAlt: "To innganger merket «Whites» og «Non-whites» ved Apartheidmuseet i Johannesburg",
+    kreditt: "Justin Hall",
+    kilde: "Wikimedia Commons",
+    kildeUrl: "https://commons.wikimedia.org/wiki/File:Apartheid_Museum_Segregated_Entrance.jpg",
+    sprak: "en",
+    fakta: [
+      "Black South Africans were about three quarters of the population, but had no vote in national elections until 1994.",
+      "Nelson Mandela spent 27 years in prison, 18 of them on Robben Island.",
+      "In 1985, Norwegian school students supported young South Africans through Operasjon Dagsverk."
     ]
   },
   {

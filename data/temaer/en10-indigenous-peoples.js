@@ -149,7 +149,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-fornorskingen", "en9-australia", "en10-oppression"],
+  kobletTil: ["sf9-fornorskingen", "en9-australia", "en9-slavery"],
 
   kilder: [
     { tittel: "United Nations: Indigenous Peoples", url: "https://www.un.org/development/desa/indigenouspeoples/" },

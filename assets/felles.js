@@ -17,7 +17,7 @@ window.LV = window.LV || {};
   };
 
   // Temaer som har fått ny id. Gamle lenker (for eksempel delt av lærere) sendes videre til den nye id-en.
-  LV.gamleIder = { ["sf9-" + "industrialiseringen"]: "sf8-industrielle-revolusjonen", ["sf10-" + "mellomkrigstiden"]: "sf9-mellomkrigstiden" };
+  LV.gamleIder = { ["sf9-" + "industrialiseringen"]: "sf8-industrielle-revolusjonen", ["sf10-" + "mellomkrigstiden"]: "sf9-mellomkrigstiden", ["en10-" + "oppression"]: "en9-slavery" };
   LV.param = function (navn) {
     const v = new URLSearchParams(location.search).get(navn);
     return (v && LV.gamleIder[v]) || v;
@@ -191,7 +191,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261203e";
+  LV.versjon = "20261203f";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {

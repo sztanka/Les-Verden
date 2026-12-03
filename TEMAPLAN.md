@@ -74,6 +74,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Australia and the Stolen Generations (`en9-australia`) ↔ *Fornorskingen*
 - [x] New Zealand and the Māori (`en9-new-zealand`)
 - [x] Canada and the First Nations (`en9-canada`) ↔ *Fornorskingen*
+- [x] Slavery and Oppression (`en9-slavery`) – stort tema i fem deler: slavehandelen, Danmark-Norge, plantasjene, motstand, Haiti, abolisjonistene (Douglass, Tubman, Truth, Stowe, Brown), borgerkrigen og moderne slaveri ↔ *Kolonialisme*, *The Civil Rights Movement*
 - [x] India (`en9-india`)
 - [x] British and American English (`en9-british-american-english`)
 - [x] Media and Advertising (`en9-media-advertising`) ↔ *Medier og påvirkning*
@@ -108,7 +109,8 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 ### Engelsk (eksamenstemaene først)
 - [x] Indigenous Peoples (`en10-indigenous-peoples`) – sammenlignet med samene ↔ *Fornorskingen*
 - [x] Democracy and Citizenship (`en10-democracy-citizenship`) ↔ *Demokrati og diktatur*
-- [x] Oppression (`en10-oppression`) – slaveriet, borgerrettighetsbevegelsen, apartheid ↔ *Apartheid*
+- [x] ~~Oppression (`en10-oppression`)~~ – delt opp desember 2026 i *Slavery and Oppression* (9. trinn), *The Civil Rights Movement* og *Apartheid in South Africa* (10. trinn). Gamle lenker sendes videre til `en9-slavery`.
+- [x] Apartheid in South Africa (`en10-apartheid`) – stort engelsktema i fem deler ↔ *Apartheid* (samfunnsfag), *The Civil Rights Movement*
 - [x] The Civil Rights Movement (`en10-civil-rights`) – stort tema i seks deler: fra slaveri og Jim Crow til Black Lives Matter; protestformer, personer, filmkobling ↔ *Oppression*, *Rasisme og diskriminering*
 - [x] Leading and Following (`en10-leading-following`) – ledere og dystopier
 - [x] Group Think (`en10-group-think`) – falske nyheter, ekkokamre ↔ *Polarisering*

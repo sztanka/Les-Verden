@@ -88,7 +88,7 @@ LV.lesetekst = {
     innhold: "Humoristisk, ingen sterke scener. Jim er et slavebundet barn; replikkene hans er skrevet på dialekt som i dag oppfattes som stereotyp, og ordet «negro» brukes én gang i en beskrivelse av barna ved vannposten. Se boksen om historisk kontekst. Passer for 8.–10. trinn.",
     tips: [
       "Les høyt eller bruk høytlesingsknappen – dialekten er lettere å forstå når man hører den.",
-      "Fin inngang til en samtale om hvordan vi leser eldre tekster med stereotypier. Kan kobles til temaet Oppression.",
+      "Fin inngang til en samtale om hvordan vi leser eldre tekster med stereotypier. Kan kobles til temaet Slavery and Oppression.",
       "Kan sammenlignes med reklame og markedsføring (Media and Advertising): knapphet gjør ting attraktive."
     ]
   }

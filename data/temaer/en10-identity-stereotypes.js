@@ -162,7 +162,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf8-identitet-sosialisering", "en10-oppression", "en10-american-dream"],
+  kobletTil: ["sf8-identitet-sosialisering", "en10-civil-rights", "en10-american-dream"],
 
   kilder: [
     { tittel: "Gene Luen Yang – the author’s website", url: "https://geneyang.com/" },

@@ -167,7 +167,7 @@ export const HENDELSER = [
   ["Berlinmuren bygges (1961)", 52.52, 13.40, "Muren deler Berlin i 28 år. Den faller i 1989.", "sf10-kalde-krigen"],
   ["Cubakrisen (1962)", 22.00, -79.50, "Verden er nær en atomkrig mellom USA og Sovjetunionen.", "sf10-kalde-krigen"],
   ["Månelandingen skytes opp (1969)", 28.57, -80.65, "Apollo 11 skytes opp fra Cape Canaveral i Florida.", "sf10-kalde-krigen"],
-  ["Mandela løslates (1990)", -33.92, 18.42, "Nelson Mandela løslates fra fengsel i Cape Town etter 27 år.", "en10-oppression"],
+  ["Mandela løslates (1990)", -33.92, 18.42, "Nelson Mandela løslates fra fengsel i Cape Town etter 27 år.", "en10-apartheid"],
   ["Terrorangrepet 11. september (2001)", 40.71, -74.01, "Terrorister angriper World Trade Center i New York.", "en10-9-11"]
 ];
 

@@ -77,7 +77,7 @@ LV.lesetekst = {
     "Write a short analysis comparing «We Wear the Mask» and «Sympathy»."
   ],
   laerer: {
-    innhold: "To korte dikt om rasisme og ufrihet etter slaveriet. Ingen grove skildringer, men sterke følelser. Passer for 9.–10. trinn, gjerne sammen med temaet Oppression.",
+    innhold: "To korte dikt om rasisme og ufrihet etter slaveriet. Ingen grove skildringer, men sterke følelser. Passer for 9.–10. trinn, gjerne sammen med temaet Slavery and Oppression eller The Civil Rights Movement.",
     tips: [
       "Diktene er hentet fra «The Complete Poems of Paul Laurence Dunbar» (1913), Project Gutenberg nr. 18338 via GITenberg. Dunbar døde i 1906.",
       "Dunbar skrev også mange dikt på dialekt. De er utelatt her fordi dialektstavingen kan være vanskelig og er omstridt.",

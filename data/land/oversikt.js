@@ -72,7 +72,7 @@ window.LV.landliste = [
   "temaer": [
    "en10-american-dream",
    "en10-democracy-citizenship",
-   "en10-oppression",
+   "en9-slavery",
    "en10-civil-rights",
    "en10-9-11",
    "sf8-amerikanske-revolusjonen",
@@ -143,7 +143,7 @@ window.LV.landliste = [
    "sorafrika-landemerker"
   ],
   "temaer": [
-   "en10-oppression",
+   "en10-apartheid",
    "en9-british-empire",
    "sf9-kolonialisme"
   ]
@@ -236,7 +236,7 @@ window.LV.landliste = [
   ],
   "temaer": [
    "en9-british-empire",
-   "en10-oppression",
+   "en9-slavery",
    "en8-english-around-the-world",
    "sf9-kolonialisme"
   ]

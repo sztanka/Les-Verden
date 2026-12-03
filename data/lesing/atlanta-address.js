@@ -86,7 +86,7 @@ LV.lesetekst = {
   laerer: {
     innhold: "Historisk tale fra raseskillets tid. Ingen voldsskildringer, men talen aksepterer segregering – se boksen om historisk kontekst. «Negro» brukes på datidens måte. Passer for 10. trinn.",
     tips: [
-      "Passer til temaet Oppression og som kontrast til Douglass’ Fourth of July-tale.",
+      "Passer til temaet The Civil Rights Movement og som kontrast til Douglass’ Fourth of July-tale.",
       "Talen er hentet fra kapittel XIV i «Up from Slavery» (1901) via Standard Ebooks.",
       "Fin tekst for å vise hvordan en taler tilpasser budskapet til publikum (kairos/ethos) – og for å diskutere hvem som får applaus, og hvorfor."
     ]

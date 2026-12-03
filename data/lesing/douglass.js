@@ -88,7 +88,7 @@ LV.lesetekst = {
   laerer: {
     innhold: "Historisk selvbiografi om slaveri. Teksten beskriver ondskap og fortvilelse, og i ett avsnitt skriver Douglass at han ønsket seg død og kunne ha tatt sitt eget liv om det ikke var for håpet om frihet. Ingen voldsskildringer i dette kapitlet. Passer for 10. trinn.",
     tips: [
-      "Passer til temaet Oppression og fokuset på lesing: Douglass beskriver lesing som veien til frihet.",
+      "Passer til temaet Slavery and Oppression (9. trinn) og fokuset på lesing: Douglass beskriver lesing som veien til frihet.",
       "Talen Douglass husket som Sheridans, var trolig skrevet av den irske politikeren Arthur O’Connor.",
       "Kapittel VI (der Hugh Auld forbyr undervisningen) er ikke tatt med fordi det gjengir et rasistisk skjellsord. Bakgrunnsteksten oppsummerer kapitlet."
     ]

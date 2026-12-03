@@ -313,7 +313,7 @@ LV.sport = {
     "Find a sports star from an English-speaking country. Write a short presentation: who, which sport, why they are famous."
   ],
 
-  temaer: ["en8-sports", "en8-united-kingdom", "en10-oppression"],
+  temaer: ["en8-sports", "en8-united-kingdom", "en10-apartheid", "en10-civil-rights"],
 
   kilder: [
     { tittel: "Britannica: sports", url: "https://www.britannica.com/sports" },

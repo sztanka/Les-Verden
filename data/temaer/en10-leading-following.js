@@ -144,7 +144,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-andre-verdenskrig", "sf10-demokrati-diktatur", "en10-group-think", "en10-oppression"],
+  kobletTil: ["sf10-andre-verdenskrig", "sf10-demokrati-diktatur", "en10-group-think", "en10-civil-rights"],
 
   kilder: [
     { tittel: "Simply Psychology: the Milgram experiment", url: "https://www.simplypsychology.org/milgram.html" },

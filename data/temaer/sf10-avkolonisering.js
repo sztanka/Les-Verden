@@ -169,7 +169,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-kolonialisme", "sf10-apartheid", "sf10-kalde-krigen", "sf10-fn-menneskerettigheter", "en9-india", "en9-british-empire", "en10-oppression"],
+  kobletTil: ["sf9-kolonialisme", "sf10-apartheid", "sf10-kalde-krigen", "sf10-fn-menneskerettigheter", "en9-india", "en9-british-empire", "en10-apartheid"],
 
   kilder: [
     { tittel: "Store norske leksikon: avkolonisering", url: "https://snl.no/avkolonisering" },
