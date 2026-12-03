@@ -83,7 +83,7 @@ LV.hvaom = [
     ],
     spor: ["Uten oljen ville Norge trolig vært et velstående land likevel – men med mindre penger til skoler, sykehus og veier.", "Kanskje hadde Norge sagt ja til EU i 1994?", "Utslippene fra norsk olje og gass bidrar til klimaendringene. Hvordan ville klimadebatten i Norge sett ut uten oljen?"],
     kontroller: [] },
-  { id: "parks", tema: "en10-oppression", trinn: 10, sprak: "en", ikon: "🚌",
+  { id: "parks", tema: "en10-civil-rights", trinn: 10, sprak: "en", ikon: "🚌",
     sporsmal: "What if Rosa Parks had given up her seat on 1 December 1955?",
     hendelse: "On 1 December 1955, Rosa Parks refused to give up her seat on a bus in Montgomery, Alabama, to a white passenger. She was arrested. Black leaders started a bus boycott that lasted 381 days and made Martin Luther King Jr. famous. In 1956, the US Supreme Court said that segregation on buses was unconstitutional.",
     arsaker: [

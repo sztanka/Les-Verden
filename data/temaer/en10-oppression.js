@@ -162,7 +162,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf10-apartheid", "sf10-fn-menneskerettigheter", "en10-indigenous-peoples", "en10-identity-stereotypes"],
+  kobletTil: ["en10-civil-rights", "sf10-apartheid", "sf10-fn-menneskerettigheter", "en10-indigenous-peoples", "en10-identity-stereotypes"],
 
   kilder: [
     { tittel: "History.com: Civil Rights Movement", url: "https://www.history.com/articles/civil-rights-movement" },

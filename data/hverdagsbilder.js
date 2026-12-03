@@ -127,7 +127,7 @@ LV.hverdagsbilder = [
       "Gro Harlem Brundtland har blitt Norges første kvinnelige statsminister."
     ],
     forklaring: "Gro Harlem Brundtland ble statsminister i februar 1981. I 1986 dannet hun «kvinneregjeringen», der åtte av 18 statsråder var kvinner – en verdensrekord da." },
-  { id: "march-1963", ar: 1963, tema: "en10-oppression", sprak: "en", trinn: 10, tittel: "A march in Washington",
+  { id: "march-1963", ar: 1963, tema: "en10-civil-rights", sprak: "en", trinn: 10, tittel: "A march in Washington",
     ledetrader: [
       "It is a hot August day. Buses and trains have brought people from all over the country. You are standing in a huge crowd around a long pool of water, in front of a white memorial to a president who ended slavery.",
       "People carry signs asking for jobs and freedom. A hundred years have passed since the slaves were freed, but in the South, Black Americans are still kept out of schools, restaurants and voting booths.",

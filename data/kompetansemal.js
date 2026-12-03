@@ -149,6 +149,7 @@ LV.kompetansemal = {
     "en10-indigenous-peoples": ["e17", "e10"],
     "en10-democracy-citizenship": ["e10", "e18", "e12"],
     "en10-oppression": ["e10", "e18", "e12"],
+    "en10-civil-rights": ["e18", "e10", "e12", "e13"],
     "en10-leading-following": ["e10", "e11", "e19"],
     "en10-group-think": ["e12", "e13", "e2"],
     "en10-narrated-stories": ["e11", "e14"],

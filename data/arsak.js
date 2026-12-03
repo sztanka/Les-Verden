@@ -82,7 +82,7 @@ LV.arsakskjeder = [
     "Riksforsamlingen møtes på Eidsvoll",
     "Grunnloven blir vedtatt 17. mai 1814"
   ], forklaring: "Et nederlag i en stor europeisk krig ga Norge en sjanse til å lage sin egen grunnlov." },
-  { id: "civilrights", tema: "en10-oppression", fag: "engelsk", trinn: 10, tittel: "The Civil Rights Movement", sprak: "en", ledd: [
+  { id: "civilrights", tema: "en10-civil-rights", fag: "engelsk", trinn: 10, tittel: "The Civil Rights Movement", sprak: "en", ledd: [
     "Laws in the South keep Black and white Americans apart",
     "Rosa Parks refuses to give up her seat on a bus in 1955",
     "Black people in Montgomery boycott the buses for more than a year",

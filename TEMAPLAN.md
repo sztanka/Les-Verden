@@ -109,6 +109,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Indigenous Peoples (`en10-indigenous-peoples`) – sammenlignet med samene ↔ *Fornorskingen*
 - [x] Democracy and Citizenship (`en10-democracy-citizenship`) ↔ *Demokrati og diktatur*
 - [x] Oppression (`en10-oppression`) – slaveriet, borgerrettighetsbevegelsen, apartheid ↔ *Apartheid*
+- [x] The Civil Rights Movement (`en10-civil-rights`) – stort tema i seks deler: fra slaveri og Jim Crow til Black Lives Matter; protestformer, personer, filmkobling ↔ *Oppression*, *Rasisme og diskriminering*
 - [x] Leading and Following (`en10-leading-following`) – ledere og dystopier
 - [x] Group Think (`en10-group-think`) – falske nyheter, ekkokamre ↔ *Polarisering*
 - [x] Narrated Stories (`en10-narrated-stories`)

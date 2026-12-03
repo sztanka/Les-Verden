@@ -163,7 +163,7 @@ export const HENDELSER = [
   ["Auschwitz (1940–45)", 50.03, 19.18, "Den største leiren der nazistene drepte jøder og andre i Holocaust.", "sf10-holocaust"],
   ["D-dagen (1944)", 49.34, -0.60, "De allierte går i land i Normandie i Frankrike.", "sf10-andre-verdenskrig"],
   ["Atombomben over Hiroshima (1945)", 34.39, 132.45, "Første gang en atombombe brukes i krig.", "sf10-andre-verdenskrig"],
-  ["Rosa Parks og bussboikotten (1955)", 32.37, -86.30, "I Montgomery, Alabama. Et vendepunkt i borgerrettighetskampen.", "en10-oppression"],
+  ["Rosa Parks og bussboikotten (1955)", 32.37, -86.30, "I Montgomery, Alabama. Et vendepunkt i borgerrettighetskampen.", "en10-civil-rights"],
   ["Berlinmuren bygges (1961)", 52.52, 13.40, "Muren deler Berlin i 28 år. Den faller i 1989.", "sf10-kalde-krigen"],
   ["Cubakrisen (1962)", 22.00, -79.50, "Verden er nær en atomkrig mellom USA og Sovjetunionen.", "sf10-kalde-krigen"],
   ["Månelandingen skytes opp (1969)", 28.57, -80.65, "Apollo 11 skytes opp fra Cape Canaveral i Florida.", "sf10-kalde-krigen"],

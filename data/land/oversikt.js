@@ -73,6 +73,7 @@ window.LV.landliste = [
    "en10-american-dream",
    "en10-democracy-citizenship",
    "en10-oppression",
+   "en10-civil-rights",
    "en10-9-11",
    "sf8-amerikanske-revolusjonen",
    "en10-indigenous-peoples"

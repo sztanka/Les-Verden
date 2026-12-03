@@ -1226,7 +1226,7 @@ LV.fortellinger = [
 
   {
     id: "montgomery-1955", sprak: "en", tittel: "The Bus", undertittel: "Montgomery, Alabama, 1955–1956", ikon: "🚌", farger: ["#2f3b52", "#e8b04a"],
-    tema: "en10-oppression", trinn: 10, ar: 1955,
+    tema: "en10-civil-rights", trinn: 10, ar: 1955,
     kort: "You are Ruby, 15, in Montgomery, Alabama. A woman has been arrested for not giving up her seat on the bus. Tomorrow, everyone is talking about a boycott. What will you do?",
     rolle: "You are **Ruby Jackson**, 15 years old. You live in Montgomery, Alabama, with your mother, your father and two younger brothers. Your mother is a maid for a white family across town, and she takes the bus every day. Your father is a carpenter. In Alabama, the law says that Black people and white people must be kept apart – in schools, in restaurants and on the buses. It is Friday, 2 December 1955.",
     rolleLett: "You are **Ruby**, 15. You live in Montgomery, Alabama, in the USA. Your mother cleans houses for a white family and takes the bus every day. In Alabama, Black and white people must be kept apart by law. It is December 1955.",

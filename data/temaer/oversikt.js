@@ -120,6 +120,25 @@ window.LV.temaer = [
     ]
   },
   {
+    id: "en10-civil-rights",
+    fag: "engelsk",
+    trinn: 10,
+    tittel: "The Civil Rights Movement",
+    kort: "From Jim Crow to the Voting Rights Act: boycotts, sit-ins, freedom rides and marches – and the people who changed America.",
+    sted: { navn: "Selma, Alabama", lat: 32.41, lon: -87.02 },
+    bilde: "assets/bilder/commons/cr-march.jpg",
+    bildeAlt: "Svart-hvitt flyfoto av en enorm folkemengde under marsjen mot Washington i 1963",
+    kreditt: "U.S. Information Agency / National Archives",
+    kilde: "Wikimedia Commons",
+    kildeUrl: "https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg",
+    sprak: "en",
+    fakta: [
+      "In Louisiana, the number of registered Black voters fell from more than 130,000 in 1896 to about 1,300 in 1904.",
+      "The Montgomery Bus Boycott lasted for 381 days.",
+      "In Mississippi, the share of Black adults registered to vote rose from about 7 percent in 1964 to about 60 percent in 1967."
+    ]
+  },
+  {
     id: "en10-leading-following",
     fag: "engelsk",
     trinn: 10,

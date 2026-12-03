@@ -1022,7 +1022,7 @@ window.LV.kartspill = [
      149.4
     ],
     "info": "I Montgomery, Alabama. Et vendepunkt i borgerrettighetskampen.",
-    "tema": "en10-oppression"
+    "tema": "en10-civil-rights"
    },
    {
     "id": "hd:Berlinmuren bygges (1961)",
