@@ -328,9 +328,14 @@
       ut = flett;
     }
     if (type().spesial === "debatt") {
-      const p = ut.map(s => { const m = s.match(/«([^»]{8,})»/) || s.match(/"([^"]{8,})"/); return m ? m[1].replace(/[.!]$/, "") + "." : null; }).filter(Boolean);
-      const resten = ut.filter(s => /\?$/.test(s));
-      return [...new Set(p.concat(resten))].slice(0, 10);
+      // Hel påstand i anførselstegn («… .») brukes alene. Ellers brukes hele spørsmålet,
+      // slik at et uttrykk i anførselstegn midt i en setning ikke blir revet løs.
+      const p = ut.map(s => {
+        const m = s.match(/«([^»]{12,})»/) || s.match(/"([^"]{12,})"/);
+        if (m && /[.!?]$/.test(m[1].trim()) && /^[A-ZÆØÅ]/.test(m[1].trim())) return m[1].trim();
+        return /\?|^(Drøft|Diskuter|Vurder|Discuss|Evaluate|Do you agree)/i.test(s) ? s : null;
+      }).filter(Boolean);
+      return [...new Set(p)].slice(0, 10);
     }
     return [...new Set(ut)].slice(0, 10);
   }
