@@ -1280,7 +1280,7 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 8,
     tittel: "Unionen med Sverige og 1905",
-    kort: "Felles konge i 91 år, kampen om parlamentarismen og et fredelig brudd i 1905.",
+    kort: "Felles konge i 91 år: Karl Johan, parlamentarismen i 1884, flaggsaken og konsulatsaken, 7. juni-vedtaket, folkeavstemningene, Karlstad og kongevalget – et brudd uten krig.",
     sted: { navn: "Oslo (Slottet)", lat: 59.917, lon: 10.727 },
     bilde: "assets/bilder/unsplash-1568381548317-727088be22c4.jpg",
     bildeAlt: "Rytterstatuen av Karl Johan foran Slottet i Oslo",
@@ -1290,7 +1290,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "I folkeavstemningen i 1905 stemte over 368 000 for å oppløse unionen – og bare 184 imot.",
-      "Kvinnene hadde ikke stemmerett i 1905, men samlet inn rundt 280 000 underskrifter for bruddet."
+      "Kvinnene hadde ikke stemmerett i 1905, men samlet inn rundt 280 000 underskrifter for bruddet.",
+      "Unionsmerket i hjørnet av det norske og det svenske flagget ble kalt «sildesalaten».",
+      "I Sverige regnes ikke 7. juni, men 26. oktober 1905 som dagen da unionen ble oppløst."
     ]
   },
   {
