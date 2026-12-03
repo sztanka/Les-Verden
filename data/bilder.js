@@ -27,7 +27,9 @@ LV.lisenser = {
   "byncsa4": ["CC BY-NC-SA 4.0", "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.no"],
   fri: ["Fri gjenbruk", ""],
   nkrnb: ["Ingen kjente begrensninger (Nasjonalbiblioteket)", "https://www.flickr.com/commons/usage/"],
-  bysa3de: ["CC BY-SA 3.0 DE", "https://creativecommons.org/licenses/by-sa/3.0/de/deed.no"]
+  bysa3de: ["CC BY-SA 3.0 DE", "https://creativecommons.org/licenses/by-sa/3.0/de/deed.no"],
+  bysa2de: ["CC BY-SA 2.0 DE", "https://creativecommons.org/licenses/by-sa/2.0/de/deed.no"],
+  bysa25: ["CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5/deed.no"]
 };
 LV.bilder = [
   // ---------- Unionen med Sverige og 1905 (bare fri lisens) ----------
@@ -1653,5 +1655,38 @@ LV.bilder = [
     steder: ["tema:en9-india:Elections for almost a billion voters"],
     alt: "Nærbilde av en finger med et lilla blekkmerke ved neglen.",
     nb: "En velger i Delhi viser fingeren med blekkmerke etter å ha stemt.",
-    en: "A voter in Delhi shows the ink mark on her finger after voting. The ink makes sure that nobody votes twice." }
+    en: "A voter in Delhi shows the ink mark on her finger after voting. The ink makes sure that nobody votes twice." },
+  // ---------- Demokratiet i Norge (utvidet) ----------
+  { id: "de-makt", fil: "de-makt.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf8-demokratiet-i-norge", via: "Les verden", bredde: 900,
+    steder: ["tema:sf8-demokratiet-i-norge:Tre statsmakter"],
+    alt: "Diagram: Folket velger Stortinget. Under er tre bokser: Stortinget (lovgivende makt), regjeringen (utøvende makt) og domstolene (dømmende makt), med de viktigste oppgavene til hver.",
+    nb: "Maktfordelingen i Norge: Folket velger Stortinget, og de tre statsmaktene kontrollerer hverandre." },
+  { id: "de-lov", fil: "de-lov.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf8-demokratiet-i-norge", via: "Les verden", bredde: 900,
+    steder: ["tema:sf8-demokratiet-i-norge:Slik blir en lov til"],
+    alt: "Diagram i seks steg: idé og forslag, høring, proposisjon, komiteen, debatt og vedtak, underskrift.",
+    nb: "De seks stegene fra en idé til en vedtatt lov." },
+  { id: "de-nivaa", fil: "de-nivaa.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf8-demokratiet-i-norge", via: "Les verden", bredde: 900,
+    steder: ["tema:sf8-demokratiet-i-norge:Tre nivåer: stat, fylke og kommune"],
+    alt: "Diagram med tre bokser: staten, fylket Rogaland og kommunen Stavanger, med folkevalgte organer, valg og de viktigste oppgavene for hvert nivå.",
+    nb: "Norge styres på tre nivåer. Her med Rogaland som eksempel på fylke og Stavanger som eksempel på kommune." },
+  { id: "de-stortingssalen", fil: "de-stortingssalen.jpg", kreditt: "Roede", lisens: "cc0", kilde: "https://commons.wikimedia.org/wiki/File:Stortingssalen_NF_1.jpg",
+    steder: ["tema:sf8-demokratiet-i-norge:Grunnloven – spillereglene"],
+    alt: "Et gammelt møterom med rader av benker med grønne puter og et lite podium foran.",
+    nb: "Den første stortingssalen, brukt fra 1814 til 1854. I dag står den på Norsk Folkemuseum i Oslo." },
+  { id: "de-rogaland-kart", fil: "de-rogaland-kart.png", kreditt: "Marmelad", lisens: "bysa25", kilde: "https://commons.wikimedia.org/wiki/File:Norway_Counties_Rogaland_Position.svg",
+    steder: ["tema:sf8-demokratiet-i-norge:Fylkeskommunen – eksempel: Rogaland"],
+    alt: "Kart over Norge der Rogaland i sørvest er markert med farge.",
+    nb: "Rogaland ligger sørvest i Norge." },
+  { id: "de-kolumbus", fil: "de-kolumbus.jpg", kreditt: "Mart de Groot", lisens: "by4", kilde: "https://commons.wikimedia.org/wiki/File:Kolumbus_buss_p%C3%A5_lauvvik_ferjekai.jpg",
+    steder: ["tema:sf8-demokratiet-i-norge:Fylkeskommunen – eksempel: Rogaland"],
+    alt: "En grønn buss står parkert ved en ferjekai.",
+    nb: "En buss fra Kolumbus ved Lauvvik ferjekai. Kolumbus eies av Rogaland fylkeskommune." },
+  { id: "de-stavanger", fil: "de-stavanger.jpg", kreditt: "Christian Bickel", lisens: "bysa2de", kilde: "https://commons.wikimedia.org/wiki/File:Stavanger_V%C3%A5gen_01.jpg",
+    steder: ["tema:sf8-demokratiet-i-norge:Kommunen – eksempel: Stavanger"],
+    alt: "En havn med et stort cruiseskip og mindre båter, med byen i bakgrunnen.",
+    nb: "Vågen i Stavanger sentrum." },
+  { id: "de-utsira", fil: "de-utsira.jpg", kreditt: "Ryan Hodnett", lisens: "bysa4", kilde: "https://commons.wikimedia.org/wiki/File:Utsira,_Norway_2021-08-05_(06).jpg",
+    steder: ["tema:sf8-demokratiet-i-norge:Store og små kommuner: Stavanger og Utsira"],
+    alt: "Et grønt, lyngkledd øylandskap med noen få hus og havet i bakgrunnen.",
+    nb: "Utsira er Norges minste kommune, med litt over 200 innbyggere." }
 ];

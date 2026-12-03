@@ -1550,7 +1550,7 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 8,
     tittel: "Demokratiet i Norge – Storting, regjering og kommune",
-    kort: "Hvem bestemmer hva? Om maktfordeling, valg, partier, kommunen – og hvordan du kan påvirke.",
+    kort: "Hvem bestemmer hva? Storting, regjering, valg og partier – og fylket og kommunen, med Rogaland og Stavanger som eksempler.",
     sted: { navn: "Oslo (Stortinget)", lat: 59.913, lon: 10.74 },
     bilde: "assets/bilder/unsplash-1759065456198-4d404f4cb495.jpg",
     bildeAlt: "En utsmykket bygning i gul murstein med buede vinduer",
@@ -1559,8 +1559,9 @@ window.LV.temaer = [
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
-      "Stortinget har 169 representanter.",
-      "Ordet demokrati kommer fra gresk og betyr «folkestyre»."
+      "Stortinget har 169 representanter. 14 av dem kommer fra Rogaland.",
+      "Ordet demokrati kommer fra gresk og betyr «folkestyre».",
+      "Utsira og Stavanger har de samme oppgavene, selv om Stavanger har nesten 700 ganger så mange innbyggere."
     ]
   },
   {
