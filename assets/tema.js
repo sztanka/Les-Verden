@@ -219,6 +219,16 @@
           (v.tekst ? LV.esc(v.tekst) + " " : "") + '<span class="tv-kilde">' + LV.esc(v.kilde || kilde.navn) + " · " +
           (en ? "The video is loaded from " + kilde.navn + " only when you press play." : "Videoen hentes fra " + kilde.navn + " først når du trykker på den.") + "</span></figcaption></figure>";
       });
+      // Lydfil til avsnittet: a.lyd = { fil, tittel, kreditt, lisens, kilde, tekst }. Filen ligger i assets/lyd/ og hentes først ved avspilling.
+      if (a.lyd && a.lyd.fil) {
+        const en = tema.sprak === "en", L = a.lyd, lis = (LV.lisenser || {})[L.lisens] || [L.lisens || "", ""];
+        h += '<figure class="tv-lyd"><audio controls preload="none" src="assets/lyd/' + LV.esc(L.fil) + '"' + (en ? ' lang="en"' : "") + "></audio><figcaption>" +
+          '<strong>🎧 ' + LV.esc(L.tittel || "") + "</strong>" + (L.tekst ? " " + LV.esc(L.tekst) : "") + '<span class="tv-kilde">' +
+          (en ? "Audio: " : "Lyd: ") + LV.esc(L.kreditt || "") +
+          (lis[0] ? " · " + (lis[1] ? '<a href="' + LV.esc(lis[1]) + '" target="_blank" rel="noopener noreferrer">' + LV.esc(lis[0]) + "</a>" : LV.esc(lis[0])) : "") +
+          (L.kilde ? ' · <a href="' + LV.esc(L.kilde) + '" target="_blank" rel="noopener noreferrer">' + (en ? "Source" : "Kilde") + "</a>" : "") +
+          "</span></figcaption></figure>";
+      }
       h += "</section>";
       {
         const en = tema.sprak === "en", t = a.tittel;

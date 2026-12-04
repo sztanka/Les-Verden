@@ -6061,6 +6061,9 @@ body.fp-tavle-aapen { overflow: hidden; }
 .tv-spill:focus-visible { outline: 3px solid #f2c94c; outline-offset: 3px; }
 .tv-video figcaption { font-size: .85rem; color: var(--tekst-dempet); margin-top: .4rem; }
 .tv-kilde { display: block; }
+.tv-lyd { margin: 1.2rem 0; padding: .8rem 1rem; border: 1px solid var(--linje); border-radius: var(--radius); }
+.tv-lyd audio { width: 100%; }
+.tv-lyd figcaption { font-size: .85rem; color: var(--tekst-dempet); margin-top: .4rem; }
 .tv-lenke { margin: 1rem 0; display: grid; gap: .3rem; justify-items: start; }
 .tv-lenke small { color: var(--tekst-dempet); font-size: .85rem; }
 

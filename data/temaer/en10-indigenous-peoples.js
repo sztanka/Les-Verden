@@ -1,5 +1,7 @@
 /* Tema: Indigenous Peoples (engelsk, 10. trinn – eksamenstema)
-   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js */
+   Formatering: se forklaringen øverst i sf8-industrielle-revolusjonen.js
+   Desember 2026: Gjort om til et kort sammenligningstema om urfolk i verden og samene.
+   Det store temaet om Native Americans ligger nå på 9. trinn (en9-native-americans). */
 
 window.LV = window.LV || {};
 window.LV.tema = {
@@ -9,12 +11,13 @@ window.LV.tema = {
   sprak: "en",
   tittel: "Indigenous Peoples",
 
-  ingress: "Long before Europeans arrived, North America was home to hundreds of different nations with their own languages, beliefs and ways of life. In this topic, you will read about the history of Native Americans and First Nations – and compare their story with the story of the Sámi people in Norway.",
+  ingress: "There are more than 470 million indigenous people in the world – from the Sámi in Norway to the Māori in New Zealand, the Aboriginal peoples of Australia and the Native nations of North America. Their histories are different, but many share the same experiences: losing land, being forced to give up their languages, and fighting to get their rights back. In this short topic, you will look at indigenous peoples across the world and compare the story of Native Americans and First Nations with the story of the Sámi. If you want to know more about Native Americans, go to the 9th-grade topic «Native Americans – The First Peoples of the USA».",
 
   maal: [
     "explain what the term indigenous peoples means, and give examples from different parts of the world",
     "describe how colonization affected Native Americans and First Nations",
-    "compare the experiences of indigenous peoples in North America with the Sámi in Norway"
+    "compare the experiences of indigenous peoples in North America with the Sámi in Norway",
+    "use examples from several countries to discuss indigenous rights today"
   ],
 
   startsporsmal: "What do you already know about indigenous peoples – in North America, in Norway or somewhere else? Where have you learned it from?",
@@ -56,6 +59,14 @@ window.LV.tema = {
         "Today, there are 575 American Indian and Alaska Native tribes that are officially recognized by the US government, and 634 recognized First Nations governments or bands in Canada. Some people live on reservations, while many others live in cities. Many communities still struggle with poverty, poor health and unemployment – long-term effects of the history you have read about.",
         "At the same time, there is a strong movement to protect native rights and to bring languages and traditions back to life. In 2016, thousands of people protested at Standing Rock in North Dakota against an oil pipeline that the Standing Rock Sioux said threatened their water and sacred places. In Canada, a Truth and Reconciliation Commission spent several years listening to survivors of the residential schools, and published its report in 2015."
       ]
+    },
+    {
+      tittel: "Indigenous peoples around the world",
+      tekst: [
+        "Indigenous peoples live on every continent except Antarctica. In **Australia**, Aboriginal and Torres Strait Islander peoples have lived for at least 50,000 years. In **New Zealand**, the Māori arrived from Polynesia about 700–800 years ago, long before the Europeans. In the Arctic, the **Inuit** live in Greenland, Canada and Alaska. In South and Central America, millions of people belong to indigenous peoples such as the Maya, the Quechua and the Aymara.",
+        "Their histories are very different, but many patterns repeat themselves. Colonial powers took the land and often made laws that treated indigenous peoples as less valuable. In Australia and Canada, as in the USA and Norway, children were taken from their families or sent to schools where they had to give up their language. Today, many indigenous peoples fight for the same things: land rights, the right to their own language and culture, and a say in decisions about nature – for example when a mine, a dam, a pipeline or a wind farm is planned on their land."
+      ],
+      stoppOgTenk: "Why do you think colonisation followed such similar patterns in countries that are far apart?"
     },
     {
       tittel: "Comparing with the Sámi",
@@ -149,7 +160,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["sf9-fornorskingen", "en9-australia", "en9-slavery"],
+  kobletTil: ["en9-native-americans", "sf9-fornorskingen", "en9-australia", "en9-slavery"],
 
   kilder: [
     { tittel: "United Nations: Indigenous Peoples", url: "https://www.un.org/development/desa/indigenouspeoples/" },

@@ -65,7 +65,7 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 10,
     tittel: "Indigenous Peoples",
-    kort: "Native Americans and First Nations – their history, their fight for rights, and what they have in common with the Sámi.",
+    kort: "Indigenous peoples around the world – and what the history of Native Americans and First Nations has in common with the Sámi.",
     sted: { navn: "Wounded Knee, South Dakota", lat: 43.14, lon: -102.37 },
     bilde: "assets/bilder/unsplash-1781153337895-5eb9f488b826.jpg",
     bildeAlt: "Fargerike, utskårne totempæler i Stanley Park i Vancouver",
@@ -97,6 +97,25 @@ window.LV.temaer = [
     fakta: [
       "The US Constitution from 1787 is the oldest written national constitution still in use. Norway’s, from 1814, is the second oldest.",
       "To become president of the USA, a candidate needs 270 of the 538 electoral votes."
+    ]
+  },
+  {
+    id: "en9-native-americans",
+    fag: "engelsk",
+    trinn: 9,
+    tittel: "Native Americans – The First Peoples of the USA",
+    kort: "Hundreds of nations, from salmon fishers to buffalo hunters. The Trail of Tears, boarding schools, Red Power – and Native America today, from tribal governments to Standing Rock.",
+    sted: { navn: "Mesa Verde, Colorado", lat: 37.17, lon: -108.47 },
+    bilde: "assets/bilder/commons/na-cliff-palace.jpg",
+    bildeAlt: "Ruiner av steinhus bygd under en stor klippe i Mesa Verde",
+    kreditt: "Tobi 87",
+    kilde: "Wikimedia Commons",
+    kildeUrl: "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+    sprak: "en",
+    fakta: [
+      "The USA recognises 574 Native nations, each with its own government.",
+      "Sequoyah's writing system made it possible for most Cherokee to read and write within a few years.",
+      "Around 400 Navajo Code Talkers used their language as a secret code in World War II."
     ]
   },
   {

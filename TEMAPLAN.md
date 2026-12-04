@@ -74,6 +74,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Australia and the Stolen Generations (`en9-australia`) ↔ *Fornorskingen*
 - [x] New Zealand and the Māori (`en9-new-zealand`)
 - [x] Canada and the First Nations (`en9-canada`) ↔ *Fornorskingen*
+- [x] Native Americans – The First Peoples of the USA (`en9-native-americans`) – stort tema i fem deler (18 avsnitt): navn og opprinnelse, kulturområder, Haudenosaunee, slettene, fortellinger og musikk, kontakt og traktater, Trail of Tears, Vesten (kort – USA fra 1860 kommer som eget tema), internatskoler, statsborgerskap og Code Talkers, Red Power, selvstyre i dag, språk, stereotypier og Standing Rock. Lytteoppgave med NDLA-lydfil (CC BY-SA) ↔ *Indigenous Peoples*, *Slavery and Oppression*
 - [x] Slavery and Oppression (`en9-slavery`) – stort tema i fem deler: slavehandelen, Danmark-Norge, plantasjene, motstand, Haiti, abolisjonistene (Douglass, Tubman, Truth, Stowe, Brown), borgerkrigen og moderne slaveri ↔ *Kolonialisme*, *The Civil Rights Movement*
 - [x] India (`en9-india`)
 - [x] British and American English (`en9-british-american-english`)
@@ -108,7 +109,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Utdanning og yrkesvalg (`sf10-utdanning-yrkesvalg`)
 
 ### Engelsk (eksamenstemaene først)
-- [x] Indigenous Peoples (`en10-indigenous-peoples`) – sammenlignet med samene ↔ *Fornorskingen*
+- [x] Indigenous Peoples (`en10-indigenous-peoples`) – kort sammenligningstema om urfolk i verden og samene (desember 2026; Native Americans har eget tema på 9. trinn) ↔ *Fornorskingen*
 - [x] Democracy and Citizenship (`en10-democracy-citizenship`) ↔ *Demokrati og diktatur*
 - [x] ~~Oppression (`en10-oppression`)~~ – delt opp desember 2026 i *Slavery and Oppression* (9. trinn), *The Civil Rights Movement* og *Apartheid in South Africa* (10. trinn). Gamle lenker sendes videre til `en9-slavery`.
 - [x] Apartheid in South Africa (`en10-apartheid`) – stort engelsktema i fem deler ↔ *Apartheid* (samfunnsfag), *The Civil Rights Movement*
