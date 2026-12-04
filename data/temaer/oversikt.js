@@ -1532,7 +1532,7 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 8,
     tittel: "Grenser, kropp og press",
-    kort: "Om egne grenser, samtykke, gruppepress, kroppspress og deling av bilder – og hvor du får hjelp.",
+    kort: "Alle er ulike – om selvbilde, følelser, grenser, samtykke, gruppepress, sammenligning og kroppspress – og hvor du får hjelp.",
     bilde: "https://images.unsplash.com/photo-1593733925160-6f78dc0be8b6?w=800&q=80&auto=format&fit=crop",
     bildeAlt: "En person i hvit genser holder en mobiltelefon",
     kreditt: "Kelli McClintock",
@@ -1540,6 +1540,7 @@ window.LV.temaer = [
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
+      "I sosiale medier sammenligner vi vår egen hverdag med andres høydepunkter.",
       "Alarmtelefonen for barn og unge, 116 111, er gratis og åpen hele døgnet.",
       "Siden 2022 må reklame med retusjerte kropper merkes i Norge."
     ]
