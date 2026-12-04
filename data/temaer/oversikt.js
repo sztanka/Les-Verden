@@ -488,7 +488,7 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 10,
     tittel: "Klimaendringer",
-    kort: "Drivhuseffekten, følgene for verden og Norge – og dilemmaene når klimaet skal reddes.",
+    kort: "Drivhuseffekten, hva forskningen viser, følgene for verden, havet og Norge, Parisavtalen, klimaloven og Norges utslipp – og dilemmaene når klimaet skal reddes.",
     sted: { navn: "Svalbard", lat: 78.22, lon: 15.65 },
     bilde: "assets/bilder/unsplash-1550695319-209e0e343dc9.jpg",
     bildeAlt: "Isblokker som brekker av en isbre",
@@ -498,7 +498,27 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Uten den naturlige drivhuseffekten ville gjennomsnittstemperaturen på jorda vært rundt 18 minusgrader.",
-      "Svalbard varmes opp flere ganger raskere enn gjennomsnittet for hele kloden."
+      "Svalbard varmes opp flere ganger raskere enn gjennomsnittet for hele kloden.",
+      "Norges utslipp av klimagasser var 44 millioner tonn i 2025 – rundt 14 prosent lavere enn i 1990."
+    ]
+  },
+  {
+    id: "en10-climate-change",
+    fag: "engelsk",
+    trinn: 10,
+    tittel: "Climate Change – Our Warming World",
+    kort: "The greenhouse effect, the evidence, rising seas in the Pacific, the Paris Agreement, youth voices – and how to argue your case in English.",
+    sted: { navn: "Tuvalu", lat: -8.52, lon: 179.2 },
+    bilde: "assets/bilder/commons/kl-kiribati.jpg",
+    bildeAlt: "Håndmalt skilt på Kiribati: «The highest point on South Tarawa 3 metres»",
+    kreditt: "Erin Magee / DFAT",
+    kilde: "Wikimedia Commons",
+    kildeUrl: "https://commons.wikimedia.org/wiki/File:As_an_extremely_low-lying_country,_surrounded_by_vast_oceans,_Kiribati_is_at_risk_from_the_negative_effects_of_climate_change,_such_as_sea-level_rise_and_storm_surges,_2011._Photo-_Erin_Magee_-_DFAT_(12426392094).jpg",
+    sprak: "en",
+    fakta: [
+      "The amount of CO₂ in the air is the highest in at least 800,000 years.",
+      "2024 was the hottest year ever measured.",
+      "On the main island of Kiribati, the highest point is only about three metres above the sea."
     ]
   },
   {

@@ -99,7 +99,8 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Norge etter 1945 (`sf10-norge-etter-1945`) – velferdsstaten, oljen
 - [x] Ekstremisme og terror (`sf10-ekstremisme-terror`) – 22. juli, 11. september, IS, Taliban ↔ *9/11*
 - [x] Rasisme og diskriminering (`sf10-rasisme-diskriminering`) – Benjamin Hermansen, diskrimineringsloven ↔ *Oppression*
-- [x] Klimaendringer (`sf10-klimaendringer`)
+- [x] Klimaendringer (`sf10-klimaendringer`) – utvidet desember 2026 til stort tema i fem deler (16 avsnitt, med havforsuring/havis, IPCC, Parisavtalen, klimaloven og klimatilpasning fra SNL)
+- [x] Climate Change – Our Warming World (`en10-climate-change`, engelsk) – nytt desember 2026 ↔ *Klimaendringer*
 - [x] Internasjonalt samarbeid (`sf10-internasjonalt-samarbeid`) – EU, NATO
 - [x] Demokrati og diktatur (`sf10-demokrati-diktatur`) ↔ *Democracy and Citizenship*
 - [x] Polarisering (`sf10-polarisering`) ↔ *Group Think*

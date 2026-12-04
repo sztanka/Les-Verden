@@ -148,6 +148,7 @@ LV.kompetansemal = {
     "en10-identity-stereotypes": ["e11", "e18", "e10"],
     "en10-indigenous-peoples": ["e17", "e10"],
     "en10-democracy-citizenship": ["e10", "e18", "e12"],
+    "en10-climate-change": ["e12", "e10", "e14", "e13"],
     "en9-slavery": ["e18", "e10", "e12", "e13"],
     "en10-apartheid": ["e18", "e10", "e12", "e13"],
     "en10-civil-rights": ["e18", "e10", "e12", "e13"],
