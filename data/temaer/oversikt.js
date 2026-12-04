@@ -1589,7 +1589,7 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 8,
     tittel: "Kildekritikk og kritisk tenkning",
-    kort: "Hvem står bak, hvorfor og når? Verktøy for å skille sant fra usant – også når KI er med.",
+    kort: "Hvem står bak, og kan du stole på det? Om kilder, TONE-modellen, falske nyheter, filterbobler, KI og deepfakes – og om hjernen vår.",
     bilde: "assets/bilder/unsplash-1786840506907-f4911c1ee3b0.jpg",
     bildeAlt: "Et forstørrelsesglass som ligger på en side med trykt tekst",
     kreditt: "Spencer Liao",
