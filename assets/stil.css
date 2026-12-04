@@ -5429,75 +5429,202 @@ h1 .tu-en { display: block; font-size: 1rem; font-family: var(--font-ui); }
 @media (prefers-reduced-motion: reduce) { .nh-dialog { animation: none; } }
 .nh-dialog .mu-knapper, .nh-dialog .nh-vinner { position: relative; z-index: 1; }
 
-/* ---------- Klassekart (klassekart.html) ---------- */
-.kk-oppsett { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.2rem; align-items: start; margin: 1rem 0 1.5rem; }
-.kk-boks { background: var(--flate); border: 1px solid var(--linje); border-radius: var(--radius); padding: .8rem 1.2rem 1rem; min-width: 0; }
-.kk-boks h2 { margin: .2rem 0 .7rem; font-size: 1.2rem; }
-.kk-boks textarea { font-family: var(--font-ui); }
-.kk-regler summary, .kk-hjelp summary { cursor: pointer; font-family: var(--font-ui); font-weight: 700; padding: .35rem 0; }
-.kk-regler .cs-felt { margin-top: .6rem; }
-.kk-typer { border: 0; padding: 0; margin: 0 0 .6rem; display: grid; gap: .35rem; font-family: var(--font-ui); }
-.kk-typer legend { font-weight: 700; padding: 0; margin-bottom: .35rem; }
-.kk-typer label { display: flex; gap: .45rem; align-items: center; padding: .35rem .6rem; border: 1px solid var(--linje); border-radius: 8px; cursor: pointer; }
-.kk-typer label:has(input:checked) { border-color: #2a6f97; background: color-mix(in srgb, #2a6f97 10%, var(--flate)); font-weight: 600; }
-.kk-typeinfo { font-family: var(--font-ui); font-size: .9rem; background: var(--bakgrunn); border-radius: 8px; padding: .4rem .8rem; margin-bottom: .6rem; }
-.kk-typeinfo p { margin: .25rem 0; }
-.kk-pluss { color: #2e7d4f; font-weight: 800; } .kk-minus { color: #b03a2e; font-weight: 800; }
-.kk-tall { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
-.kk-tall .cs-felt { flex: 1 1 9rem; }
-.kk-tall input[type=number] { max-width: 7rem; }
-.kk-forslag { font-family: var(--font-ui); font-size: .92rem; }
-.kk-stor { font-size: 1.15rem; padding: .7rem 1.6rem; }
-.kk-kartdel { margin: 1rem 0 2rem; background: var(--bakgrunn); }
-.kk-topp { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; }
-.kk-topp h2 { margin: 0; }
-.kk-handling, .kk-utenplass { font-family: var(--font-ui); font-size: .92rem; min-height: 1.4rem; }
-.kk-handling .knapp { margin-left: .3rem; }
+/* ---------- Klassekart (klassekart.html) – versjon 2 ---------- */
+.kk-app { --kk-aksent: #2a6f97; --kk-pult: #fff6df; --kk-pultkant: #c9a96a; --kk-rod: #c0392b; margin: 1rem 0 1.5rem; }
+:root[data-tema="mork"] .kk-app { --kk-aksent: #7cc0ea; --kk-pult: #2d2a22; --kk-pultkant: #8a7444; --kk-rod: #ff7a6b; }
+.kk-topplinje { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .7rem; }
+.kk-fyll { flex: 1 1 0; }
+.kk-klassevalg select { font: 600 1rem var(--font-ui); padding: .5rem .8rem; border-radius: 10px; border: 1px solid var(--linje); background: var(--flate); color: var(--tekst); max-width: 16rem; }
+.kk-bryter, .kk-segment { display: inline-flex; border: 1px solid var(--linje); border-radius: 10px; background: var(--flate); padding: 2px; gap: 2px; align-items: center; font-family: var(--font-ui); }
+.kk-segment > span:first-child { padding: 0 .45rem; font-size: .85rem; color: var(--tekst-dempet); }
+.kk-bryter button, .kk-segment button { font: 600 .9rem var(--font-ui); border: 0; border-radius: 8px; background: transparent; color: var(--tekst); padding: .4rem .75rem; cursor: pointer; }
+.kk-bryter button[aria-pressed="true"], .kk-segment button[aria-pressed="true"] { background: var(--tekst); color: var(--flate); }
+.kk-bryter button:focus-visible, .kk-segment button:focus-visible { outline: 3px solid var(--kk-aksent); outline-offset: 1px; }
+.kk-banner { background: color-mix(in srgb, #f2c94c 30%, var(--flate)); border: 2px solid #d9a92b; border-radius: var(--radius); padding: .6rem 1rem; margin-bottom: .8rem; font-family: var(--font-ui); }
+.kk-banner p { margin: .2rem 0; }
+.kk-kartvis { position: relative; }
+.kk-melding { font-family: var(--font-ui); font-size: .92rem; min-height: 1.2rem; margin: 0 0 .3rem; color: var(--tekst-dempet); }
+.kk-melding:empty { min-height: 0; }
+.kk-skuff { font-family: var(--font-ui); font-size: .92rem; background: var(--flate); border: 2px dashed var(--linje); border-radius: var(--radius); padding: .4rem .8rem; margin-bottom: .5rem; }
 .kk-chip { font: inherit; padding: .2rem .65rem; margin: .15rem; border-radius: 999px; border: 1px solid var(--linje); background: var(--flate); color: var(--tekst); cursor: pointer; }
-.kk-chip.kk-valgt { border-color: #2a6f97; background: #2a6f9733; font-weight: 700; }
-.kk-rom { container-type: inline-size; max-width: 1000px; margin: .5rem auto; }
-.kk-flate { position: relative; width: 100%; background: var(--flate); border: 3px solid color-mix(in srgb, var(--tekst) 55%, transparent); border-radius: 6px; }
+.kk-chip.kk-valgt { border-color: var(--kk-aksent); background: color-mix(in srgb, var(--kk-aksent) 20%, var(--flate)); font-weight: 700; }
+.kk-romramme { position: relative; }
+.kk-rom { container-type: inline-size; max-width: 1000px; margin: 0 auto; }
+.kk-flate { position: relative; width: 100%; background: color-mix(in srgb, var(--bakgrunn) 60%, var(--flate)); border: 3px solid color-mix(in srgb, var(--tekst) 55%, transparent); border-radius: 12px; }
 .kk-flate > * { position: absolute; box-sizing: border-box; }
-.kk-tavle { background: #2f4f3f; color: #fff; display: grid; place-items: center; font: 700 clamp(.6rem, 1.8cqw, 1rem) var(--font-ui); border-radius: 3px; letter-spacing: .05em; }
-.kk-laererpult { background: color-mix(in srgb, #a07850 30%, var(--flate)); border: 2px solid #a07850; border-radius: 4px; display: grid; place-items: center; font: 600 clamp(.55rem, 1.5cqw, .9rem) var(--font-ui); color: var(--tekst); }
-.kk-dor { background: var(--flate); border: 2px dashed #a07850; display: grid; place-items: center; font-size: clamp(.6rem, 1.8cqw, 1rem); z-index: 1; }
-.kk-dor span { transform: translateX(0); }
-.kk-vindu { background: repeating-linear-gradient(0deg, #8fc6e8 0 10px, #d4ecf9 10px 14px); }
-.kk-sete { display: grid; place-items: center; padding: 1px 2px; border: 1.5px solid color-mix(in srgb, var(--tekst) 45%, transparent); border-radius: 4px; background: #fff8e6; color: #1d1d1f; font: 600 clamp(.5rem, 1.55cqw, 1rem) var(--font-ui); line-height: 1.05; cursor: pointer; overflow: hidden; text-align: center; overflow-wrap: anywhere; }
-.kk-sete:hover { box-shadow: 0 0 0 2px #2a6f9766; z-index: 2; }
-.kk-sete.kk-ledig { background: var(--flate); color: var(--tekst-dempet); border-style: dotted; }
-.kk-sete.kk-av { background: transparent; border: 1.5px dashed #b03a2e; opacity: .55; }
-.kk-sete.kk-valgt { outline: 3px solid #2a6f97; outline-offset: 1px; z-index: 3; background: #d6ebf8; }
-.kk-sete.kk-laast { border-color: #2a6f97; border-width: 2px; }
-.kk-sete.kk-hoy span { writing-mode: vertical-rl; }
-.kk-rom[data-visning="elev"] .kk-sete.kk-hoy span { transform: rotate(180deg); }
-.kk-rapport { font-family: var(--font-ui); }
-.kk-brudd { background: color-mix(in srgb, #e6a23c 14%, var(--flate)); border: 1px solid #e6a23c; border-radius: var(--radius); padding: .4rem 1rem; }
-.kk-brudd ul { margin: .2rem 0; }
-.kk-ok { color: #2e7d4f; font-weight: 700; }
-.kk-apne { cursor: pointer; }
-.kk-apne:focus-within { outline: 3px solid #2a6f97; outline-offset: 2px; }
-.kk-tips li { margin-bottom: .35rem; }
-.kk-kartdel:fullscreen { padding: 1.5rem 2rem; overflow: auto; }
-.kk-kartdel:fullscreen .kk-handling, .kk-kartdel:fullscreen .kk-utenplass, .kk-kartdel:fullscreen .kk-rapport, .kk-kartdel:fullscreen .kk-fil, .kk-kartdel:fullscreen > .rv-merk { display: none; }
-.kk-kartdel:fullscreen .kk-rom { max-width: min(100%, calc((100vh - 7rem) * 1.6)); }
-@media print {
-  body:has(#kk-rom) .kk-oppsett, body:has(#kk-rom) .le-del, .kk-topp .mu-knapper, .kk-handling, .kk-utenplass, .kk-rapport, .kk-fil, .kk-kartdel > .rv-merk { display: none !important; }
-  .kk-rom { max-width: 100%; } .kk-sete { background: #fff !important; }
-}
-.kk-sete { position: absolute; } .kk-lasikon { position: absolute; top: -.1em; right: .05em; font-style: normal; font-size: .75em; }
-.kk-blokker { display: grid; grid-template-columns: minmax(7rem, 1.4fr) repeat(3, minmax(3.5rem, 1fr)); gap: .35rem .5rem; align-items: center; font-family: var(--font-ui); font-size: .9rem; margin: .3rem 0 .2rem; width: 100%; }
-.kk-blokker > span:nth-child(-n+4) { font-weight: 700; text-align: center; }
-.kk-blokker input { width: 100%; box-sizing: border-box; font: inherit; padding: .35rem .4rem; border: 1px solid var(--linje); border-radius: 6px; background: var(--flate); color: var(--tekst); text-align: center; }
-.kk-sete { touch-action: none; }
+.kk-sone { border: 2px dashed #e2a24a; background: color-mix(in srgb, #f6b98a 16%, transparent); border-radius: 10px; pointer-events: none; }
+.kk-sone span { position: absolute; top: 2px; left: 6px; font: 800 clamp(.45rem, 1.1cqw, .7rem) var(--font-ui); letter-spacing: .06em; text-transform: uppercase; color: #8a4a05; }
+:root[data-tema="mork"] .kk-sone span { color: #f0b46a; }
+.kk-tavle { background: #2f5f45; color: #fff; display: grid; place-items: center; font: 800 clamp(.6rem, 1.6cqw, 1rem) var(--font-ui); letter-spacing: .15em; text-transform: uppercase; border-radius: 6px; border: 2px solid #1e3d2c; }
+.kk-ting { display: grid; place-items: center; font: 700 clamp(.5rem, 1.3cqw, .85rem) var(--font-ui); color: var(--tekst); }
+.kk-laererpult { background: color-mix(in srgb, #a07850 30%, var(--flate)); border: 2px solid #a07850; border-radius: 6px; text-transform: uppercase; letter-spacing: .08em; }
+.kk-dor { background: var(--flate); border: 2px dashed #a07850; z-index: 1; font-size: clamp(.55rem, 1.5cqw, 1rem); }
+.kk-vindu { background: repeating-linear-gradient(45deg, #8fc6e8 0 8px, #d4ecf9 8px 12px); border: 1px solid #5a9cc6; }
+button.kk-ting { cursor: move; padding: 0; touch-action: none; }
+button.kk-ting:focus-visible, .kk-ting.kk-valgt { outline: 3px solid var(--kk-aksent); outline-offset: 2px; z-index: 4; }
+.kk-sete { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1px 3px; background: var(--kk-pult); border: 2px solid var(--kk-pultkant); border-bottom-width: 4px; border-radius: 7px; color: var(--tekst); font: 700 clamp(.5rem, 1.45cqw, .95rem)/1.1 var(--font-ui); text-align: center; cursor: pointer; overflow: visible; touch-action: none; transition: box-shadow .12s; }
+.kk-sete:hover { box-shadow: 0 0 0 3px color-mix(in srgb, var(--kk-aksent) 40%, transparent); z-index: 2; }
+.kk-sete:focus-visible { outline: 3px solid var(--kk-aksent); outline-offset: 2px; z-index: 3; }
+.kk-navn { overflow: hidden; text-overflow: ellipsis; max-width: 100%; white-space: nowrap; }
+.kk-navn small { font-weight: 600; color: var(--tekst-dempet); }
+.kk-sete.kk-hoy { font-size: clamp(.45rem, 1.2cqw, .8rem); }
+.kk-sete.kk-hoy .kk-navn { white-space: normal; overflow-wrap: anywhere; hyphens: auto; }
+.kk-sete.kk-ledig { background: transparent; border: 2px dashed color-mix(in srgb, var(--tekst) 35%, transparent); color: var(--tekst-dempet); }
+.kk-ledigtekst { font-size: .72em; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.kk-sete.kk-valgt { outline: 3px solid var(--kk-aksent); outline-offset: 2px; z-index: 3; background: color-mix(in srgb, var(--kk-aksent) 18%, var(--kk-pult)); color: var(--tekst); }
+.kk-sete.kk-valgt .kk-ledigtekst { color: var(--tekst); }
+.kk-sete.kk-laast { border-color: var(--kk-aksent); }
+.kk-sete.kk-kilde { outline: 3px solid #e2a24a; outline-offset: 2px; }
+.kk-sete.kk-plukkbar:not(.kk-kilde):hover { outline: 3px dashed #2e8b57; outline-offset: 2px; }
+.kk-sete.kk-fravaer .kk-navn { text-decoration: line-through; opacity: .65; }
+.kk-fravaertekst { font-size: .55em; letter-spacing: .08em; text-transform: uppercase; color: var(--tekst-dempet); }
+.kk-merker { position: absolute; left: 2px; bottom: 1px; display: flex; gap: 2px; }
+.kk-merker i, .kk-prikk { display: inline-grid; place-items: center; min-width: 1.25em; height: 1.25em; padding: 0 .12em; border-radius: 5px; background: var(--mf); color: #222; font-style: normal; font-size: .7em; line-height: 1; border: 1px solid rgba(0,0,0,.3); }
+.kk-lasikon { position: absolute; top: -.6em; right: -.5em; font-style: normal; font-size: .75em; background: var(--flate); border: 1.5px solid var(--kk-aksent); border-radius: 999px; width: 1.4em; height: 1.4em; display: grid; place-items: center; }
+.kk-bruddmerke { position: absolute; top: -.6em; left: -.5em; background: var(--kk-rod); color: #fff; border-radius: 999px; min-width: 1.4em; height: 1.4em; display: grid; place-items: center; font-size: .7em; border: 2px solid var(--flate); }
 .kk-redigerer .kk-sete { cursor: move; }
 .kk-redigerer .kk-flate { background-image: radial-gradient(color-mix(in srgb, var(--tekst) 18%, transparent) 1px, transparent 1px); background-size: 2.5% 2.5%; }
-.kk-sete.kk-drar { z-index: 10; box-shadow: 0 8px 20px rgba(0,0,0,.3); opacity: .9; cursor: grabbing; transition: none; }
-.kk-sete.kk-mal { outline: 3px dashed #2e8b57; outline-offset: 2px; background: #e3f5ea; }
-.kk-redigerlinje p { margin: .3rem 0; }
-.kk-redigerknapper { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; }
-.kk-flyttvalg { display: inline-flex; gap: .6rem; align-items: center; padding: .2rem .6rem; border: 1px solid var(--linje); border-radius: 999px; background: var(--flate); }
-.kk-flyttvalg label { display: inline-flex; gap: .25rem; align-items: center; }
+.kk-sete.kk-drar { z-index: 10; box-shadow: 0 8px 20px rgba(0,0,0,.3); opacity: .92; cursor: grabbing; transition: none; }
+.kk-sete.kk-mal { outline: 3px dashed #2e8b57; outline-offset: 2px; background: color-mix(in srgb, #2e8b57 18%, var(--kk-pult)); }
+.kk-status { font: 600 .95rem var(--font-ui); text-align: center; margin: .6rem 0 .4rem; }
+.kk-status.kk-plukkstatus { background: color-mix(in srgb, #e2a24a 22%, var(--flate)); border: 1px solid #e2a24a; border-radius: 10px; padding: .4rem .8rem; }
+.kk-verktoy { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; align-items: center; margin: .3rem 0 .6rem; }
+.kk-verktoy .knapp[disabled] { opacity: .45; cursor: not-allowed; }
+.kk-stokk { font-size: 1.05rem; padding: .55rem 1.3rem; }
+.kk-hint { text-align: center; font-family: var(--font-ui); font-size: .85rem; color: var(--tekst-dempet); margin: .2rem 0 0; }
+.kk-bruddboks { max-width: 1000px; margin: .4rem auto; background: color-mix(in srgb, #e6a23c 14%, var(--flate)); border: 1px solid #e6a23c; border-radius: var(--radius); padding: .4rem 1rem; font-family: var(--font-ui); }
+.kk-bruddboks summary { cursor: pointer; font-weight: 700; }
+.kk-bruddboks ul { margin: .3rem 0; }
+/* Elevkortet */
+.kk-popup { position: absolute; z-index: 20; width: min(22rem, 100%); background: var(--flate); border: 2px solid var(--tekst); border-radius: 16px; box-shadow: 0 12px 32px rgba(0,0,0,.25); padding: .7rem .9rem .8rem; font-family: var(--font-ui); }
+.kk-popup.kk-popup-bunnark { position: fixed; left: 0 !important; right: 0; bottom: 0; top: auto !important; width: auto; max-height: 75vh; overflow: auto; border-radius: 16px 16px 0 0; }
+.kk-popup-topp { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.kk-popup h2, .kk-dialog h2 { margin: 0; font-size: 1.15rem; }
+.kk-popup .kk-popup-del { margin: .6rem 0 .3rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--tekst-dempet); border-top: 1px dashed var(--linje); padding-top: .5rem; }
+.kk-popup-under { margin: .1rem 0 .5rem; font-size: .85rem; color: var(--tekst-dempet); }
+.kk-lukk { border: 0; background: transparent; color: var(--tekst); font-size: 1.1rem; cursor: pointer; border-radius: 8px; padding: .2rem .45rem; }
+.kk-lukk:hover { background: var(--flate-2); }
+.kk-chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.kk-merkeknapp { font: 600 .82rem var(--font-ui); border-radius: 999px; padding: .25rem .65rem; border: 1.5px dashed color-mix(in srgb, var(--tekst) 45%, transparent); background: var(--flate); color: var(--tekst); cursor: pointer; }
+.kk-merkeknapp[aria-pressed="true"] { background: var(--mf, var(--kk-aksent)); border: 1.5px solid rgba(0,0,0,.35); color: #1a1a1a; }
+.kk-fravaerknapp[aria-pressed="true"] { --mf: #d9d9d9; text-decoration: line-through; }
+.kk-merkeknapp.kk-ny { border-style: dashed; color: var(--kk-aksent); }
+.kk-merkeknapp:focus-visible, .kk-ikonknapp:focus-visible, .kk-lenkeknapp:focus-visible, .kk-x:focus-visible, .kk-lukk:focus-visible { outline: 3px solid var(--kk-aksent); outline-offset: 2px; }
+.kk-popup-brytere { display: grid; gap: .3rem; margin-top: .6rem; border-top: 1px dashed var(--linje); padding-top: .5rem; }
+.kk-bryterfelt { display: flex; align-items: center; gap: .5rem; font-weight: 600; font-size: .92rem; cursor: pointer; }
+.kk-bryterfelt input { width: 1.15rem; height: 1.15rem; accent-color: var(--kk-aksent); }
+.kk-parliste { list-style: none; padding: 0; margin: 0 0 .4rem; font-size: .88rem; }
+.kk-parliste li { display: flex; align-items: center; gap: .3rem; }
+.kk-popup-knapper { display: flex; flex-wrap: wrap; gap: .3rem; }
+.kk-popup-bunn { margin-top: .5rem; border-top: 1px dashed var(--linje); padding-top: .5rem; }
+.kk-x { border: 0; background: transparent; color: var(--kk-rod); cursor: pointer; font-size: .85rem; padding: .1rem .3rem; border-radius: 6px; }
+/* Listevisning */
+.kk-listegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 1.2rem; align-items: start; }
+.kk-panel { background: var(--flate); border: 2px solid color-mix(in srgb, var(--tekst) 70%, transparent); border-radius: 18px; padding: .9rem 1.1rem 1.1rem; min-width: 0; font-family: var(--font-ui); }
+.kk-panel h2 { margin: 0 0 .1rem; font-size: 1.3rem; }
+.kk-panel h3 { margin: 1.1rem 0 .4rem; font-size: .82rem; text-transform: uppercase; letter-spacing: .07em; color: var(--tekst-dempet); }
+.kk-leggtil { display: flex; gap: .5rem; align-items: stretch; background: var(--bakgrunn); border: 2px solid var(--tekst); border-radius: 12px; padding: .35rem .35rem .35rem .7rem; }
+.kk-leggtil textarea { flex: 1; border: 0; background: transparent; color: var(--tekst); font: 1rem var(--font-ui); resize: vertical; min-height: 2.4rem; }
+.kk-leggtil textarea:focus { outline: none; }
+.kk-leggtil:focus-within { outline: 3px solid var(--kk-aksent); outline-offset: 2px; }
+.kk-elevliste { list-style: none; padding: 0; margin: .5rem 0 0; }
+.kk-elevrad { border-top: 1px dashed var(--linje); padding: .55rem 0; }
+.kk-elevtopp { display: flex; align-items: center; gap: .35rem; margin-bottom: .3rem; }
+.kk-nr { display: inline-grid; place-items: center; min-width: 1.6rem; height: 1.6rem; border-radius: 999px; background: var(--tekst); color: var(--flate); font-size: .8rem; font-weight: 800; }
+.kk-elevnavn { font-size: 1.02rem; }
+.kk-ikonknapp { border: 0; background: transparent; color: var(--tekst-dempet); cursor: pointer; border-radius: 6px; padding: .1rem .35rem; font-size: .95rem; }
+.kk-ikonknapp:hover { background: var(--flate-2); color: var(--tekst); }
+.kk-navnfelt { font: 600 1rem var(--font-ui); padding: .25rem .5rem; border: 1px solid var(--linje); border-radius: 8px; background: var(--flate); color: var(--tekst); min-width: 0; flex: 1; }
+.kk-parrad { display: flex; flex-wrap: wrap; gap: .3rem .5rem; align-items: center; margin-top: .35rem; font-size: .85rem; }
+.kk-parchip { display: inline-flex; align-items: center; gap: .2rem; background: var(--flate-2); border-radius: 999px; padding: .1rem .2rem .1rem .6rem; }
+.kk-lenkeknapp { border: 0; background: transparent; color: #b5481a; font: 700 .85rem var(--font-ui); cursor: pointer; text-decoration: underline; padding: .1rem; }
+:root[data-tema="mork"] .kk-lenkeknapp { color: #ff9e6e; }
+.kk-nypar { display: inline-flex; flex-wrap: wrap; gap: .3rem; align-items: center; }
+.kk-nypar select { font: inherit; padding: .25rem .4rem; border-radius: 8px; border: 1px solid var(--linje); background: var(--flate); color: var(--tekst); max-width: 12rem; }
+.kk-tom { color: var(--tekst-dempet); font-style: italic; }
+.kk-regelliste { list-style: none; padding: 0; margin: .4rem 0 0; }
+.kk-regelliste li { display: flex; justify-content: space-between; align-items: center; gap: .6rem; border-top: 1px dashed var(--linje); padding: .4rem 0; font-size: .92rem; }
+.kk-st { flex: none; font-size: .78rem; font-weight: 800; border-radius: 999px; padding: .1rem .6rem; border: 1.5px solid; }
+.kk-st-holdt { color: #1f6b3f; background: #e2f4e8; border-color: #8fc9a3; }
+.kk-st-brutt { color: #9e2b20; background: #fbe3df; border-color: #e5998f; }
+.kk-st-nesten { color: #7a5300; background: #fff1cc; border-color: #e6c26a; }
+.kk-st-venter { color: var(--tekst-dempet); background: var(--flate-2); border-color: var(--linje); }
+.kk-prefs { display: grid; gap: .55rem; }
+.kk-pref { display: flex; gap: .6rem; align-items: flex-start; cursor: pointer; }
+.kk-pref input { margin-top: .2rem; width: 1.15rem; height: 1.15rem; accent-color: var(--kk-aksent); flex: none; }
+.kk-pref small, .kk-merkeliste small { display: block; color: var(--tekst-dempet); font-size: .82rem; }
+.kk-merkeliste { list-style: none; padding: 0; margin: 0; }
+.kk-merkeliste li { display: flex; align-items: center; gap: .55rem; border-top: 1px dashed var(--linje); padding: .4rem 0; }
+.kk-merkeliste li > span { flex: 1; }
+.kk-prikk { width: 1.3rem; height: 1.3rem; font-size: .75rem; border-radius: 999px; flex: none; }
+.kk-merkeskjema { background: color-mix(in srgb, #f2c94c 12%, var(--flate)); border: 2px solid var(--tekst); border-radius: 14px; padding: .7rem .9rem; margin-top: .6rem; }
+.kk-merkeskjema h4 { margin: 0 0 .5rem; }
+.kk-virkninger, .kk-farger { border: 0; padding: 0; margin: 0 0 .3rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.kk-virkninger legend, .kk-farger legend { font-weight: 700; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; color: var(--tekst-dempet); margin-bottom: .3rem; padding: 0; }
+.kk-virkninger label { border: 1.5px solid var(--linje); border-radius: 10px; padding: .3rem .6rem; cursor: pointer; background: var(--flate); font-weight: 600; font-size: .88rem; }
+.kk-virkninger label:has(input:checked) { background: #f2c94c; border-color: #b58f1f; color: #1a1a1a; }
+.kk-virkninger input, .kk-farger input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.kk-virkninger label:has(input:focus-visible), .kk-farger label:has(input:focus-visible) { outline: 3px solid var(--kk-aksent); outline-offset: 2px; }
+.kk-farger label { cursor: pointer; border-radius: 999px; }
+.kk-farger span { display: block; width: 1.8rem; height: 1.8rem; border-radius: 999px; background: var(--mf); border: 2px solid rgba(0,0,0,.2); }
+.kk-farger label:has(input:checked) span { border: 3px solid var(--tekst); box-shadow: 0 0 0 2px var(--flate) inset; }
+.kk-kortfelt input { max-width: 6rem; }
+/* Redigering av rommet */
+.kk-redigerpanel { background: var(--flate); border: 2px solid color-mix(in srgb, var(--tekst) 70%, transparent); border-radius: 18px; padding: .7rem 1rem; margin-bottom: .8rem; font-family: var(--font-ui); }
+.kk-rp-tittel { margin: 0 0 .5rem; font-size: 1.15rem; }
+.kk-rad { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; margin: .45rem 0; }
+.kk-etikett { font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--tekst-dempet); }
+.kk-oppsettknapper { display: flex; flex-wrap: wrap; gap: .3rem; }
+.kk-oppsettknapper button { font: 600 .88rem var(--font-ui); border: 1.5px solid var(--linje); border-radius: 10px; background: var(--flate); color: var(--tekst); padding: .35rem .65rem; cursor: pointer; }
+.kk-oppsettknapper button[aria-pressed="true"] { background: #f2c94c; border-color: #b58f1f; color: #1a1a1a; }
+.kk-oppsettknapper button:focus-visible { outline: 3px solid var(--kk-aksent); outline-offset: 2px; }
+.kk-typeinfo { font-size: .88rem; background: var(--bakgrunn); border-radius: 10px; padding: .35rem .8rem; margin: .4rem 0; }
+.kk-typeinfo p { margin: .2rem 0; }
+.kk-pluss { color: #2e7d4f; font-weight: 800; } .kk-minus { color: #b03a2e; font-weight: 800; margin-left: .4rem; }
+.kk-tall { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+.kk-tall .cs-felt { flex: 1 1 9rem; margin-bottom: .3rem; }
+.kk-tall input[type=number] { max-width: 7rem; }
+.kk-blokker { display: grid; grid-template-columns: minmax(7rem, 1.4fr) repeat(3, minmax(3.5rem, 1fr)); gap: .35rem .5rem; align-items: center; font-size: .9rem; margin: .3rem 0; flex: 1 1 100%; }
+.kk-blokker > span:nth-child(-n+4) { font-weight: 700; text-align: center; }
+.kk-blokker input { width: 100%; box-sizing: border-box; font: inherit; padding: .35rem .4rem; border: 1px solid var(--linje); border-radius: 6px; background: var(--flate); color: var(--tekst); text-align: center; }
+.kk-hjelp summary { cursor: pointer; font-weight: 700; padding: .3rem 0; }
+.kk-forslag { font-size: .92rem; }
+.kk-steg { display: inline-flex; align-items: center; gap: .3rem; font-size: .9rem; }
+.kk-steg button { font: 800 1rem var(--font-ui); width: 1.9rem; height: 1.9rem; border-radius: 8px; border: 1.5px solid var(--linje); background: var(--flate); color: var(--tekst); cursor: pointer; }
+.kk-steg button:focus-visible { outline: 3px solid var(--kk-aksent); outline-offset: 2px; }
+.kk-steg output { min-width: 1.6rem; text-align: center; font-weight: 800; }
+.kk-valgtinfo { font-size: .88rem; }
+/* Klasser og fil */
+.kk-dialog { border: 2px solid var(--tekst); border-radius: 18px; padding: 0; width: min(40rem, calc(100vw - 2rem)); background: var(--flate); color: var(--tekst); }
+.kk-dialog::backdrop { background: rgba(0,0,0,.45); }
+.kk-dialoginnhold { padding: 1rem 1.2rem 1.2rem; font-family: var(--font-ui); }
+.kk-dialoginnhold h3 { margin: 1.2rem 0 .3rem; }
+.kk-klasseliste { list-style: none; padding: 0; margin: .8rem 0; display: grid; gap: .5rem; }
+.kk-klasseliste li { border: 1.5px solid var(--linje); border-radius: 12px; padding: .5rem .7rem; }
+.kk-klasseliste li.kk-aktiv { border-color: #d9a92b; background: color-mix(in srgb, #f2c94c 16%, var(--flate)); }
+.kk-klassenavn { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-bottom: .35rem; }
+.kk-klasseknapper { display: flex; flex-wrap: wrap; gap: .3rem; }
+.kk-fare { background: var(--kk-rod) !important; border-color: var(--kk-rod) !important; color: #fff !important; }
+.kk-tips li { margin-bottom: .35rem; }
+/* Tavlevisning */
+.kk-tavlelinje { display: none; }
+body.kk-tavlemodus .kk-app { position: fixed; inset: 0; z-index: 1000; margin: 0; background: var(--bakgrunn); overflow: auto; padding: .8rem 1.5rem 1.2rem; }
+body.kk-tavlemodus .kk-tavlelinje { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .6rem; font-family: var(--font-ui); font-size: 1.1rem; }
+body.kk-tavlemodus .kk-topplinje, body.kk-tavlemodus #kk-banner, body.kk-tavlemodus .kk-verktoy, body.kk-tavlemodus .kk-hint, body.kk-tavlemodus #kk-brudd, body.kk-tavlemodus .kk-status, body.kk-tavlemodus #kk-skuff, body.kk-tavlemodus .kk-melding, body.kk-tavlemodus .kk-popup { display: none !important; }
+body.kk-tavlemodus .kk-rom { max-width: min(100%, calc((100vh - 6rem) * 1.5)); }
+body.kk-tavlemodus .kk-sete { cursor: default; font-size: clamp(.6rem, 1.8cqw, 1.3rem); }
+/* Utskrift */
+@media print {
+  body.kk-utskrift .kk-hode, body.kk-utskrift .le-del, body.kk-utskrift .brodsmuler, body.kk-utskrift .kk-topplinje, body.kk-utskrift #kk-banner, body.kk-utskrift .kk-verktoy, body.kk-utskrift .kk-hint, body.kk-utskrift #kk-brudd, body.kk-utskrift .kk-status, body.kk-utskrift #kk-skuff, body.kk-utskrift .kk-melding, body.kk-utskrift .kk-popup, body.kk-utskrift #kk-redigerpanel { display: none !important; }
+  body.kk-utskrift .kk-tavlelinje { display: block !important; }
+  .kk-rom { max-width: 100%; } .kk-sete { background: #fff !important; color: #000 !important; } .kk-flate { background: #fff !important; }
+}
+@media (max-width: 640px) {
+  .kk-topplinje .knapp { font-size: .85rem; padding: .4rem .6rem; }
+  .kk-sete { font-size: clamp(.42rem, 2.4cqw, .8rem); padding: 0 1px; border-width: 1.5px; border-bottom-width: 3px; }
+  .kk-segment > span:first-child { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .kk-sete { transition: none; } }
 
 /* ---------- Tavleskjermen (tavleskjerm.html) ---------- */
 .ts-skjerm { display: flex; flex-direction: column; margin: 1rem 0 2rem; border: 1px solid var(--linje); border-radius: var(--radius); overflow: hidden; background: var(--flate); }

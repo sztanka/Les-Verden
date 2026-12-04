@@ -63,7 +63,7 @@ const legg = (k, t, u, s, x, f) => I.push({ k, t: ren(t), u, s: kort(s), x: ren(
   ["Sosiogram", "sosiogram.html", "For læreren: kartlegg positive relasjoner i klassen og få gruppeforslag.", "sosiogram relasjoner klassemiljø venner grupper lærer"],
   ["Gruppetrekker", "gruppetrekker.html", "For læreren: tilfeldige grupper med fravær, regler og roller.", "gruppetrekker grupper tilfeldig team generator lærer"],
   ["Navnehjulet", "navnehjul.html", "For læreren: snurr et lykkehjul for å trekke navn, temaer eller spørsmål.", "navnehjul lykkehjul wheel of names trekk navn tilfeldig lærer"],
-  ["Klassekart", "klassekart.html", "For læreren: lag klassekart med regler for hvem som skal sitte hvor.", "klassekart plassering pulter bordplassering lærer"],
+  ["Klassekart", "klassekart.html", "For læreren: lag klassekart med merker og regler for hvem som skal sitte hvor – stokk om, lås, angre og vis på tavla.", "klassekart plassering pulter bordplassering lærer seating chart stokk"],
   ["Tavleskjermen", "tavleskjerm.html", "For læreren: nedtelling, lydmåler, arbeidssymboler, dagens plan og mer på tavla.", "tavleskjerm classroomscreen timer nedtelling lydmåler trafikklys plan lærer"],
   ["Lesbarhetsmåleren", "lesbarhet.html", "For læreren: finn LIX, lange setninger og vanskelige ord i en tekst.", "lesbarhet lix lesbarhetsindeks tilpasning flesch tekst lærer"],
   ["Vurderingsgenerator", "vurderingsgenerator.html", "For læreren: velg tema, form, organisering og vurderingstype – få et ferdig oppgavedokument med læringsmål, problemstillinger, krav og vurderingsmatrise.", "vurdering vurderingsgenerator oppgave oppgavetekst vurderingsmatrise matrise kriterier fagtekst presentasjon podkast plakat fagsamtale tilpasset tverrfaglig tilbakemelding lærer"],
