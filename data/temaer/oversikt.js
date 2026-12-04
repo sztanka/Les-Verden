@@ -1514,7 +1514,7 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 8,
     tittel: "Identitet og sosialisering – hvem er jeg?",
-    kort: "Familie, venner, skole og sosiale medier former hvem vi blir. Om normer, roller og kjønnsroller.",
+    kort: "Hvem er jeg – og hvem har formet meg? Om identitet, sosialisering, normer og roller, kjønn, etnisitet og stereotypier – med en bro til American Born Chinese.",
     bilde: "assets/bilder/unsplash-1509029032154-54ba8b3216d4.jpg",
     bildeAlt: "En person med briller som ser ut gjennom et vindu",
     kreditt: "Laurenz Kleinheider",
