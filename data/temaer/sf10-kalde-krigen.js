@@ -532,6 +532,7 @@ window.LV.tema = {
   },
   "kobletTil": [
     "sf10-andre-verdenskrig",
+    "sf9-russiske-revolusjonen",
     "sf10-fn-menneskerettigheter",
     "sf10-norge-etter-1945",
     "sf10-demokrati-diktatur",

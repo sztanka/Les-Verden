@@ -828,7 +828,7 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 9,
     tittel: "Den russiske revolusjonen",
-    kort: "Fra tsar til kommunisme – revolusjonen i 1917 og fødselen av Sovjetunionen.",
+    kort: "Fra tsarens enevelde til Lenins revolusjon og Stalins diktatur – 1905, 1917, borgerkrigen, femårsplaner, terror og Gulag, og hvordan revolusjonen preget verdenskrigene og den kalde krigen.",
     sted: { navn: "St. Petersburg", lat: 59.94, lon: 30.31 },
     bilde: "assets/bilder/unsplash-1609192604404-8574f77e5f5a.jpg",
     bildeAlt: "Palassplassen i St. Petersburg om kvelden",
@@ -838,7 +838,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Oktoberrevolusjonen skjedde i november etter vår kalender, fordi Russland brukte en eldre kalender.",
-      "Byen St. Petersburg har hatt tre navn: Petrograd fra 1914 og Leningrad fra 1924 til 1991."
+      "Byen St. Petersburg har hatt tre navn: Petrograd fra 1914 og Leningrad fra 1924 til 1991.",
+      "Lev Trotskij, en av lederne av revolusjonen, bodde i Norge i 1935–1936."
     ]
   },
   {

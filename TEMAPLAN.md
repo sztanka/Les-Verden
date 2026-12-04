@@ -55,7 +55,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Nasjonale minoriteter (`sf9-nasjonale-minoriteter`) – jøder, kvener/norskfinner, rom, romanifolket/taterne, skogfinner
 - [x] Titanic – et samfunn i miniatyr (`sf9-titanic`) – kortere tema: overgangen til 1900-tallet, modernisering og klasseskiller ↔ filmen *Titanic*
 - [x] Første verdenskrig (`sf9-forste-verdenskrig`) – det største historietemaet på 9. trinn: årsak og konsekvens, MANI, skuddene i Sarajevo, julikrisen, jubel, krigens gang, Versailles ↔ filmen *1917*
-- [x] Den russiske revolusjonen (`sf9-russiske-revolusjonen`)
+- [x] Den russiske revolusjonen (`sf9-russiske-revolusjonen`) – utvidet desember 2026 til stort tema i fem deler (17 avsnitt): tsarens Russland (riket, bøndene, arbeiderne og Marx, 1905), 1917 (krigen, februar, dobbeltmakt, oktober), fra revolusjon til diktatur (forsamlingen og Brest-Litovsk, borgerkrigen, Kronstadt/NEP/Sovjetunionen), Stalins Sovjetunion (maktkampen og Trotskij i Norge, femårsplaner og Holodomor, terror og Gulag) og revolusjonen og verden (kommunismen, fra verdenskrig til kald krig, historie og propaganda) ↔ *Første verdenskrig*, *Mellomkrigstiden*, *Andre verdenskrig*, *Den kalde krigen*
 - [x] Næringsveier (`sf9-naeringsveier`)
 - [x] Globalisering (`sf9-globalisering`)
 - [x] Fattigdom og ulikhet (`sf9-fattigdom-ulikhet`)

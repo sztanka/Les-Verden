@@ -91,7 +91,7 @@ LV.kompetansemal = {
     "sf9-nasjonale-minoriteter": ["s10", "s9", "s13", "s3"],
     "sf9-titanic": ["s5", "s7"],
     "sf9-forste-verdenskrig": ["s7", "s4", "s3"],
-    "sf9-russiske-revolusjonen": ["s5", "s7"],
+    "sf9-russiske-revolusjonen": ["s5", "s7", "s3", "s8"],
     "sf9-naeringsveier": ["s4", "s12", "s11"],
     "sf9-globalisering": ["s4", "s6", "s11"],
     "sf9-fattigdom-ulikhet": ["s6", "s12"],
