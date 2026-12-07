@@ -217,7 +217,7 @@
         h += '<figure class="tv-video"><div class="tv-ramme"><button type="button" class="tv-spill" data-video="' + vi + '"><span aria-hidden="true">▶</span> ' +
           (en ? "Play video" : "Spill av video") + '<small>' + LV.esc(v.tittel) + "</small></button></div><figcaption>" +
           (v.tekst ? LV.esc(v.tekst) + " " : "") + '<span class="tv-kilde">' + LV.esc(v.kilde || kilde.navn) + " · " +
-          (en ? "The video is loaded from " + kilde.navn + " only when you press play." : "Videoen hentes fra " + kilde.navn + " først når du trykker på den.") + "</span></figcaption></figure>";
+          (en ? "The video is loaded from " + kilde.navn + " only when you press play." : "Videoen hentes fra " + kilde.navn + " først når du trykker på den.") + "</span>" + vpLenke(kilde.src, v.tittel, en) + "</figcaption></figure>";
       });
       // Lydfil til avsnittet: a.lyd = { fil, tittel, kreditt, lisens, kilde, tekst }. Filen ligger i assets/lyd/ og hentes først ved avspilling.
       if (a.lyd && a.lyd.fil) {
@@ -451,6 +451,11 @@
     "static.nrk.no": "NRK", "tv.nrk.no": "NRK", "www.nrk.no": "NRK", "nrk.no": "NRK",
     "ndla.no": "NDLA", "www.ndla.no": "NDLA", "players.brightcove.net": "NDLA (Brightcove)"
   };
+  // Lenke til «Video med pauser» for YouTube-videoer (for læreren)
+  function vpLenke(src, tittel, en) {
+    const m = String(src || "").match(/youtube-nocookie\.com\/embed\/([\w-]{11})/); if (!m) return "";
+    return ' <a class="tv-vplenke" href="video.html#v=' + m[1] + "&t=" + encodeURIComponent(tittel || "") + (en ? "&l=en" : "") + '">🎬 ' + (en ? "Show in class with pauses" : "Vis i klassen med pauser") + "</a>";
+  }
   function videoKilde(v) {
     if (v.youtube && /^[\w-]{6,20}$/.test(v.youtube))
       return { src: "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(v.youtube) + "?autoplay=1&rel=0", navn: "YouTube" };

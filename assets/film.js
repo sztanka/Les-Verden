@@ -109,7 +109,7 @@
     h += '<div class="fo-innhold"' + (en ? ' lang="en"' : "") + ">";
     // Trailer
     h += '<section class="fo-trailer" aria-labelledby="trailer-tittel"><h2 id="trailer-tittel">' + t.trailer + "</h2>" + (f.youtube ?
-      '<div class="fo-video" id="fo-video" style="--a:' + f.farger[0] + ";--b:" + f.farger[1] + '"><button class="fo-spill" id="fo-spill" type="button"><span aria-hidden="true">▶</span> ' + t.spill.replace("▶ ", "") + "</button></div><p class=\"fo-personvern\">" + t.personvern + "</p>" :
+      '<div class="fo-video" id="fo-video" style="--a:' + f.farger[0] + ";--b:" + f.farger[1] + '"><button class="fo-spill" id="fo-spill" type="button"><span aria-hidden="true">▶</span> ' + t.spill.replace("▶ ", "") + "</button></div><p class=\"fo-personvern\">" + t.personvern + ' <a href="video.html#v=' + encodeURIComponent(f.youtube) + "&t=" + encodeURIComponent(t.trailer + ": " + f.tittel) + (en ? "&l=en" : "") + '">🎬 ' + (en ? "Show in class with pauses" : "Vis i klassen med pauser") + "</a></p>" :
       '<p><a class="knapp" href="https://www.youtube.com/results?search_query=' + encodeURIComponent(f.tittel + " " + f.ar + " official trailer") + '" target="_blank" rel="noopener">' + t.sok + "</a></p>") + "</section>";
     // Sammendrag
     h += '<section aria-labelledby="om-tittel"><h2 id="om-tittel">' + t.handler + "</h2>" + d.sammendrag.map(p => "<p>" + fmt(p) + "</p>").join("") +
