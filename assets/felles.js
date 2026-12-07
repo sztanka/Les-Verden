@@ -191,7 +191,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261207a";
+  LV.versjon = "20261207b";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -387,6 +387,7 @@ window.LV = window.LV || {};
           ["video.html", "🎬", "Video med pauser", "YouTube med spørsmål før, underveis og etterpå"],
           ["forventningsplakat.html", "🪧", "Forventningsplakat", "Lydnivå og forventninger på tavla"],
           ["klassekart.html", "🪑", "Klassekart", "Hvem sitter hvor – med regler"],
+          ["ordet.html", "🙋", "Ordet rundt", "Hvem har sagt noe – og hvem har du ikke hørt?"],
           ["gruppetrekker.html", "🎲", "Gruppetrekker", "Tilfeldige grupper og trekk en elev"],
           ["navnehjul.html", "🎡", "Navnehjulet", "Snurr hjulet og trekk med spenning"],
           ["sosiogram.html", "🕸️", "Sosiogram", "Relasjoner og grupper i klassen"],
