@@ -436,7 +436,7 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "15,000+ years ago", tekst: "People from Siberia have settled in North America." },
+    { dato: "By c. 13,000 BCE", tekst: "People from Siberia have settled in North America." },
     { dato: "c. 1050–1200", tekst: "Cahokia on the Mississippi is the largest town north of Mexico." },
     { dato: "1100s–1600s", tekst: "The Haudenosaunee form a league under the Great Law of Peace (the exact date is uncertain)." },
     { dato: "1492", tekst: "Columbus reaches the Caribbean and calls the people «Indians»." },

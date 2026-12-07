@@ -1,7 +1,8 @@
 /* =========================================================
    Les verden – felles tidslinje
    Samler feltet «tidslinje» fra alle temaene, sorterer etter dato
-   og deler inn i perioder. Like hendelser fra flere temaer slås sammen.
+   og deler inn i perioder. Like hendelser fra flere temaer slås sammen
+   (LV.slaSammenHendelser i samle.js).
    ========================================================= */
 
 (function () {
@@ -30,17 +31,8 @@
       });
     });
     liste.sort((a, b) => a.nokkel - b.nokkel);
-
-    // Slå sammen samme hendelse fra flere temaer (samme dato, samme språk, lik tekst)
-    const ut = [];
-    liste.forEach(h => {
-      const lik = ut.find(u => u.nokkel === h.nokkel && u.sprak === h.sprak && LV.likhet(u.tekst, h.tekst) >= 0.4);
-      if (lik) {
-        if (h.tekst.length > lik.tekst.length) { lik.tekst = h.tekst; lik.dato = h.dato; }
-        h.temaer.forEach(t => { if (!lik.temaer.some(x => x.id === t.id)) lik.temaer.push(t); });
-      } else ut.push(h);
-    });
-    return ut;
+    // Samme hendelse fra flere temaer (også på tvers av norsk og engelsk) blir ett punkt
+    return LV.slaSammenHendelser(liste);
   }
 
   function passer(h) {

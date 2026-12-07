@@ -427,7 +427,7 @@ window.LV.tema = {
 
   tidslinje: [
     { dato: "ca. 10 000 fvt.", tekst: "Rundt fire millioner mennesker lever på jorda. Jordbruket begynner å spre seg." },
-    { dato: "ca. år 1", tekst: "Jordas befolkning er rundt 200 millioner." },
+    { dato: "ca. år 1 evt.", tekst: "Jordas befolkning er rundt 200 millioner." },
     { dato: "1300-tallet", tekst: "Svartedauden fører til at folketallet i Europa og Asia synker kraftig." },
     { dato: "1769", tekst: "Den første folketellingen i Norge: 723 618 innbyggere." },
     { dato: "1798", tekst: "Thomas Malthus advarer om at befolkningen vil vokse raskere enn matproduksjonen." },

@@ -83,8 +83,8 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "793", tekst: "Vikings attack the monastery on Lindisfarne. The Viking Age in England begins." },
-    { dato: "865", tekst: "A large Viking army lands in England, and many Scandinavians later settle there." },
+    { dato: "793 CE", tekst: "Vikings attack the monastery on Lindisfarne. The Viking Age in England begins." },
+    { dato: "865 CE", tekst: "A large Viking army lands in England, and many Scandinavians later settle there." },
     { dato: "1016", tekst: "Cnut the Great becomes king of England, and later of Denmark and Norway too." },
     { dato: "1066", tekst: "Harald Hardrada of Norway is killed at Stamford Bridge. Weeks later, William the Conqueror wins the Battle of Hastings." },
     { dato: "1755", tekst: "Samuel Johnson publishes his famous Dictionary of the English Language." },

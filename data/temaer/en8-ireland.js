@@ -74,8 +74,8 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "c. 432", tekst: "St Patrick begins spreading Christianity in Ireland, according to tradition." },
-    { dato: "c. 841", tekst: "Vikings found a settlement at Dublin." },
+    { dato: "c. 432 CE", tekst: "St Patrick begins spreading Christianity in Ireland, according to tradition." },
+    { dato: "c. 841 CE", tekst: "Vikings found a settlement at Dublin." },
     { dato: "1169", tekst: "Anglo-Norman knights invade Ireland. English rule begins." },
     { dato: "1845–1852", tekst: "The Great Famine: about one million die, and about two million emigrate." },
     { dato: "1916", tekst: "The Easter Rising in Dublin." },

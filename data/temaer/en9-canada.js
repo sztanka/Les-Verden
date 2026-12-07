@@ -85,7 +85,7 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "ca. 1000", tekst: "Vikings build a settlement at L’Anse aux Meadows in Newfoundland." },
+    { dato: "c. 1000 CE", tekst: "Vikings build a settlement at L’Anse aux Meadows in Newfoundland." },
     { dato: "1534", tekst: "The French explorer Jacques Cartier reaches the St Lawrence River." },
     { dato: "1759", tekst: "The British defeat the French at Quebec." },
     { dato: "1.7.1867", tekst: "The Dominion of Canada is formed – today Canada Day." },

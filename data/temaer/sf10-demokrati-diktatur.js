@@ -76,7 +76,7 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "ca. 500 f.Kr.", tekst: "Demokratiet oppstår i bystaten Athen." },
+    { dato: "ca. 500 fvt.", tekst: "Demokratiet oppstår i bystaten Athen." },
     { dato: "17.5.1814", tekst: "Norges grunnlov." },
     { dato: "1898", tekst: "Alle menn i Norge får stemmerett." },
     { dato: "1913", tekst: "Kvinner i Norge får allmenn stemmerett." },
@@ -158,7 +158,7 @@ window.LV.tema = {
   ],
 
   kontroller: [
-    "Athen: demokrati fra ca. 500-tallet f.Kr. (ca. 2500 år siden).",
+    "Athen: demokrati fra ca. 500-tallet fvt. (ca. 2500 år siden).",
     "Montesquieu: maktfordelingsprinsippet (1748).",
     "Nord-Korea: Kim-familien har styrt siden 1948.",
     "Påstanden om at flere lever i autokratier enn demokratier bygger på V-Dem (Democracy Report) – sjekk siste rapport.",

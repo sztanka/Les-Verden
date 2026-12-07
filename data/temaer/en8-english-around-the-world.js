@@ -74,8 +74,8 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "c. 450", tekst: "Angles, Saxons and Jutes settle in Britain and bring the language that becomes Old English." },
-    { dato: "793", tekst: "Vikings attack the monastery at Lindisfarne – the start of the Viking Age in England." },
+    { dato: "c. 450 CE", tekst: "Angles, Saxons and Jutes settle in Britain and bring the language that becomes Old English." },
+    { dato: "793 CE", tekst: "Vikings attack the monastery at Lindisfarne – the start of the Viking Age in England." },
     { dato: "1066", tekst: "The Normans conquer England at the Battle of Hastings, and French influences English." },
     { dato: "1476", tekst: "William Caxton brings the printing press to England." },
     { dato: "c. 1600", tekst: "William Shakespeare writes his plays in Early Modern English." },

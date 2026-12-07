@@ -678,7 +678,7 @@ window.LV.kartspill = [
      532.1,
      118.4
     ],
-    "info": "Roma, Italia. Romersk amfiteater fra år 80 e.Kr."
+    "info": "Roma, Italia. Romersk amfiteater fra år 80 evt."
    },
    {
     "id": "lm:Akropolis",

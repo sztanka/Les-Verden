@@ -73,7 +73,7 @@
     return ut;
   }
   const lenke = (kode, modus) => location.href.split(/[?#]/)[0] + modus + "#" + kode;
-  const arTekst = y => { const n = parseInt(y, 10); return isNaN(n) ? "" : n < 0 ? -n + " f.Kr." : String(n); };
+  const arTekst = y => { const n = parseInt(y, 10); return isNaN(n) ? "" : n < 0 ? -n + " fvt." : String(n); };
   const hode = t => '<nav class="brodsmuler" aria-label="Brødsmuler"><a href="index.html">Forside</a> › <a href="spill.html">Spill</a> › <a href="lag.html">Lag selv</a>' + (t ? " › " + esc(t) : "") + "</nav>";
 
   // ---------- Oversikt ----------
@@ -100,7 +100,7 @@
       '<header class="sidehode"><p class="overlinje">Lag selv</p><h1><span aria-hidden="true">' + T.ikon + "</span> Lag " + T.navn.toLowerCase() + "</h1></header>" +
       '<div class="lg-hode"><label class="lg-felt lg-tittel" for="lg-ti"><span>Tittel</span><input type="text" id="lg-ti" maxlength="100" placeholder="For eksempel: Den kalde krigen" autocomplete="off"></label>' +
       '<fieldset class="lg-sprak"><legend>Språk</legend><label><input type="radio" name="lg-l" value="nb"> Norsk</label><label><input type="radio" name="lg-l" value="en"> Engelsk</label></fieldset></div>' +
-      '<p class="mu-intro">' + (type === "tid" ? "Skriv årstall som tall. Bruk minus for år før vår tidsregning: −490 blir «490 f.Kr.». Rekkefølgen ordnes automatisk." : type === "quiz" ? "Skriv spørsmålet, minst to svaralternativer, og velg hvilket som er riktig. Alternativene blandes når quizen spilles." : "Skriv ordet eller begrepet på forsiden og forklaringen på baksiden.") + " Ikke skriv navn eller personlige opplysninger.</p>" +
+      '<p class="mu-intro">' + (type === "tid" ? "Skriv årstall som tall. Bruk minus for år før vår tidsregning: −490 blir «490 fvt.». Rekkefølgen ordnes automatisk." : type === "quiz" ? "Skriv spørsmålet, minst to svaralternativer, og velg hvilket som er riktig. Alternativene blandes når quizen spilles." : "Skriv ordet eller begrepet på forsiden og forklaringen på baksiden.") + " Ikke skriv navn eller personlige opplysninger.</p>" +
       '<ol class="lg-liste" id="lg-liste"></ol><p><button type="button" class="knapp" id="lg-ny">➕ Legg til ' + T.enhet.toLowerCase() + '</button> <span class="lg-antall" id="lg-antall"></span></p>' +
       '<section class="lg-del" aria-labelledby="lg-del-h"><h2 id="lg-del-h">🔗 Prøv og del</h2><p class="lg-feil" id="lg-feil" role="alert"></p>' +
       '<label class="lg-felt" for="lg-lenke"><span>Lenke til ' + T.navn.toLowerCase() + 'en – kopier og del</span><input type="text" id="lg-lenke" readonly></label>' +
@@ -239,7 +239,7 @@
 
   function tidslinje(d) {
     const en = d.l === "en", sortert = d.q.slice().sort((a, b) => parseInt(a.y, 10) - parseInt(b.y, 10));
-    const ar = y => { const n = parseInt(y, 10); return isNaN(n) ? "" : n < 0 ? -n + (en ? " BC" : " f.Kr.") : String(n); };
+    const ar = y => { const n = parseInt(y, 10); return isNaN(n) ? "" : n < 0 ? -n + (en ? " BCE" : " fvt.") : String(n); };
     $("lg-vis").innerHTML = '<div class="lg-faner" role="group" aria-label="' + (en ? "View" : "Visning") + '"><button type="button" class="knapp liten" data-fane="se" aria-pressed="true">📅 ' + (en ? "Timeline" : "Se tidslinja") + '</button><button type="button" class="knapp liten" data-fane="sorter" aria-pressed="false">🔀 ' + (en ? "Put the events in order" : "Sorter hendelsene") + '</button></div><div id="lg-fane"></div>';
     function se() { $("lg-fane").innerHTML = '<ol class="lg-tidslinje">' + sortert.map(x => '<li><span class="lg-ar">' + esc(ar(x.y)) + '</span><div><h2 class="lg-hendelse">' + esc(x.n) + "</h2>" + (x.b ? "<p>" + esc(x.b) + "</p>" : "") + "</div></li>").join("") + "</ol>"; }
     function sorter() {

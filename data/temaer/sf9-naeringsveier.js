@@ -78,8 +78,8 @@ window.LV.tema = {
     { dato: "ca. 1850", tekst: "Rundt tre av fire nordmenn arbeider i jordbruk, skogbruk og fiske." },
     { dato: "1905–1911", tekst: "Norsk Hydro bygger kraftverk og kunstgjødselfabrikk på Notodden og Rjukan." },
     { dato: "1969", tekst: "Olje blir funnet på Ekofisk-feltet i Nordsjøen." },
-    { dato: "1971", tekst: "Oljeproduksjonen på Ekofisk starter." },
     { dato: "1970-tallet", tekst: "Det moderne lakseoppdrettet tar av langs norskekysten." },
+    { dato: "1971", tekst: "Oljeproduksjonen på Ekofisk starter." },
     { dato: "1990", tekst: "Statens petroleumsfond (oljefondet) blir opprettet." }
   ],
 

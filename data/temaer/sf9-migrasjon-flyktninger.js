@@ -104,8 +104,8 @@ window.LV.tema = {
   tidslinje: [
     { dato: "1685", tekst: "Titusenvis av franske protestanter (hugenotter) flykter fra Frankrike etter at de mister retten til å utøve sin tro." },
     { dato: "1825", tekst: "Sluppen «Restauration» seiler fra Stavanger til New York. Starten på den store utvandringen fra Norge." },
-    { dato: "1960-tallet", tekst: "De første arbeidsinnvandrerne fra Jugoslavia, Tyrkia og Pakistan kommer til Norge." },
     { dato: "1951", tekst: "FNs flyktningkonvensjon blir vedtatt." },
+    { dato: "1960-tallet", tekst: "De første arbeidsinnvandrerne fra Jugoslavia, Tyrkia og Pakistan kommer til Norge." },
     { dato: "1970-tallet", tekst: "Arbeidsinnvandrere fra blant annet Pakistan, Tyrkia og Marokko kommer til Norge." },
     { dato: "1975", tekst: "Norge innfører innvandringsstopp for arbeidsinnvandrere fra land utenfor Norden." },
     { dato: "1979", tekst: "Båtflyktninger fra Vietnam kommer til Norge." },

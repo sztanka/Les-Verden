@@ -280,8 +280,8 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "ca. 400 f.Kr.", tekst: "Sokrates utfordrer folk i Athen til å tenke kritisk over det de tror de vet." },
-    { dato: "ca. 820", tekst: "Matematikeren al-Khwarizmi skriver om regnemetoder. Navnet hans gir oss ordet algoritme." },
+    { dato: "ca. 400 fvt.", tekst: "Sokrates utfordrer folk i Athen til å tenke kritisk over det de tror de vet." },
+    { dato: "ca. 820 evt.", tekst: "Matematikeren al-Khwarizmi skriver om regnemetoder. Navnet hans gir oss ordet algoritme." },
     { dato: "1450-tallet", tekst: "Boktrykkerkunsten gjør det mulig å spre tekster – og propaganda – raskt." },
     { dato: "1800-tallet", tekst: "Historikere som Leopold von Ranke utvikler den moderne kildekritikken." },
     { dato: "2016", tekst: "«Fake news» blir kåret til årets ord i Australia." },
@@ -291,7 +291,7 @@ window.LV.tema = {
   ],
 
   personer: [
-    { navn: "Sokrates", levde: "ca. 470–399 f.Kr.", rolle: "Gresk filosof", tekst: "Han gikk rundt i Athen og stilte folk spørsmål for å få dem til å tenke kritisk over det de trodde de visste. Han mente at den som vet at han ikke vet, er klokere enn den som tror han vet alt. Han ble dømt til døden for å ha «forført ungdommen»." },
+    { navn: "Sokrates", levde: "ca. 470–399 fvt.", rolle: "Gresk filosof", tekst: "Han gikk rundt i Athen og stilte folk spørsmål for å få dem til å tenke kritisk over det de trodde de visste. Han mente at den som vet at han ikke vet, er klokere enn den som tror han vet alt. Han ble dømt til døden for å ha «forført ungdommen»." },
     { navn: "Leopold von Ranke", levde: "1795–1886", rolle: "Tysk historiker", tekst: "Han regnes som en av grunnleggerne av moderne kildekritikk. Han mente at historikere skulle bygge på kilder som sto nær det som skjedde, og finne ut hvordan det egentlig var." }
   ],
 
@@ -393,7 +393,7 @@ window.LV.tema = {
   ],
 
   kontroller: [
-    "Sokrates ca. 470–399 f.Kr.; anklaget for å forderve ungdommen og for gudsbespottelse.",
+    "Sokrates ca. 470–399 fvt.; anklaget for å forderve ungdommen og for gudsbespottelse.",
     "Ranke 1795–1886 («wie es eigentlich gewesen»).",
     "TONE-modellen (SNL: kildekritikk): troverdighet, objektivitet, nøyaktighet, egnethet.",
     "«Fake news» årets ord 2016 hos Macquarie Dictionary (SNL). Faktisk.no startet 2017. Ordet deepfake fra 2017 (Reddit-bruker). ChatGPT lansert november 2022.",

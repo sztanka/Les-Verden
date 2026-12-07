@@ -147,7 +147,7 @@ window.LV.land = {
     "Over 500 språk (Ethnologue ca. 520).",
     "Over halvparten under 20 år? Medianalder ca. 18 – sjekk formuleringen.",
     "Nigeria kan passere USA i folketall rundt 2047–2050 (FN-prognoser) – sjekk.",
-    "Nok ca. 1500 f.Kr.–500 e.Kr.; Lagos britisk 1861; Benin-ekspedisjonen 1897; sammenslåing 1914 (navnet foreslått av Flora Shaw 1897).",
+    "Nok ca. 1500 fvt.–500 evt.; Lagos britisk 1861; Benin-ekspedisjonen 1897; sammenslåing 1914 (navnet foreslått av Flora Shaw 1897).",
     "Selvstendighet 1.10.1960; kupp januar og juli 1966; Biafra 30.5.1967–15.1.1970; 1–3 mill. døde.",
     "Norsk innsats: Kirkens Nødhjelp/Nordchurchaid luftbro til Biafra.",
     "Militærstyre til 29.5.1999; 2015: Jonathan tapte for Buhari.",

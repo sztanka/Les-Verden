@@ -455,7 +455,7 @@ window.LV.tema = {
 
   tidslinje: [
     { dato: "ca. 240 fvt.", tekst: "Den greske forskeren Eratosthenes regner ut jordas omkrets." },
-    { dato: "ca. 150", tekst: "Den greske geografen Ptolemaios lager kart med lengde- og breddegrader." },
+    { dato: "ca. 150 evt.", tekst: "Den greske geografen Ptolemaios lager kart med lengde- og breddegrader." },
     { dato: "1492", tekst: "Martin Behaim lager den eldste globusen som finnes i dag." },
     { dato: "1569", tekst: "Gerardus Mercator lager kartprojeksjonen som fortsatt brukes i mange kart." },
     { dato: "1751", tekst: "Grensen mellom Norge og Sverige blir fastsatt. Lappekodisillen sikrer samenes rett til å krysse grensen." },
@@ -585,7 +585,7 @@ window.LV.tema = {
 
   kontroller: [
     "Afrika ca. 30,4 mill. km², Grønland ca. 2,17 mill. km² → ca. 14 ganger. Russland ca. 17,1 mill. km² → Afrika «nesten dobbelt så stort».",
-    "Mercator 1569; Gall 1855; Peters 1973; Ptolemaios ca. 150 e.Kr.; Behaim 1492 (SNL); Krates ca. 150 fvt. (SNL: «Kratos»); Eratosthenes ca. 240 fvt.",
+    "Mercator 1569; Gall 1855; Peters 1973; Ptolemaios ca. 150 evt.; Behaim 1492 (SNL); Krates ca. 150 fvt. (SNL: «Kratos»); Eratosthenes ca. 240 fvt.",
     "SNL meridian-artikkelen sier at nullmeridianen «også er kjent som den internasjonale datolinjen» – det er feil og er ikke brukt.",
     "Breddegrad ca. 111 km (SNL: 110,6–111,7). Lindesnes ca. 58° N, Nordkapp ca. 71° N → ca. 13 grader ≈ 1 450 km. Lengdegrad i Oslo: 111 × cos 59,9° ≈ 55,8 km.",
     "Polarsirkel ca. 66° 34′, vendesirkel ca. 23° 26′ (teksten runder av til 66,5 og 23,5). Polarsirkelen krysser Saltfjellet.",

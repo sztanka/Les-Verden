@@ -74,7 +74,7 @@ window.LV.tema = {
   ],
 
   tidslinje: [
-    { dato: "ca. 100 f.Kr.", tekst: "Silkeveien knytter Kina sammen med Midtøsten og Europa." },
+    { dato: "ca. 100 fvt.", tekst: "Silkeveien knytter Kina sammen med Midtøsten og Europa." },
     { dato: "1492", tekst: "Columbus krysser Atlanterhavet, og handelen mellom verdensdelene øker kraftig." },
     { dato: "1956", tekst: "Det første containerskipet seiler fra New Jersey i USA." },
     { dato: "1991", tekst: "Verdensveven (World Wide Web) blir tilgjengelig for offentligheten." },
@@ -164,7 +164,7 @@ window.LV.tema = {
     "WTO opprettet 1.1.1995; Kina medlem 11.12.2001.",
     "World Wide Web: foreslått 1989, offentlig 1991 (CERN gjorde det fritt 1993).",
     "Rana Plaza 24.4.2013: 1134 døde.",
-    "Silkeveien: fra ca. 100-tallet f.Kr. (Han-dynastiet).",
+    "Silkeveien: fra ca. 100-tallet fvt. (Han-dynastiet).",
     "Sjekk at kildelenkene fungerer."
   ]
 };

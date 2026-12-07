@@ -18,7 +18,7 @@
 
   let hendelser = [], ar = 1914, spenn = "0";
   const arAv = h => Math.floor(h.nokkel / 10000);
-  const arTekst = a => a < 0 ? -a + " f.Kr." : String(a);
+  const arTekst = a => a < 0 ? -a + " fvt." : String(a);
 
   function sted(h) {
     const t = h.tekst + " " + h.temaer.map(x => x.tittel).join(" ");
@@ -34,13 +34,7 @@
     const liste = [];
     temaer.forEach(({ kat, tema }) => (tema.tidslinje || []).forEach(h => liste.push({ dato: h.dato, tekst: h.tekst, nokkel: LV.tidsnokkel(h.dato), sprak: tema.sprak === "en" ? "en" : "nb", temaer: [{ id: kat.id, tittel: kat.tittel, fag: kat.fag }] })));
     liste.sort((a, b) => a.nokkel - b.nokkel);
-    const ut = [];
-    liste.forEach(h => {
-      if (!h.nokkel) return;
-      const lik = ut.find(u => u.nokkel === h.nokkel && u.sprak === h.sprak && LV.likhet(u.tekst, h.tekst) >= 0.4);
-      if (lik) { if (h.tekst.length > lik.tekst.length) { lik.tekst = h.tekst; lik.dato = h.dato; } h.temaer.forEach(t => { if (!lik.temaer.some(x => x.id === t.id)) lik.temaer.push(t); }); }
-      else ut.push(h);
-    });
+    const ut = LV.slaSammenHendelser(liste.filter(h => h.nokkel));
     ut.forEach(h => { h.sted = sted(h); });
     return ut;
   }
