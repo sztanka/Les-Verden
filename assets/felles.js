@@ -191,7 +191,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261207d";
+  LV.versjon = "20261207e";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {
@@ -238,6 +238,7 @@ window.LV = window.LV || {};
           ["tidslinje.html?fag=samfunnsfag", "📅", "Tidslinje", "Alle hendelsene i rekkefølge"],
           ["samtidig.html", "🕰️", "Samtidig i verden", "Hva skjedde samme år?"],
           ["grenser.html", "🗺️", "Grensene flytter seg", "Europakartet fra 1815 til i dag"],
+          ["bildeleser.html", "🔍", "Bildeleseren", "Åpne et skjult bilde rute for rute"],
           ["endring.html", "⏳", "Kontinuitet og endring", "1814, 1914 og i dag"],
           ["personer.html?fag=samfunnsfag", "👤", "Personer", "Og quizen «Hvem er jeg?»"],
           ["film.html?fag=samfunnsfag", "🎬", "Film", "Filmer med oppgaver"],
@@ -276,6 +277,7 @@ window.LV = window.LV || {};
           ["grammatikk.html", "🧩", "Grammar and vocabulary", "Explanations and exercises", "en"],
           ["uttale.html", "👄", "Pronunciation", "Sounds, stress and accents", "en"],
           ["diktat.html", "🎧", "Diktat", "Hør, skriv og få det rettet"],
+          ["british-american.html", "🇬🇧", "British or American?", "Colour or color? Spill og ordliste"],
           ["laere-engelsk.html", "🧭", "How to learn English", "Learning strategies", "en"],
           ["idiomer.html", "🕵️", "Idiomdetektiven", "Idioms and the stories behind them"],
           ["ordbok.html", "📘", "Ordbok", "Norsk–engelsk og synonymer"],
@@ -290,6 +292,8 @@ window.LV = window.LV || {};
         ["Lese", [
           ["lesestrategier.html", "🧠", "Lesestrategier", "Slik leser du smartere"],
           ["bevis.html", "🔎", "Finn beviset", "Stemmer, stemmer ikke – eller står det ikke?"],
+          ["markering.html", "🖍️", "Markeringstusjen", "Marker i teksten og få et notatark"],
+          ["korlesing.html", "📜", "Korlesing på tavla", "Les i kor med markør – eller som teleprompter"],
           ["leseflyt.html", "⏱️", "Leseflyt", "Gjentatt lesing med tidtaking"],
           ["lesegruppe.html", "👥", "Lesegrupper", "Fire roller – les sammen"],
           ["tekstpar.html", "👯", "Tekstpar", "To tekster side om side"],

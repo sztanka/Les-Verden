@@ -36,7 +36,7 @@
       '<aside class="kd-sjekk"' + (sp === "en" ? ' lang="en"' : "") + "><h2>🚩 " + tx.feiltyper + '</h2><dl class="db-feil">' + LV.debatt.feil[sp].map(([n, f]) => "<dt>" + esc(n) + "</dt><dd>" + esc(f) + "</dd>").join("") + '</dl><p><a href="debatt.html">' + tx.velg + " →</a></p></aside></div>";
 
     $("db-kort").addEventListener("click", e => {
-      const b = e.target.closest("[data-side]"); if (!b || b.disabled) return;
+      const b = e.target.closest("button[data-side]"); if (!b || b.disabled) return;
       const li = b.closest(".db-arg"); valgt[li.dataset.i] = b.dataset.side;
       li.querySelectorAll("[data-side]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
     });
