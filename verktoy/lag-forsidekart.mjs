@@ -31,6 +31,8 @@ const proj = d3.geoEquirectangular()
   .translate([B / 2, NORD * B / 360])
   .clipExtent([[0, 0], [B, H]]);
 
+// Egen, uforenklet kopi brukes til landnavnene, så også de minste landene får navn
+const full = JSON.parse(fs.readFileSync(require.resolve("world-atlas/countries-50m.json"), "utf8"));
 let topo = require("world-atlas/countries-50m.json");
 topo = topoSimp.presimplify(topo);
 topo = topoSimp.simplify(topo, topoSimp.quantile(topo, 0.45));
@@ -58,26 +60,54 @@ const EKSTRA = {
   "Uzbekistan": "Usbekistan", "Turkmenistan": "Turkmenistan", "Ukraine": "Ukraina", "Belarus": "Belarus",
   "Papua New Guinea": "Papua Ny-Guinea", "Malaysia": "Malaysia", "Ecuador": "Ecuador", "Paraguay": "Paraguay", "Uruguay": "Uruguay",
   "Guatemala": "Guatemala", "Nepal": "Nepal", "Bangladesh": "Bangladesh", "Sri Lanka": "Sri Lanka", "Cameroon": "Kamerun",
-  "Central African Rep.": "Den sentralafrikanske rep.", "S. Sudan": "Sør-Sudan", "Mauritania": "Mauritania", "Uganda": "Uganda"
+  "Central African Rep.": "Den sentralafrikanske rep.", "S. Sudan": "Sør-Sudan", "Mauritania": "Mauritania", "Uganda": "Uganda",
+  // Resten av verden – også små land og territorier
+  "United Arab Emirates": "De forente arabiske emirater", "Tunisia": "Tunisia", "Trinidad and Tobago": "Trinidad og Tobago", "Tonga": "Tonga",
+  "Togo": "Togo", "Timor-Leste": "Øst-Timor", "Tajikistan": "Tadsjikistan", "Taiwan": "Taiwan", "eSwatini": "Eswatini", "Suriname": "Surinam",
+  "Somaliland": "Somaliland", "Solomon Is.": "Salomonøyene", "Singapore": "Singapore", "Sierra Leone": "Sierra Leone", "Seychelles": "Seychellene",
+  "Senegal": "Senegal", "São Tomé and Principe": "São Tomé og Príncipe", "Samoa": "Samoa", "St. Vin. and Gren.": "St. Vincent og Grenadinene",
+  "Saint Lucia": "St. Lucia", "St. Kitts and Nevis": "St. Kitts og Nevis", "Qatar": "Qatar", "Panama": "Panama", "Palau": "Palau",
+  "Nicaragua": "Nicaragua", "Niue": "Niue", "Cook Is.": "Cookøyene", "Aruba": "Aruba", "Curaçao": "Curaçao", "Nauru": "Nauru",
+  "W. Sahara": "Vest-Sahara", "Mauritius": "Mauritius", "Maldives": "Maldivene", "Malawi": "Malawi", "Liberia": "Liberia", "Lesotho": "Lesotho",
+  "Lebanon": "Libanon", "Laos": "Laos", "Kyrgyzstan": "Kirgisistan", "Kuwait": "Kuwait", "Kiribati": "Kiribati", "Jamaica": "Jamaica",
+  "Palestine": "Palestina", "Honduras": "Honduras", "Haiti": "Haiti", "Guyana": "Guyana", "Guinea-Bissau": "Guinea-Bissau", "Guinea": "Guinea",
+  "Grenada": "Grenada", "Georgia": "Georgia", "Gambia": "Gambia", "Gabon": "Gabon", "Fiji": "Fiji", "Eritrea": "Eritrea",
+  "Eq. Guinea": "Ekvatorial-Guinea", "El Salvador": "El Salvador", "Dominican Rep.": "Den dominikanske rep.", "Dominica": "Dominica",
+  "Djibouti": "Djibouti", "Côte d'Ivoire": "Elfenbenskysten", "Costa Rica": "Costa Rica", "Comoros": "Komorene", "Cabo Verde": "Kapp Verde",
+  "Cambodia": "Kambodsja", "Burundi": "Burundi", "Burkina Faso": "Burkina Faso", "Brunei": "Brunei", "Bhutan": "Bhutan", "Benin": "Benin",
+  "Belize": "Belize", "Barbados": "Barbados", "Bahrain": "Bahrain", "Bahamas": "Bahamas", "Azerbaijan": "Aserbajdsjan", "Armenia": "Armenia",
+  "Antigua and Barb.": "Antigua og Barbuda", "Vanuatu": "Vanuatu", "Micronesia": "Mikronesiaføderasjonen", "Marshall Is.": "Marshalløyene",
+  "N. Cyprus": "Nord-Kypros", "Macao": "Macao", "Hong Kong": "Hongkong",
+  // Territorier
+  "N. Mariana Is.": "Nord-Marianene", "U.S. Virgin Is.": "De amerikanske jomfruøyene", "Guam": "Guam", "American Samoa": "Amerikansk Samoa",
+  "Puerto Rico": "Puerto Rico", "S. Geo. and the Is.": "Sør-Georgia", "Br. Indian Ocean Ter.": "Chagosøyene", "Saint Helena": "St. Helena",
+  "Pitcairn Is.": "Pitcairnøyene", "Anguilla": "Anguilla", "Falkland Is.": "Falklandsøyene", "Cayman Is.": "Caymanøyene", "Bermuda": "Bermuda",
+  "British Virgin Is.": "De britiske jomfruøyene", "Turks and Caicos Is.": "Turks- og Caicosøyene", "Montserrat": "Montserrat", "Jersey": "Jersey",
+  "Guernsey": "Guernsey", "Isle of Man": "Man", "St. Pierre and Miquelon": "Saint-Pierre og Miquelon", "Wallis and Futuna Is.": "Wallis og Futuna",
+  "St-Martin": "Saint-Martin", "St-Barthélemy": "Saint-Barthélemy", "Fr. Polynesia": "Fransk Polynesia", "New Caledonia": "Ny-Caledonia",
+  "Fr. S. Antarctic Lands": "Kerguelen", "Åland": "Åland", "Faeroe Is.": "Færøyene", "Sint Maarten": "Sint Maarten", "Norfolk Island": "Norfolkøya",
+  "Heard I. and McDonald Is.": "Heard- og McDonaldøyene"
 };
 
 const navnPaa = n => LANDNAVN[n] || EKSTRA[n] || null;
 
 // Landnavn: plasseres i det største sammenhengende området (ikke midt i havet)
 const etiketter = [];
-topojson.feature(topo, topo.objects.countries).features.forEach(f => {
+topojson.feature(full, full.objects.countries).features.forEach(f => {
   const navn = navnPaa(f.properties.name);
   if (!navn) return;
   const g = f.geometry;
   const deler = g.type === "MultiPolygon" ? g.coordinates.map(c => ({ type: "Polygon", coordinates: c })) : [g];
   let best = null, bestA = 0;
   deler.forEach(d => { const a = sti.area(d); if (a > bestA) { bestA = a; best = d; } });
-  if (!best || bestA < 0.02) return;
+  if (!best || bestA <= 0) return;
   const c = sti.centroid(best);
   if (!isFinite(c[0]) || c[1] < 0 || c[1] > H) return;
-  const pos = { Norway: [10.5, 61.5], Sweden: [15.5, 62.5], Finland: [26, 63], "United States of America": [-99, 39], Canada: [-105, 58], Russia: [95, 62], Croatia: [16, 45.4], Chile: [-71, -31], Israel: [35, 31] }[f.properties.name];
+  const pos = { Norway: [10.5, 61.5], Sweden: [15.5, 62.5], Finland: [26, 63], "United States of America": [-99, 39], Canada: [-105, 58], Russia: [95, 62], Croatia: [16, 45.4], Chile: [-71, -31], Israel: [35, 31], "United Kingdom": [-1.6, 52.8], Spain: [-3.2, 40], Germany: [11, 51] }[f.properties.name];
   const p = pos ? proj(pos) : c;
-  etiketter.push([navn, Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10, Math.round(bestA * 100) / 100]);
+  const e = [navn, Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10, Math.max(0.01, Math.round(bestA * 100) / 100)];
+  if (bestA < 3) e.push(1); // lite land: vises med en prikk ved navnet
+  etiketter.push(e);
 });
 etiketter.sort((a, b) => b[3] - a[3]);
 

@@ -19,6 +19,7 @@
     { id: "usa", navn: "USA og Canada", boks: [-127, 24, -62, 52] }
   ];
   let vis = null, sistKlynger = [], detalj = "ingen", animasjon = 0;
+  let utenPrikker = false;               // «Skjul temaprikkene» – lagres ikke
 
   function tilPunkt(sted) {
     const k = LV.kart;
@@ -204,6 +205,14 @@
     omr.setAttribute("aria-label", "Gå til et område på kartet");
     omr.innerHTML = '<span>Gå til:</span>' + OMRADER.map(o => '<button type="button" class="brikke" data-omrade="' + o.id + '">' + o.navn + "</button>").join("");
     ramme.querySelector(".kart-under").insertAdjacentElement("beforebegin", omr);
+    const valg = document.createElement("button");
+    valg.type = "button"; valg.className = "kart-prikkvalg"; valg.setAttribute("aria-pressed", "false");
+    valg.innerHTML = '<span aria-hidden="true">📍</span> Skjul temaprikkene';
+    ramme.querySelector(".kart-under").insertBefore(valg, document.getElementById("kart-antall"));
+    valg.addEventListener("click", () => {
+      utenPrikker = !utenPrikker; valg.setAttribute("aria-pressed", String(utenPrikker));
+      lukkBoble(false); tegnKart(true);
+    });
 
     kontroll.addEventListener("click", e => {
       const b = e.target.closest("[data-zoom]"); if (!b) return;
@@ -349,20 +358,25 @@
   // Landnavn når man har zoomet inn (bare store nok land, og ikke oppå hverandre)
   function tegnLandnavn(kart, skala, z, prikker) {
     const lag = kart.querySelector(".kart-landnavn");
-    if (detalj !== "klar" || z < DETALJ_FRA) { lag.innerHTML = ""; return; }
+    if (detalj !== "klar" || (z < DETALJ_FRA && !utenPrikker)) { lag.innerHTML = ""; return; }
     const sh = visHoyde(), ut = [];
     const kb = { w: LV.kart.bredde * skala, h: LV.kart.bredde * skala * aspekt() };
     // Landnavn skal ikke ligge under prikkene
     const plass = prikker.map(([fx, fy]) => ({ l: fx * kb.w - 18, r: fx * kb.w + 18, t: fy * kb.h - 18, b: fy * kb.h + 18 }));
-    LV.kartDetalj.navn.forEach(([navn, x, y, a]) => {
-      if (a * z * z * skala * skala < 1800) return;
+    const zs = z * skala;
+    LV.kartDetalj.navn.forEach(([navn, x, y, a, lite]) => {
+      // Store land vises når de er store nok på skjermen. Små land og øyer
+      // (merket «lite») får en prikk og vises når man har zoomet godt inn.
+      const flate = a * zs * zs, stort = flate >= 900;
+      if (!stort && !(lite && zs >= 5) && !(!lite && flate >= 350 && zs >= 2.5)) return;
       const fx = (x - vis.x) / vis.w, fy = (y - vis.y) / sh;
       if (fx < 0.02 || fx > 0.98 || fy < 0.04 || fy > 0.96) return;
-      const bx = navn.length * 7.2 + 8, px = fx * kb.w, py = fy * kb.h;
-      const r = { l: px - bx / 2, r: px + bx / 2, t: py - 9, b: py + 9 };
+      const bx = navn.length * (stort ? 7.2 : 6.2) + 8, px = fx * kb.w, py = fy * kb.h;
+      // Små land med prikk: prikken står på landet, navnet til høyre for den
+      const r = !stort && lite ? { l: px - 4, r: px + bx + 6, t: py - 8, b: py + 8 } : { l: px - bx / 2, r: px + bx / 2, t: py - 9, b: py + 9 };
       if (plass.some(q => !(r.r < q.l || q.r < r.l || r.b < q.t || q.b < r.t))) return;
       plass.push(r);
-      ut.push('<span style="left:' + (fx * 100) + "%;top:" + (fy * 100) + '%">' + LV.esc(navn) + "</span>");
+      ut.push('<span' + (stort ? "" : ' class="lite' + (lite ? " punkt" : "") + '"') + ' style="left:' + (fx * 100) + "%;top:" + (fy * 100) + '%">' + LV.esc(navn) + "</span>");
     });
     lag.innerHTML = ut.join("");
   }
@@ -377,15 +391,17 @@
     const z = zoom(), sh = visHoyde();
 
     kart.querySelector("svg").setAttribute("viewBox", vis.x + " " + vis.y + " " + vis.w + " " + sh);
-    if (z >= DETALJ_FRA) hentDetalj();
-    kart.classList.toggle("detaljert", detalj === "klar" && z >= DETALJ_FRA);
+    // Uten temaprikker vises landegrenser og landnavn med en gang
+    if (z >= DETALJ_FRA || utenPrikker) hentDetalj();
+    kart.classList.toggle("detaljert", detalj === "klar" && (z >= DETALJ_FRA || utenPrikker));
+    kart.classList.toggle("uten-prikker", utenPrikker);
     kart.classList.toggle("zoomet", z > 1.01);
     kart.classList.toggle("beveger", !rydd);
 
     // Hvor tett prikker kan ligge, avhenger av hvor stort kartet vises
     const skala = kart.getBoundingClientRect().width / k.bredde || 1;
     const terskel = 34 / (skala * z);
-    const klynger = lagKlynger(medSted, terskel);
+    const klynger = utenPrikker ? [] : lagKlynger(medSted, terskel);
     sistKlynger = klynger;
 
     let h = "", synlige = 0, synligeTemaer = 0;
@@ -429,7 +445,7 @@
     const ramme = kart.parentElement;
     ramme.querySelectorAll("[data-zoom=inn]").forEach(b => { b.disabled = z >= MAKS_ZOOM - 0.01; });
     ramme.querySelectorAll("[data-zoom=ut], [data-zoom=hjem]").forEach(b => { b.disabled = z <= 1.01; });
-    document.getElementById("kart-antall").textContent = z > 1.01
+    document.getElementById("kart-antall").textContent = utenPrikker ? "Temaprikkene er skjult" : z > 1.01
       ? synligeTemaer + " av " + n + " temaer i dette utsnittet"
       : n + (n === 1 ? " tema" : " temaer") + " på kartet – og flere kommer";
   }

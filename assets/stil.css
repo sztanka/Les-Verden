@@ -860,6 +860,11 @@ textarea.svar:focus { border-color: var(--fag); outline: none; box-shadow: 0 0 0
 
 .kart-under { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: .7rem 1rem; font-size: .9rem; color: var(--tekst-dempet); }
 .forklaring { display: flex; gap: 1rem; flex-wrap: wrap; }
+.kart-prikkvalg { margin-left: auto; min-height: 34px; padding: .25rem .8rem; border-radius: 999px; border: 1px solid var(--linje); background: var(--flate); color: var(--tekst); font: 600 .85rem var(--font-ui); cursor: pointer; }
+.kart-prikkvalg:hover { background: var(--flate-2); }
+.kart-prikkvalg:focus-visible { outline: 3px solid var(--aksent); outline-offset: 2px; }
+.kart-prikkvalg[aria-pressed="true"] { background: var(--tekst); color: var(--flate); border-color: var(--tekst); }
+.kartramme:has(.kart.uten-prikker) .forklaring { visibility: hidden; }
 .forklaring span { display: inline-flex; align-items: center; gap: .4rem; }
 .forklaring i { width: 12px; height: 12px; border-radius: 50%; background: var(--fag); display: inline-block; }
 
@@ -6782,6 +6787,9 @@ body.fp-tavle-aapen { overflow: hidden; }
   font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
   color: var(--tekst-dempet); opacity: .85;
 }
+.kart-landnavn span.lite { font-size: .62rem; letter-spacing: .03em; }
+.kart-landnavn span.lite.punkt { transform: translate(-3px, -50%); }
+.kart-landnavn span.punkt::before { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: currentColor; margin-right: 4px; vertical-align: middle; }
 .kart.beveger .kart-landnavn { display: none; }
 .kart.beveger .nal .navnelapp { display: none; }
 .kart.beveger .nal .prikk::after { animation: none; }
