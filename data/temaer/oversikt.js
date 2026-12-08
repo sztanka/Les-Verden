@@ -1643,7 +1643,9 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 8,
     tittel: "Rettsstaten – ingen står over loven",
-    kort: "Likhet for loven, uavhengige domstoler og dine rettigheter – grunnlaget for et trygt samfunn.",
+    kort: "Fra Magna Carta og Montesquieu til Grunnloven og Høyesterett: likhet for loven, maktfordeling, uavhengige domstoler og dine rettigheter.",
+    sted: { navn: "Oslo (Høyesteretts hus)", lat: 59.913, lon: 10.741 },
+    ekstraSteder: [{ navn: "Runnymede (Magna Carta)", lat: 51.44, lon: -0.56 }],
     bilde: "assets/bilder/unsplash-1589994965851-a8f479c573a9.jpg",
     bildeAlt: "En statue av rettferdighetsgudinnen med vekt og sverd",
     kreditt: "Tingey Injury Law Firm",
@@ -1652,7 +1654,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Norge har tre nivåer av domstoler: tingretten, lagmannsretten og Høyesterett.",
-      "FNs barnekonvensjon er en del av norsk lov og gir barn rett til å si sin mening."
+      "FNs barnekonvensjon er en del av norsk lov og gir barn rett til å si sin mening.",
+      "Grunnloven er endret mer enn 300 ganger siden 1814. Den amerikanske grunnloven er bare endret 27 ganger.",
+      "Høyesterett velger selv hvilke saker den tar – bare litt over hundre i året.",
+      "Allerede i 1822 prøvde Høyesterett om en lov fra Stortinget var i strid med Grunnloven."
     ]
   },
   {

@@ -621,7 +621,7 @@ LV.bilder = [
     alt: "Gammel tittelside med teksten «Udkast til en Constitution for Kongeriget Norge».",
     nb: "Adler og Falsens trykte utkast til grunnlov fra 1814. Utkastet hadde 226 paragrafer – den endelige Grunnloven fikk 110." },
   { id: "g14-grunnloven-forside", fil: "g14-grunnloven-forside.jpg", kreditt: "Riksforsamlingen på Eidsvoll", lisens: "pd", kilde: "https://snl.no/Grunnlovas_historie", via: "Store norske leksikon",
-    steder: ["tema:sf8-1814-grunnloven:Hva sto i Grunnloven?"],
+    steder: ["tema:sf8-1814-grunnloven:Hva sto i Grunnloven?", "tema:sf8-rettsstaten:Grunnloven – Norges øverste lov"],
     alt: "Gammelt, gulnet papir med håndskrevet tekst med gammeldags skrift.",
     nb: "Den første skrevne siden av 17. mai-grunnloven. Her står de første paragrafene, blant dem paragraf 2 – den såkalte jødeparagrafen." },
   { id: "g14-underskrifter", fil: "g14-underskrifter.jpg", kreditt: "Representantene til riksforsamlingen", lisens: "pd", kilde: "https://snl.no/Grunnlovas_historie", via: "Store norske leksikon",
@@ -1301,7 +1301,7 @@ LV.bilder = [
     nb: "Satellittbilde av askeskyen fra vulkanen Eyjafjallajökull på Island i mai 2010. Asken stengte flytrafikken over store deler av Europa i flere dager." },
   // ---------- Engelsk ----------
   { id: "magna-carta", fil: "magna-carta.jpg", kreditt: "British Library", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
-    steder: ["tema:en8-democracy-britain:Magna Carta, 1215"],
+    steder: ["tema:en8-democracy-britain:Magna Carta, 1215", "tema:sf8-rettsstaten:Gamle røtter: fra Roma til Magna Carta"],
     alt: "An old parchment densely covered in small handwritten Latin text.",
     nb: "Et av de fire originale eksemplarene av Magna Carta fra 1215. Det er skrevet på latin, på pergament, og ligger i British Library i London.",
     en: "One of the four surviving copies of Magna Carta from 1215. It is written in Latin on parchment and is kept at the British Library in London." },
@@ -1771,7 +1771,7 @@ LV.bilder = [
     en: "A voter in Delhi shows the ink mark on her finger after voting. The ink makes sure that nobody votes twice." },
   // ---------- Demokratiet i Norge (utvidet) ----------
   { id: "de-makt", fil: "de-makt.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf8-demokratiet-i-norge", via: "Les verden", bredde: 900,
-    steder: ["tema:sf8-demokratiet-i-norge:Tre statsmakter"],
+    steder: ["tema:sf8-demokratiet-i-norge:Tre statsmakter", "tema:sf8-rettsstaten:De tre statsmaktene i Norge"],
     alt: "Diagram: Folket velger Stortinget. Under er tre bokser: Stortinget (lovgivende makt), regjeringen (utøvende makt) og domstolene (dømmende makt), med de viktigste oppgavene til hver.",
     nb: "Maktfordelingen i Norge: Folket velger Stortinget, og de tre statsmaktene kontrollerer hverandre." },
   { id: "de-lov", fil: "de-lov.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf8-demokratiet-i-norge", via: "Les verden", bredde: 900,
@@ -1874,4 +1874,18 @@ LV.bilder = [
     alt: "En gruppe ungdommer og voksne står med plakater på et torg om vinteren.",
     nb: "Fridays for Future-demonstrasjon i Oslo.",
     en: "A Fridays for Future protest in Oslo. What arguments do the signs use?" }
+  ,
+  // Rettsstaten (sf8-rettsstaten)
+  { id: "rs-montesquieu", fil: "rs-montesquieu.jpg", kreditt: "Etter Jacques-Antoine Dassier", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Montesquieu_1.png",
+    steder: ["tema:sf8-rettsstaten:Montesquieu og maktfordelingen"],
+    alt: "Gammelt portrett i profil av en mann med parykk.",
+    nb: "Montesquieu (1689–1755). Boka hans «Om lovenes ånd» fra 1748 beskrev hvordan makten kunne deles i tre." },
+  { id: "rs-hoyesteretts-hus", fil: "rs-hoyesteretts-hus.jpg", kreditt: "Alicia Fagerving", lisens: "bysa3", kilde: "https://commons.wikimedia.org/wiki/File:H%C3%B8yesteretts_hus_Akersgata.jpg",
+    steder: ["tema:sf8-rettsstaten:Høyesterett"],
+    alt: "Inngangen til en stor steinbygning med en høy tredør og søyler på hver side.",
+    nb: "Inngangen til Høyesteretts hus i Akersgata i Oslo. Bygningen ble tatt i bruk i 1903." },
+  { id: "rs-rettssal", fil: "rs-rettssal.jpg", kreditt: "Tore Sætre", lisens: "bysa4", kilde: "https://commons.wikimedia.org/wiki/File:H%C3%B8yesteretts_hus_2._avdeling_rettsal_(141007).jpg",
+    steder: ["tema:sf8-rettsstaten:Domstolene i Norge"],
+    alt: "Et messingskilt på en tredør med teksten «Rettssal Høyesteretts 2. avdeling, advokater og presse».",
+    nb: "Skiltet ved inngangen til rettssalen til Høyesteretts andre avdeling. Rettssakene er åpne, og pressen kan følge dem." }
 ];
