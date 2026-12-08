@@ -1196,7 +1196,7 @@ LV.bilder = [
     nb: "Gandhi plukker opp salt på stranden i Dandi i april 1930. Han hadde gått nesten 400 kilometer til havet for å lage sitt eget salt, i protest mot britenes saltskatt.",
     en: "Gandhi picks up salt on the beach at Dandi in April 1930. He had walked almost 400 kilometres to the sea to make his own salt, in protest against the British salt tax." },
   { id: "durban-skilt", fil: "apartheid-skilt-durban.jpg", kreditt: "Guinnog", lisens: "bysa3", kilde: "https://commons.wikimedia.org/wiki/File:DurbanSign1989.jpg",
-    steder: ["tema:sf10-apartheid:Hvordan apartheid fungerte", "tema:en10-apartheid:Separate lives", "land:southafrica:historie"],
+    steder: ["tema:sf9-fattigdom-ulikhet:Fra stender til klasser", "tema:sf10-apartheid:Hvordan apartheid fungerte", "tema:en10-apartheid:Separate lives", "land:southafrica:historie"],
     alt: "Et skilt på en strand der det står på engelsk, afrikaans og zulu at stranden er forbeholdt hvite.",
     nb: "Skilt på en strand i Durban i 1989: Stranden var bare for hvite. Teksten står på engelsk, afrikaans og zulu.",
     en: "A sign on a beach in Durban in 1989: the beach was for white people only. The text is in English, Afrikaans and Zulu." },
@@ -1887,5 +1887,13 @@ LV.bilder = [
   { id: "rs-rettssal", fil: "rs-rettssal.jpg", kreditt: "Tore Sætre", lisens: "bysa4", kilde: "https://commons.wikimedia.org/wiki/File:H%C3%B8yesteretts_hus_2._avdeling_rettsal_(141007).jpg",
     steder: ["tema:sf8-rettsstaten:Domstolene i Norge"],
     alt: "Et messingskilt på en tredør med teksten «Rettssal Høyesteretts 2. avdeling, advokater og presse».",
-    nb: "Skiltet ved inngangen til rettssalen til Høyesteretts andre avdeling. Rettssakene er åpne, og pressen kan følge dem." }
+    nb: "Skiltet ved inngangen til rettssalen til Høyesteretts andre avdeling. Rettssakene er åpne, og pressen kan følge dem." },
+  { id: "fu-ekstrem-fattigdom", fil: "fu-ekstrem-fattigdom.png", kreditt: "Les verden (tall fra Verdensbanken)", lisens: "fri", kilde: "tema.html?id=sf9-fattigdom-ulikhet", via: "Les verden", bredde: 900,
+    steder: ["tema:sf9-fattigdom-ulikhet:Verden blir bedre – men saktere"],
+    alt: "Stolpediagram: Rundt 2,3 milliarder mennesker levde i ekstrem fattigdom i 1990, over 1 av 3. I 2026 er tallet rundt 800 millioner, omtrent 1 av 10.",
+    nb: "Antallet mennesker i ekstrem fattigdom (under 3 dollar per dag) har falt kraftig siden 1990. Tallene er avrundet." },
+  { id: "fu-lorenz", fil: "fu-lorenz.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-fattigdom-ulikhet", via: "Les verden", bredde: 800,
+    steder: ["tema:sf9-fattigdom-ulikhet:Gini-koeffisienten og Lorenz-kurven"],
+    alt: "Diagram med tre linjer. En rett, stiplet likhetslinje på skrå. Under den en blå kurve for Norge, og enda lenger ned en rød kurve for Sør-Afrika. Området mellom likhetslinja og den røde kurven er skravert.",
+    nb: "Forenklede Lorenz-kurver for Norge og Sør-Afrika. Jo lenger kurven henger under likhetslinja, desto større er ulikheten." }
 ];

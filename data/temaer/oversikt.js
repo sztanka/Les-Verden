@@ -946,8 +946,9 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 9,
     tittel: "Fattigdom og ulikhet",
-    kort: "Hvorfor er noen land rike og andre fattige? Og hva betyr det å være fattig i Norge?",
+    kort: "Hvordan måler vi fattigdom og ulikhet? Hvorfor er noen land rike og andre fattige – og hva betyr det å ha lavinntekt i Norge?",
     sted: { navn: "Recife", lat: -8.07, lon: -34.95 },
+    ekstraSteder: [{ navn: "Antananarivo, Madagaskar", lat: -18.88, lon: 47.51 }, { navn: "Dhaka (Grameen Bank)", lat: 23.81, lon: 90.41 }, { navn: "Johannesburg", lat: -26.2, lon: 28.05 }],
     bilde: "assets/bilder/unsplash-1584289488698-6f7b099c9ae0.jpg",
     bildeAlt: "Tett bebyggelse med enkle murhus i en brasiliansk by",
     kreditt: "thiago japyassu",
@@ -956,7 +957,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "I 1990 levde over en tredel av verdens befolkning i ekstrem fattigdom. I dag er det under en tidel.",
-      "Norge er et av landene i verden med minst økonomiske forskjeller."
+      "Norge er et av landene i verden med minst økonomiske forskjeller.",
+      "Verdensbanken regner den som har under 3 dollar per dag å leve for, som ekstremt fattig.",
+      "Norge har ingen offisiell fattigdomsgrense. SSB måler i stedet lavinntekt: under 60 prosent av medianinntekten.",
+      "Sør-Afrika har den høyeste Gini-koeffisienten som er målt i verden."
     ]
   },
   {
