@@ -387,7 +387,9 @@
     const k = LV.kart;
     if (!vis) { byggKart(); vis = avgrens({ x: 0, y: 0, w: k.bredde }); }
     else avgrens(vis);
-    const medSted = LV.temaer.filter(t => t.sted);
+    // Et tema kan ha flere steder (ekstraSteder) – hvert sted blir en egen prikk
+    const medSted = [];
+    LV.temaer.filter(t => t.sted).forEach(t => [t.sted].concat(t.ekstraSteder || []).forEach(s => medSted.push(s === t.sted ? t : Object.assign({}, t, { sted: s }))));
     const z = zoom(), sh = visHoyde();
 
     kart.querySelector("svg").setAttribute("viewBox", vis.x + " " + vis.y + " " + vis.w + " " + sh);
@@ -402,14 +404,17 @@
     const skala = kart.getBoundingClientRect().width / k.bredde || 1;
     const terskel = 34 / (skala * z);
     const klynger = utenPrikker ? [] : lagKlynger(medSted, terskel);
+    // Samme tema to ganger i én klynge (to steder som ligger tett) vises bare én gang
+    klynger.forEach(kl => { const sett = new Set(); kl.temaer = kl.temaer.filter(t => !sett.has(t.id) && sett.add(t.id)); });
     sistKlynger = klynger;
 
-    let h = "", synlige = 0, synligeTemaer = 0;
+    let h = "", synlige = 0;
+    const synligeId = new Set();
     const prikker = [];
     klynger.forEach((kl, i) => {
       const fx = (kl.x - vis.x) / vis.w, fy = (kl.y - vis.y) / sh;
       if (fx < -0.01 || fx > 1.01 || fy < -0.02 || fy > 1.02) return;
-      synlige++; synligeTemaer += kl.temaer.length; prikker.push([fx, fy]);
+      synlige++; kl.temaer.forEach(t => synligeId.add(t.id)); prikker.push([fx, fy]);
       const venstre = (fx * 100) + "%", topp = (fy * 100) + "%";
       const lappKlasse = fx > 0.78 ? " lapp-venstre" : "";
       if (kl.temaer.length === 1) {
@@ -441,12 +446,12 @@
         trykkKlynge(klynger[Number(b.dataset.klynge)], b);
       }));
 
-    const n = medSted.length;
+    const n = new Set(medSted.map(t => t.id)).size;
     const ramme = kart.parentElement;
     ramme.querySelectorAll("[data-zoom=inn]").forEach(b => { b.disabled = z >= MAKS_ZOOM - 0.01; });
     ramme.querySelectorAll("[data-zoom=ut], [data-zoom=hjem]").forEach(b => { b.disabled = z <= 1.01; });
     document.getElementById("kart-antall").textContent = utenPrikker ? "Temaprikkene er skjult" : z > 1.01
-      ? synligeTemaer + " av " + n + " temaer i dette utsnittet"
+      ? synligeId.size + " av " + n + " temaer i dette utsnittet"
       : n + (n === 1 ? " tema" : " temaer") + " på kartet – og flere kommer";
   }
 
