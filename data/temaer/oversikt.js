@@ -768,9 +768,9 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 9,
     tittel: "Fornorskingen av samene",
-    kort: "Hvordan staten prøvde å gjøre samer og kvener norske – og veien mot forsoning.",
+    kort: "Samene som urfolk, fornorskingspolitikken med skolen og internatene, samisk motstand – og veien fra Altasaken til sannhet og forsoning.",
     sted: { navn: "Karasjok", lat: 69.47, lon: 25.51 },
-    ekstraSteder: [{ navn: "Alta", lat: 69.97, lon: 23.27 }],
+    ekstraSteder: [{ navn: "Alta", lat: 69.97, lon: 23.27 }, { navn: "Trondheim (landsmøtet 1917)", lat: 63.43, lon: 10.39 }, { navn: "Fosen", lat: 63.95, lon: 10.05 }],
     bilde: "assets/bilder/unsplash-1707550511844-a5d913deb20b.jpg",
     bildeAlt: "To reinsdyr i snøen",
     kreditt: "Mylène Haudebourg",
@@ -779,7 +779,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Samefolkets dag 6. februar er til minne om det første samiske landsmøtet i Trondheim i 1917.",
-      "I 1997 ba kong Harald samene om unnskyldning for den uretten staten hadde gjort."
+      "I 1997 ba kong Harald samene om unnskyldning for den uretten staten hadde gjort.",
+      "Det finnes rundt ti samiske språk, og alle regnes som truet.",
+      "Fra 1898 skulle samisk og kvensk bare brukes som «hjelpespråk» i skolen – først i 1959 ble samisk tillatt igjen.",
+      "Norge var i 1990 det første landet som sluttet seg til ILO-konvensjon 169 om urfolks rettigheter."
     ]
   },
   {
