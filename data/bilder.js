@@ -1889,11 +1889,15 @@ LV.bilder = [
     alt: "Et messingskilt på en tredør med teksten «Rettssal Høyesteretts 2. avdeling, advokater og presse».",
     nb: "Skiltet ved inngangen til rettssalen til Høyesteretts andre avdeling. Rettssakene er åpne, og pressen kan følge dem." },
   { id: "fu-ekstrem-fattigdom", fil: "fu-ekstrem-fattigdom.png", kreditt: "Les verden (tall fra Verdensbanken)", lisens: "fri", kilde: "tema.html?id=sf9-fattigdom-ulikhet", via: "Les verden", bredde: 900,
-    steder: ["tema:sf9-fattigdom-ulikhet:Verden blir bedre – men saktere"],
+    steder: ["tema:sf9-fattigdom-ulikhet:Verden blir bedre – men saktere", "tema:sf9-baerekraftsmaal:Tusenårsmålene 2000–2015"],
     alt: "Stolpediagram: Rundt 2,3 milliarder mennesker levde i ekstrem fattigdom i 1990, over 1 av 3. I 2026 er tallet rundt 800 millioner, omtrent 1 av 10.",
     nb: "Antallet mennesker i ekstrem fattigdom (under 3 dollar per dag) har falt kraftig siden 1990. Tallene er avrundet." },
   { id: "fu-lorenz", fil: "fu-lorenz.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-fattigdom-ulikhet", via: "Les verden", bredde: 800,
     steder: ["tema:sf9-fattigdom-ulikhet:Gini-koeffisienten og Lorenz-kurven"],
     alt: "Diagram med tre linjer. En rett, stiplet likhetslinje på skrå. Under den en blå kurve for Norge, og enda lenger ned en rød kurve for Sør-Afrika. Området mellom likhetslinja og den røde kurven er skravert.",
-    nb: "Forenklede Lorenz-kurver for Norge og Sør-Afrika. Jo lenger kurven henger under likhetslinja, desto større er ulikheten." }
+    nb: "Forenklede Lorenz-kurver for Norge og Sør-Afrika. Jo lenger kurven henger under likhetslinja, desto større er ulikheten." },
+  { id: "bm-status-2026", fil: "bm-status-2026.png", kreditt: "Les verden (tall fra FNs bærekraftsrapport 2026)", lisens: "fri", kilde: "tema.html?id=sf9-baerekraftsmaal", via: "Les verden", bredde: 900,
+    steder: ["tema:sf9-baerekraftsmaal:Verden er ikke i rute"],
+    alt: "Liggende stolpediagram over 139 delmål: 15 prosent i rute, 21 prosent med moderat framgang, 49 prosent med for sakte eller ingen framgang, og 15 prosent som går feil vei.",
+    nb: "Bare rundt én av sju av delmålene med gode nok tall er i rute, ifølge FNs rapport fra 2026." }
 ];

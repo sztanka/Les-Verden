@@ -988,8 +988,9 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 9,
     tittel: "FNs bærekraftsmål",
-    kort: "17 mål for en bedre verden innen 2030 – hva betyr bærekraft, og er vi i rute?",
+    kort: "17 mål for en bedre verden innen 2030 – hva betyr bærekraft, hvor kom målene fra, og hvorfor er verden ikke i rute?",
     sted: { navn: "New York (FN)", lat: 40.75, lon: -73.97 },
+    ekstraSteder: [{ navn: "Stockholm (miljøkonferansen 1972)", lat: 59.33, lon: 18.07 }, { navn: "Rio de Janeiro (Rio-konferansen 1992)", lat: -22.91, lon: -43.17 }],
     bilde: "assets/bilder/unsplash-1562519990-50eb51e282b2.jpg",
     bildeAlt: "Hvite vindturbiner på en grønn mark under blå himmel",
     kreditt: "Thomas Réaubourg",
@@ -998,7 +999,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Begrepet bærekraftig utvikling ble kjent gjennom en FN-rapport ledet av Gro Harlem Brundtland i 1987.",
-      "Hvis alle i verden levde som nordmenn, ville vi trengt rundt tre jordkloder."
+      "Hvis alle i verden levde som nordmenn, ville vi trengt rundt tre jordkloder.",
+      "Bare rundt 15 prosent av delmålene med gode nok tall var i rute i 2026, ifølge FN.",
+      "Forskere mener at minst seks av ni av planetens tålegrenser er passert."
     ]
   },
   {

@@ -6269,6 +6269,19 @@ body.or-tavlemodus { overflow: hidden; }
 .ba-poeng { font-size: 2.6rem; font-weight: 800; margin: .3rem 0; }
 .ba-midt { justify-content: center; }
 
+.fn-ekte { background: var(--gul-lys); border: 1px solid var(--linje); border-left: 6px solid var(--gul); border-radius: var(--radius); padding: .4rem 1.1rem .9rem; margin: 1rem 0 1.4rem; max-width: 52rem; font-family: var(--font-ui); }
+.fn-ekte h2 { font-size: 1.15rem; margin: .5rem 0 .3rem; }
+.fn-ekte h3 { font-size: 1rem; margin: .8rem 0 .4rem; }
+.fn-ekte > ul:first-of-type { padding-left: 1.2rem; margin: .2rem 0; }
+.fn-ekte .fn-landliste li { background: var(--flate); }
+.fn-kode { display: inline-flex; align-items: center; justify-content: center; width: 2.1rem; height: 1.4rem; border-radius: 3px; border: 1px solid var(--linje); border-left: 5px solid var(--fn1); background: var(--flate-2); color: var(--tekst); font: 700 .72rem/1 var(--font-ui); letter-spacing: .04em; vertical-align: middle; flex: none; }
+.fn-ekte-kort { border-top: 1px solid var(--linje); margin-top: .8rem; padding-top: .3rem; font-size: .9rem; }
+.fn-kilder { padding-left: 1.2rem; margin: .2rem 0; }
+.fn-kilder li { margin-bottom: .2rem; }
+.fn-virkelig { background: var(--flate); border: 1px solid var(--linje); border-radius: 10px; padding: .5rem .9rem; max-width: 52rem; font-family: var(--font-ui); }
+.fn-virkelig summary { cursor: pointer; font-weight: 700; }
+.fn-virkelig li { margin-bottom: .3rem; }
+
 /* ---------- Tavleskjermen (tavleskjerm.html) ---------- */
 .ts-skjerm { display: flex; flex-direction: column; margin: 1rem 0 2rem; border: 1px solid var(--linje); border-radius: var(--radius); overflow: hidden; background: var(--flate); }
 .ts-flate { position: relative; height: max(72vh, 520px); overflow: hidden; background: #f4f1ea; }

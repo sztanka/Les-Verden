@@ -79,7 +79,7 @@
     ["lesepass", "Lesepass", "lesepass.html", "20 stempler for leseaktiviteter på nettstedet, med nivåer fra bronse til diamant.", ["samfunnsfag", "engelsk"]],
     ["perspektiv", "Perspektivbytte", "perspektiv.html", "Seks hendelser (fabrikken, utvandringen, 1905, internatskolen, Berlinmuren, Ellis Island) med fire rollekort hver. Skriv fra én rolle, bytt perspektiv, sammenlign.", ["samfunnsfag", "engelsk"]],
     ["intervju", "Historisk intervju", "intervju.html", "Gjenskapte intervjuer med Gina Krog, Elsa Laula Renberg, Fridtjof Nansen, Frederick Douglass og Emmeline Pankhurst, med merking av fakta og tolkning.", ["samfunnsfag", "engelsk"]],
-    ["fn", "FN-rollespill", "fn.html", "Model UN med oppdiktede land: klima, plast i havet og flyktninger. Rollekort, resolusjon, forhandlinger og avstemning.", ["samfunnsfag", "engelsk"]],
+    ["fn", "FN-rollespill", "fn.html", "Model UN med oppdiktede land (klima, plast i havet, flyktninger) og ekte land (klimafondet for tap og skade). Rollekort, resolusjon, forhandlinger og avstemning.", ["samfunnsfag", "engelsk"]],
     ["lag", "Lag selv: quiz, tidslinje og ordkort", "lag.html", "Elevene lager sin egen quiz, tidslinje eller ordkort og deler lenken. Innholdet ligger i lenken – ingenting lagres.", ["samfunnsfag", "engelsk"]],
     ["debatt", "Debattduell", "debatt.html", "Argumenter for og mot, argumentasjonsfeil og eget innlegg.", ["samfunnsfag", "engelsk"]],
     ["bingo", "Lesebingo", "bingo.html", "5 × 5 leseoppgaver på norsk eller engelsk – samme brett for hele klassen.", ["samfunnsfag", "engelsk"]],
