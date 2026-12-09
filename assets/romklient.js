@@ -46,7 +46,7 @@
       '<form class="rk-skjema" id="rk-skjema" autocomplete="off"><label for="rk-kode">Romkode</label><input id="rk-kode" class="rk-kodefelt" inputmode="text" autocapitalize="characters" spellcheck="false" maxlength="7" value="' + esc(kode) + '" required>' +
       '<label for="rk-navn">Kallenavn</label><input id="rk-navn" maxlength="16" spellcheck="false" value="' + esc(sistNavn) + '" required><p class="rk-merk">Bruk et kallenavn eller bare fornavnet – ikke fullt navn.</p>' +
       '<button type="submit" class="knapp hoved">Bli med →</button><p class="status" id="rk-status" role="status" aria-live="polite">' + esc(melding || "") + "</p></form>" +
-      '<p class="rk-merk">Ingenting lagres. Enhetene kobles direkte til hverandre, og en offentlig tjeneste (PeerJS) brukes bare til å finne rommet.</p>';
+      '<p class="rk-merk">Ingenting lagres. Enhetene kobles direkte til hverandre, og en offentlig tjeneste (PeerJS) brukes bare til å finne rommet. Får du ikke kontakt? <a href="rom.html?test=1">Test forbindelsen</a>.</p>';
     (kode ? $("rk-navn") : $("rk-kode")).focus();
     $("rk-skjema").addEventListener("submit", e => { e.preventDefault(); kobleTil($("rk-kode").value, $("rk-navn").value); });
   }
@@ -62,6 +62,7 @@
     });
     try { api = await forsok(); }
     catch (e) {
+      if (/fant-ikke/.test(e && e.message)) { skjema(LV.rom.feilTekst(e)); return; }
       // Koblingstjenesten kan være treg – prøv én gang til før vi gir opp
       const st2 = $("rk-status"); if (st2) st2.textContent = "Prøver igjen …";
       await new Promise(r => setTimeout(r, 1500));
@@ -83,5 +84,31 @@
     const ny = $("rk-ny"); if (ny) ny.addEventListener("click", () => skjema(""));
   }
 
-  document.addEventListener("DOMContentLoaded", () => { document.title = "Bli med i et rom – " + (LV.config ? LV.config.navn : "Les verden"); skjema(""); });
+  // ---------- Forbindelsestest ----------
+  async function testSide() {
+    $("innhold").innerHTML = '<nav class="brodsmuler" aria-label="Brødsmuler"><a href="index.html">Forside</a> › <a href="rom.html">Bli med i et rom</a> › Test forbindelsen</nav>' +
+      '<header class="sidehode"><p class="overlinje">Romkode</p><h1>📡 Test forbindelsen</h1><p class="ingress">Sjekker om denne enheten og dette nettet kan bruke romkodene. Kjør testen både på lærerens PC og på en elevenhet.</p></header>' +
+      '<p class="status" id="rk-test" role="status" aria-live="polite">Tester … (tar opptil ti sekunder)</p>';
+    const r = await LV.rom.test();
+    const li = (ok, tekst) => "<li>" + (ok ? "✅ " : "❌ ") + tekst + "</li>";
+    const t = r.typer;
+    let dom;
+    if (!r.signal) dom = "Enheten får ikke kontakt med koblingstjenesten (PeerJS). Nettet blokkerer den sannsynligvis. Romkodene vil ikke virke her.";
+    else if (t.has("relay")) dom = "Alt ser bra ut. Reléserveren virker, så romkodene bør fungere også mellom ulike nett.";
+    else if (t.has("srflx")) dom = "Romkodene bør virke når alle er på det samme trådløse nettet. Mellom ulike nett (for eksempel mobildata) kan det feile, fordi nettstedet ikke har noen reléserver" + (r.turn ? " som svarer" : "") + ".";
+    else dom = "Enheten finner bare en lokal adresse. Romkodene virker bare hvis alle er på det samme nettet, og nettet tillater at enheter snakker direkte med hverandre.";
+    $("rk-test").outerHTML = '<ul class="rk-testliste">' + li(r.signal, "Koblingstjenesten (finner rommet)" + (r.signal ? "" : " – " + LV.esc(String(r.signalFeil)))) +
+      li(!r.webrtcFeil, "Nettleseren støtter direkte forbindelser (WebRTC)") +
+      li(t.has("srflx"), "Offentlig adresse funnet (STUN)") +
+      li(t.has("relay"), "Reléserver (TURN)" + (r.turn ? "" : " – ikke satt opp")) + "</ul>" +
+      '<p class="rk-dom"><strong>' + LV.esc(dom) + "</strong></p>" +
+      '<h2>Tips hvis elevene ikke kommer inn</h2><ul><li>La alle – også læreren – bruke det samme trådløse nettet. Slå av mobildata på elevenhetene.</li><li>Noen gjestenett og elevnett stenger trafikk mellom enheter. Spør IT-ansvarlig om nettet har «klientisolering».</li><li>Hold fanen med rommet åpen og synlig på lærerens PC. Rommet forsvinner hvis fanen lukkes.</li><li>Sjekk at koden er riktig, og at QR-koden åpnes i en vanlig nettleser (Safari eller Chrome).</li></ul>' +
+      '<p><a class="knapp" href="rom.html">← Bli med i et rom</a></p>';
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    document.title = "Bli med i et rom – " + (LV.config ? LV.config.navn : "Les verden");
+    if (LV.param("test")) { document.title = "Test forbindelsen – " + (LV.config ? LV.config.navn : "Les verden"); testSide(); return; }
+    skjema("");
+  });
 })();

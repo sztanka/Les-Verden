@@ -13,6 +13,16 @@
    Deltaker: const r = await LV.rom.bli(kode, navn, { onMelding, onStatus })
           r.navn, r.send(data), r.lukk()
    Testing med egen signalserver: ?romserver=localhost:9000
+
+   Reléserver (TURN): Når enhetene er på ulike nett (f.eks. elev på
+   mobildata, lærer på skolenettet) eller skolenettet stenger direkte
+   forbindelser, trengs en TURN-server som videresender trafikken
+   (kryptert – den kan ikke lese innholdet). PeerJS sine innebygde
+   TURN-servere (eu-0/us-0.turn.peerjs.com) finnes ikke lenger
+   (sjekket desember 2026), så de er fjernet. Egen TURN settes i
+   data/innstillinger.js:  LV.config.rom = { turnApi: "https://…" }
+   (adresse som gir en liste med iceServers, f.eks. fra Metered)
+   eller LV.config.rom = { turn: [{ urls, username, credential }] }.
    ========================================================= */
 (function () {
   const LV = window.LV = window.LV || {};
@@ -25,15 +35,39 @@
   async function lastBibliotek() {
     if (!window.Peer) await LV.lastSkript("assets/vendor/peerjs.min.js");
   }
-  function peerValg() {
+  // STUN finner den offentlige adressen. TURN (hvis satt opp) videresender.
+  const STUN = [{ urls: "stun:stun.l.google.com:19302" }, { urls: "stun:stun.cloudflare.com:3478" }];
+  let iceLover = null;
+  function iceServere() {
+    if (iceLover) return iceLover;
+    const k = (LV.config && LV.config.rom) || {};
+    iceLover = (async () => {
+      let turn = Array.isArray(k.turn) ? k.turn : [];
+      if (k.turnApi) {
+        try {
+          const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 5000);
+          const svar = await fetch(k.turnApi, { signal: ctl.signal, credentials: "omit", referrerPolicy: "no-referrer" });
+          clearTimeout(t);
+          const liste = await svar.json();
+          if (Array.isArray(liste)) turn = turn.concat(liste);
+        } catch (e) { /* uten TURN går det fortsatt på samme nett */ }
+      }
+      return STUN.concat(turn);
+    })();
+    return iceLover;
+  }
+  const harTurn = () => { const k = (LV.config && LV.config.rom) || {}; return !!(k.turnApi || (Array.isArray(k.turn) && k.turn.length)); };
+
+  function peerValg(ice) {
     const s = LV.param && LV.param("romserver");
-    const valg = { debug: 0 };
+    const valg = { debug: 0, config: { iceServers: ice, sdpSemantics: "unified-plan" } };
     if (s) { const [host, port] = s.split(":"); Object.assign(valg, { host, port: +port || 9000, path: "/", secure: false }); }
     return valg;
   }
-  function lagPeer(id) {
+  async function lagPeer(id) {
+    const ice = await iceServere();
     return new Promise((ok, feil) => {
-      const p = new window.Peer(id, peerValg());
+      const p = new window.Peer(id, peerValg(ice));
       const t = setTimeout(() => feil(new Error("tidsavbrudd")), 15000);
       p.on("open", () => { clearTimeout(t); ok(p); });
       p.on("error", e => { clearTimeout(t); feil(e); });
@@ -108,8 +142,17 @@
     return new Promise((ok, feil) => {
       const conn = peer.connect(PREFIKS + kode, { metadata: { navn }, reliable: true });
       let sist = Date.now(), velkommen = false, ferdig = false;
-      const t = setTimeout(() => { if (!velkommen) { try { peer.destroy(); } catch (e) { /* ignorer */ } feil(new Error("fant-ikke")); } }, 12000);
-      peer.on("error", e => { if (!velkommen) { clearTimeout(t); try { peer.destroy(); } catch (x) { /* ignorer */ } feil(e.type === "peer-unavailable" ? new Error("fant-ikke") : e); } });
+      let gitt = false;
+      const gi = feilen => { if (velkommen || gitt) return; gitt = true; clearTimeout(t); try { peer.destroy(); } catch (x) { /* ignorer */ } feil(feilen); };
+      // Kommer det ikke svar, finnes rommet (ellers hadde vi fått «peer-unavailable»),
+      // men enhetene fikk ikke kontakt med hverandre.
+      const t = setTimeout(() => gi(new Error("ingen-kontakt")), harTurn() ? 20000 : 15000);
+      const iceVakt = setInterval(() => {
+        const pc = conn.peerConnection;
+        if (velkommen || gitt) { clearInterval(iceVakt); return; }
+        if (pc && pc.iceConnectionState === "failed") { clearInterval(iceVakt); gi(new Error("ingen-kontakt")); }
+      }, 500);
+      peer.on("error", e => gi(e.type === "peer-unavailable" ? new Error("fant-ikke") : e));
       const vakt = setInterval(() => { if (velkommen && !ferdig && Date.now() - sist > 15000) { ferdig = true; opts.onStatus && opts.onStatus("frakoblet"); } }, 3000);
       const api = {
         navn, kode,
@@ -136,8 +179,28 @@
     return q.createSvgTag({ cellSize: 6, margin: 2, scalable: true });
   }
 
-  LV.rom = { vert, bli, qr, rensKode, rensNavn,
-    feilTekst: e => /fant-ikke/.test(e && e.message) ? "Fant ikke noe rom med den koden. Sjekk koden – og at rommet fortsatt er åpent." :
+  // ---------- Forbindelsestest (rom.html?test=1) ----------
+  // Ser hvilke slags adresser nettleseren finner: host (bare lokalt nett),
+  // srflx (offentlig adresse via STUN) og relay (via TURN).
+  async function test() {
+    const svar = { signal: false, typer: new Set(), turn: harTurn() };
+    try { await lastBibliotek(); const p = await lagPeer(PREFIKS + "t-" + Math.random().toString(36).slice(2, 12)); svar.signal = true; try { p.destroy(); } catch (e) { /* ignorer */ } } catch (e) { svar.signalFeil = (e && (e.type || e.message)) || "ukjent"; }
+    try {
+      const pc = new RTCPeerConnection({ iceServers: await iceServere() });
+      pc.createDataChannel("test");
+      await new Promise(ok => {
+        const t = setTimeout(ok, 6000);
+        pc.onicecandidate = e => { if (!e.candidate) { clearTimeout(t); ok(); return; } const m = / typ (\w+)/.exec(e.candidate.candidate); if (m) svar.typer.add(m[1]); };
+        pc.createOffer().then(o => pc.setLocalDescription(o)).catch(ok);
+      });
+      pc.close();
+    } catch (e) { svar.webrtcFeil = true; }
+    return svar;
+  }
+
+  LV.rom = { vert, bli, qr, rensKode, rensNavn, test, harTurn,
+    feilTekst: e => /fant-ikke/.test(e && e.message) ? "Fant ikke noe rom med den koden. Sjekk koden – og at rommet fortsatt er åpent på lærerens maskin." :
+      /ingen-kontakt/.test(e && e.message) ? "Rommet finnes, men enheten din fikk ikke kontakt med maskinen som har rommet. Dette skjer ofte når dere er på ulike nett (for eksempel mobildata og skolenett), eller når nettet stenger direkte forbindelser mellom enheter. Prøv å koble til det samme trådløse nettet som læreren og trykk «Bli med» igjen." :
       /tidsavbrudd|network|server|socket/i.test((e && (e.type || e.message)) || "") ? "Fikk ikke kontakt med koblingstjenesten. Sjekk nettet – noen skolenett blokkerer slike forbindelser." :
       "Noe gikk galt med forbindelsen (" + ((e && (e.type || e.message)) || "ukjent feil") + ")." };
 })();

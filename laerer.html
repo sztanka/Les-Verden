@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>For lærere – Les verden</title>
-  <link rel="stylesheet" href="assets/stil.css?v=20261209a">
-  <script src="data/innstillinger.js?v=20261209a"></script>
-  <script src="data/temaer/oversikt.js?v=20261209a"></script>
-  <script src="data/kart.js?v=20261209a"></script>
-  <script src="assets/felles.js?v=20261209a"></script>
+  <link rel="stylesheet" href="assets/stil.css?v=20261209c">
+  <script src="data/innstillinger.js?v=20261209c"></script>
+  <script src="data/temaer/oversikt.js?v=20261209c"></script>
+  <script src="data/kart.js?v=20261209c"></script>
+  <script src="assets/felles.js?v=20261209c"></script>
 </head>
 <body data-side="laerer">
   <main id="innhold" class="smal">
@@ -280,6 +280,7 @@
         <p><a href="laere-engelsk.html">How to learn English</a> samler strategier for å lære ord, planlegge og skrive tekster, klare seg i samtaler når man mangler et ord, og bruke digitale verktøy klokt. Siden har «Explain the word» (forklar ordet uten å si det), en quiz om falske venner (<em lang="en">eventually</em>, <em lang="en">actually</em>, <em lang="en">sensible</em> …) med 30 ord der det trekkes ti nye hver runde, og refleksjonsspørsmål som kan kopieres.</p>
         <p><a href="uttale.html">Pronunciation for Norwegians</a> tar for seg lydene nordmenn sliter mest med (<em lang="en">th, w/v, z, j, ch/sh</em>, stemte konsonanter i slutten av ord, <em lang="en">ship/sheep</em>, <em lang="en">bad/bed</em>), med lyttequiz med ordpar, ordtrykk, stumme bokstaver, vanskelige ord og britisk og amerikansk uttale. Elevene kan ta opp seg selv og høre på opptaket – det lagres ikke. Mikrofonen virker bare på den publiserte siden (https).</p>
         <p><strong>Fellesrom med romkode:</strong> I <a href="klassequiz.html">Klassequiz</a> kan du velge «📱 På egen mobil eller PC (romkode)». Tavla viser en romkode og en QR-kode, og elevene går til <a href="rom.html">rom.html</a>, skriver koden og et kallenavn – uten innlogging. Tavla viser hvor mange som har svart, fordelingen og en poengtavle. Rommet «drives» av nettleseren din: enhetene kobles direkte til hverandre (WebRTC), og den offentlige tjenesten PeerJS brukes bare til å finne rommet. Ingenting lagres, og rommet forsvinner når du lukker quizen. Be elevene bruke kallenavn, ikke fullt navn. Noen skolenett blokkerer slike direkte forbindelser – test gjerne med noen få elever først.</p>
+        <p><strong>Når elevene ikke kommer inn i rommet:</strong> Rommene virker sikrest når læreren og elevene er på det samme trådløse nettet. Er en elev på mobildata eller et annet nett, trengs en reléserver (TURN) som sender trafikken videre. Den gratis reléserveren som fulgte med PeerJS, finnes ikke lenger, så uten egen reléserver kommer slike elever ikke inn. Eleven får da meldingen «Rommet finnes, men enheten din fikk ikke kontakt …». Med <a href="rom.html?test=1">Test forbindelsen</a> kan du sjekke en PC eller mobil på skolenettet før timen. En gratis reléserver kan settes opp i <code>data/innstillinger.js</code> (se forklaringen der).</p>
         <p><strong>📊 Klassesvar:</strong> <a href="klassesvar.html">Klassesvar</a> er et enkelt klasseresponssystem, omtrent som Mentimeter – men uten konto og uten lagring. Åpne et rom, still et spørsmål, og elevene svarer på mobilen via romkoden. Du kan velge flervalg (med eller uten fasit), ja/nei, enig–uenig, ordsky, åpent svar og skala 1–5. Svarene vises live på tavla som stolper, ordsky eller svarkort, og du kan skjule dem til alle har svart. Svarene er anonyme som standard. Forbered en spørsmålsrekke før timen og lagre den som en lenke, og kopier resultatene når timen er ferdig.</p>
         <p><strong>✅ Vurderingsverkstedet:</strong> <a href="vurdering.html">Vurderingsverkstedet</a> har to deler. <em>Kjennetegn</em>: Velg oppgavetype (fagtekst, kildeanalyse, muntlig presentasjon, muntlig høring, egen undersøkelse – og på engelsk argumentative text, creative writing, text/film analysis og oral presentation), og få kriterier på tre nivåer. Skriv om tekstene direkte i tabellen, velg nivånavn (lav/middels/høy, karakterer eller «på vei»), hent læringsmålene fra et tema, legg til en kolonne for egenvurdering, og kopier til Word eller skriv ut. <em>Kommentarbank</em>: Klikk sammen en underveisvurdering med «Dette får du til», «Dette kan du jobbe videre med» og «Neste steg» – på norsk eller engelsk.</p>
         <p><strong>🎤 Muntlig høring:</strong> <a href="horing.html">Muntlig høring</a> henter hovedspørsmål, oppfølgingsspørsmål og begreper fra et tema (eller du skriver dine egne). Trekk spørsmål uten gjentakelse, ta tiden per elev og vis spørsmålet for eleven i et eget vindu på tavla. Noter vurdering på kriteriene, kryss av læringsmål eleven viser, skriv notater og karakterforslag. «Dagens notater» kan kopieres eller skrives ut – de lagres ikke, så kopier dem før du lukker fanen.</p>
