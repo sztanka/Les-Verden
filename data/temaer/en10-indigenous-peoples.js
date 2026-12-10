@@ -160,7 +160,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en9-native-americans", "sf9-fornorskingen", "en9-australia", "en9-slavery"],
+  kobletTil: ["en9-native-americans", "sf9-fornorskingen", "sf9-nasjonale-minoriteter", "en9-australia", "en9-slavery"],
 
   kilder: [
     { tittel: "United Nations: Indigenous Peoples", url: "https://www.un.org/development/desa/indigenouspeoples/" },

@@ -563,7 +563,7 @@ window.LV.tema = {
     }
   },
 
-  kobletTil: ["en10-indigenous-peoples", "en9-slavery", "en10-civil-rights", "en10-american-dream", "sf8-amerikanske-revolusjonen", "sf9-kolonialisme", "sf10-rasisme-diskriminering", "sf8-identitet-sosialisering"],
+  kobletTil: ["en10-indigenous-peoples", "sf9-nasjonale-minoriteter", "en9-slavery", "en10-civil-rights", "en10-american-dream", "sf8-amerikanske-revolusjonen", "sf9-kolonialisme", "sf10-rasisme-diskriminering", "sf8-identitet-sosialisering"],
 
   kilder: [
     { tittel: "Store norske leksikon: amerikanske urfolk", url: "https://snl.no/amerikanske_urfolk" },

@@ -1548,7 +1548,7 @@ LV.bilder = [
     nb: "Bussen til frihetsrytterne brenner utenfor Anniston i Alabama, 14. mai 1961.",
     en: "The Freedom Riders' bus burns outside Anniston, Alabama, on 14 May 1961. The passengers escaped." },
   { id: "cr-march", fil: "cr-march.jpg", kreditt: "U.S. Information Agency / National Archives", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg",
-    steder: ["tema:en10-civil-rights:The March on Washington (1963)"],
+    steder: ["tema:en10-civil-rights:The March on Washington (1963)", "tema:sf9-nasjonale-minoriteter:Minoritet og makt i USA"],
     alt: "Svart-hvitt flyfoto av en enorm folkemengde rundt et langt basseng, med en høy obelisk i bakgrunnen.",
     nb: "Rundt 250 000 mennesker samlet ved Lincoln Memorial under marsjen mot Washington, 28. august 1963.",
     en: "About 250,000 people at the March on Washington on 28 August 1963. The Washington Monument is in the background." },
@@ -1918,7 +1918,7 @@ LV.bilder = [
     alt: "Gammel tegning av en mann med langt, krøllete hår og en stor, hvit pipekrage.",
     nb: "Presten Thomas von Westen (1682–1727) ledet misjonen blant samene tidlig på 1700-tallet." },
   { id: "fo-kvener-1926", fil: "fo-kvener-1926.jpg", kreditt: "Borg Mesch", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Kven_Finner_Kurravare_Torne_Sweden_B_Mesch_1926.jpg", via: "Wikimedia Commons", bredde: 500,
-    steder: ["tema:sf9-fornorskingen:Kvenene og de nasjonale minoritetene"],
+    steder: ["tema:sf9-fornorskingen:Kvenene og de nasjonale minoritetene", "tema:sf9-nasjonale-minoriteter:Kvener og norskfinner – fra Finland og Sverige til Nord-Norge"],
     alt: "Gammelt svart-hvitt fotografi av en gruppe voksne og et barn som står foran et tømmerhus.",
     nb: "Finsktalende folk i Kurravaara i Tornedalen i Sverige, publisert i 1926. Mange kvener i Norge kom fra områdene rundt Tornedalen." },
   { id: "fo-wexelsen", fil: "fo-wexelsen.jpg", kreditt: "Ludwik Szaciński", lisens: "bysa4", kilde: "https://commons.wikimedia.org/wiki/File:21419_Vilhelm_Andreas_Wexelsen.jpg", via: "Wikimedia Commons", bredde: 500,
@@ -2000,5 +2000,13 @@ LV.bilder = [
   { id: "ko-casement", fil: "ko-casement.jpg", kreditt: "Stuart, London (ca. 1900)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Roger_Casement.jpg", via: "Wikimedia Commons", bredde: 330,
     steder: ["tema:sf9-kolonialisme:Verden får vite"],
     alt: "Gammelt portrettfotografi av en mann med mørkt skjegg, sett fra siden.",
-    nb: "Roger Casement (1864–1916) var britisk konsul. Rapporten hans fra 1904 beskrev overgrepene i Kongo og ble lest over hele verden." }
+    nb: "Roger Casement (1864–1916) var britisk konsul. Rapporten hans fra 1904 beskrev overgrepene i Kongo og ble lest over hele verden." },
+  { id: "nm-minoriteter-norge", fil: "nm-minoriteter-norge.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-nasjonale-minoriteter", via: "Les verden", bredde: 1240,
+    steder: ["tema:sf9-nasjonale-minoriteter:Nasjonal minoritet eller urfolk?"],
+    alt: "Infografikk med fem fargede bokser for jøder, kvener/norskfinner, rom, romanifolket/taterne og skogfinner, med når de kom og hvilket språk de har. Under står en bred boks om samene som urfolk.",
+    nb: "De fem nasjonale minoritetene i Norge – og samene, som har status som urfolk." },
+  { id: "nm-tre-typer", fil: "nm-tre-typer.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-nasjonale-minoriteter", via: "Les verden", bredde: 1240,
+    steder: ["tema:sf9-nasjonale-minoriteter:Tre slags minoriteter"],
+    alt: "Tre bokser side om side: urfolk, territorielle minoriteter og innvandrere, med hva hver gruppe ofte krever og eksempler.",
+    nb: "Forskere skiller ofte mellom tre hovedtyper minoriteter. Hver type har ulike krav til staten." }
 ];

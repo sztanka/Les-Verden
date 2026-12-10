@@ -794,8 +794,9 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 9,
     tittel: "Nasjonale minoriteter",
-    kort: "Jøder, kvener/norskfinner, rom, romanifolket/taterne og skogfinner – historien om urett og rettigheter.",
+    kort: "Hva er en minoritet? Jøder, kvener/norskfinner, rom, romanifolket/taterne og skogfinner – urett, rettigheter og språk – og minoriteter i Kina, Myanmar og USA.",
     sted: { navn: "Finnskogen", lat: 60.55, lon: 12.45 },
+    ekstraSteder: [{ navn: "Vadsø (kvensk kultur)", lat: 70.07, lon: 29.75 }, { navn: "Oslo (Det Mosaiske Trossamfund)", lat: 59.92, lon: 10.73 }, { navn: "Xinjiang (uigurer)", lat: 43.8, lon: 87.6 }, { navn: "Cox's Bazar (rohingya-leirene)", lat: 21.2, lon: 92.15 }],
     bilde: "https://images.unsplash.com/photo-1544009520-e2ea9189f15e?w=800&q=80&auto=format&fit=crop",
     bildeAlt: "Hus i skogkledde fjell",
     kreditt: "Michael Fousert",
@@ -804,7 +805,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Norge har fem nasjonale minoriteter. Alle har bodd i landet i mer enn hundre år.",
-      "Fram til 1851 sto det i Grunnloven at jøder ikke fikk komme til Norge."
+      "Fram til 1851 sto det i Grunnloven at jøder ikke fikk komme til Norge.",
+      "Kvensk, romani og romanes er nasjonale minoritetsspråk. Siden 2022 er de likeverdige med norsk.",
+      "Rohingyaene i Myanmar kalles verdens største statsløse folkegruppe."
     ]
   },
   {
