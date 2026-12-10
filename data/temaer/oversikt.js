@@ -930,8 +930,9 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 9,
     tittel: "Globalisering – en verden som henger sammen",
-    kort: "Containerskip, internett og frihandel har knyttet verden sammen. Hvem vinner, og hvem taper?",
+    kort: "Fra Silkeveien til containerskip og internett: Hvordan verden har blitt knyttet sammen – og hvem som vinner og taper på det.",
     sted: { navn: "Shanghai", lat: 31.23, lon: 121.47 },
+    ekstraSteder: [{ navn: "Suezkanalen (Ever Given 2021)", lat: 30.0, lon: 32.58 }, { navn: "Dhaka (Rana Plaza 2013)", lat: 23.85, lon: 90.26 }, { navn: "Atacamaørkenen (tekstilavfall)", lat: -20.3, lon: -70.0 }, { navn: "Newark (første containerskip 1956)", lat: 40.69, lon: -74.15 }],
     bilde: "assets/bilder/unsplash-1578575437130-527eed3abbec.jpg",
     bildeAlt: "Et stort containerskip lastet med fargerike containere ved kai",
     kreditt: "Andy Li",
@@ -940,7 +941,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Rundt 80 prosent av verdens varer fraktes sjøveien.",
-      "Det første containerskipet seilte fra USA i 1956 – og gjorde frakt mye billigere."
+      "Det første containerskipet seilte fra USA i 1956 – og gjorde frakt mye billigere.",
+      "Før 1800 kunne en beskjed mellom Spania og Filippinene bruke rundt to år fram og tilbake.",
+      "I 2021 sperret containerskipet Ever Given Suezkanalen i seks dager – og varer til Norge ble forsinket."
     ]
   },
   {

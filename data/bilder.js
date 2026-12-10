@@ -1573,7 +1573,7 @@ LV.bilder = [
     en: "A Black Panther Party gathering at the Lincoln Memorial in Washington, D.C., in June 1970." },
   // ---------- Slavery and Oppression (9. trinn) ----------
   { id: "sl-trekant", fil: "sl-trekant.png", kreditt: "Sémhur", lisens: "bysa3", kilde: "https://commons.wikimedia.org/wiki/File:Triangular_trade.png",
-    steder: ["tema:en9-slavery:The triangular trade"],
+    steder: ["tema:en9-slavery:The triangular trade", "tema:sf9-globalisering:1492: To verdener møtes"],
     alt: "Kart over Atlanterhavet med en trekant mellom Europa, Vest-Afrika og Amerika.",
     nb: "Trekanthandelen mellom Europa, Afrika og Amerika.",
     en: "The triangular trade: goods from Europe to Africa, enslaved people from Africa to the Americas, and sugar, cotton and tobacco back to Europe." },
@@ -1955,5 +1955,21 @@ LV.bilder = [
   { id: "fo-sametinget", fil: "fo-sametinget.jpg", kreditt: "HanneHolmgren", lisens: "bysa3", kilde: "https://commons.wikimedia.org/wiki/File:Sametinget.jpg", via: "Wikimedia Commons", bredde: 960,
     steder: ["tema:sf9-fornorskingen:Sametinget og nye rettigheter"],
     alt: "Sametingets bygning i Karasjok i vintersol. Den høye, spisse delen av bygningen er formet som en lavvo.",
-    nb: "Sametinget i Karasjok. Sametinget åpnet i 1989, og bygningen sto ferdig i 2000." }
+    nb: "Sametinget i Karasjok. Sametinget åpnet i 1989, og bygningen sto ferdig i 2000." },
+  { id: "gl-ever-given", fil: "gl-ever-given.jpg", kreditt: "NASA (ISS)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg", via: "Wikimedia Commons", bredde: 960,
+    steder: ["tema:sf9-globalisering:Fire nøkkelbegreper"],
+    alt: "Satellittbilde av en smal, blå kanal gjennom ørkenen. Et langt containerskip ligger på skrå over kanalen og sperrer den.",
+    nb: "Containerskipet Ever Given sperret Suezkanalen i mars 2021, fotografert fra den internasjonale romstasjonen. Hundrevis av skip måtte vente." },
+  { id: "gl-verden-krymper", fil: "gl-verden-krymper.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-globalisering", via: "Les verden", bredde: 900,
+    steder: ["tema:sf9-globalisering:En verden som krymper"],
+    alt: "Liggende stolpediagram: reisetid fra Europa til Nord-Amerika – seilskip på 1700-tallet ca. 6 uker, dampskip rundt 1900 ca. 1 uke og jetfly i dag ca. 8 timer.",
+    nb: "Omtrentlig reisetid over Atlanterhavet til ulike tider. Skalaen er logaritmisk: Hvert steg er ti ganger så langt som det forrige." },
+  { id: "gl-silkeveien", fil: "gl-silkeveien.jpg", kreditt: "Abraham Cresques (Katalansk atlas, ca. 1375)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Caravane_sur_la_Route_de_la_soie_-_Atlas_catalan.jpg", via: "Wikimedia Commons", bredde: 960,
+    steder: ["tema:sf9-globalisering:Lange røtter"],
+    alt: "Gammel, fargerik tegning av en karavane med kameler og ryttere i lange kapper og hatter, tegnet på et kart med byer og tekst.",
+    nb: "En karavane på Silkeveien, tegnet på et kart fra rundt 1375. Silkeveien var handelsrutene mellom Middelhavet og Øst-Asia." },
+  { id: "gl-verdikjede", fil: "gl-verdikjede.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-globalisering", via: "Les verden", bredde: 1100,
+    steder: ["tema:sf9-globalisering:Globale verdikjeder"],
+    alt: "Seks fargede bokser med piler mellom: 1 Bomull (India/USA), 2 Stoff (Kina), 3 Sying (Bangladesh), 4 Frakt (containerskip), 5 Salg (Norge), 6 Avfall (Chile, Atacama).",
+    nb: "Et forenklet eksempel på en global verdikjede for en olabukse. Hvert ledd kan ligge i et nytt land." }
 ];
