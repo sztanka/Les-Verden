@@ -729,9 +729,9 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 9,
     tittel: "Kolonialisme og imperialisme",
-    kort: "Hvordan europeiske land delte Afrika og Asia mellom seg – og sporene det har satt.",
+    kort: "Fra erobringen av Amerika til kappløpet om Afrika: hvordan europeiske land skaffet seg kolonier, grusomhetene i Leopold 2.s Kongo – og sporene kolonitiden har satt.",
     sted: { navn: "Kongo (Kinshasa)", lat: -4.32, lon: 15.31 },
-    ekstraSteder: [{ navn: "Berlin (Berlinkonferansen)", lat: 52.52, lon: 13.4 }],
+    ekstraSteder: [{ navn: "Berlin (Berlinkonferansen)", lat: 52.52, lon: 13.4 }, { navn: "Brussel (Leopold 2.)", lat: 50.85, lon: 4.35 }, { navn: "Adwa (slaget 1896)", lat: 14.17, lon: 38.9 }, { navn: "Cusco (inkariket)", lat: -13.53, lon: -71.97 }, { navn: "Windhoek (herero og nama)", lat: -22.56, lon: 17.08 }, { navn: "Kanton/Guangzhou (opiumskrigene)", lat: 23.13, lon: 113.26 }],
     bilde: "assets/bilder/unsplash-1723306743407-cb6ac8f19941.jpg",
     bildeAlt: "Et gammelt verdenskart fra 1880",
     kreditt: "The New York Public Library",
@@ -740,7 +740,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Ingen afrikanere var invitert da europeiske stormakter møttes i Berlin i 1884–1885 for å bli enige om delingen av Afrika.",
-      "Etiopia slo en italiensk hær ved Adwa i 1896 og ble ikke kolonisert."
+      "Etiopia slo en italiensk hær ved Adwa i 1896 og ble ikke kolonisert.",
+      "Kongofristaten var Leopold 2.s private eiendom fra 1885 til 1908 – rundt 80 ganger så stor som Belgia.",
+      "Over 200 nordmenn arbeidet i Kongofristaten, de fleste som sjøfolk og offiserer.",
+      "Danmark-Norge hadde kolonier i Ghana, India og Karibia."
     ]
   },
   {

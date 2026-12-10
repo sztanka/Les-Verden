@@ -30,7 +30,8 @@ LV.lisenser = {
   bysa3de: ["CC BY-SA 3.0 DE", "https://creativecommons.org/licenses/by-sa/3.0/de/deed.no"],
   "by3": ["CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/deed.no"],
   bysa2de: ["CC BY-SA 2.0 DE", "https://creativecommons.org/licenses/by-sa/2.0/de/deed.no"],
-  bysa25: ["CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5/deed.no"]
+  bysa25: ["CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5/deed.no"],
+  gpl3: ["GPL-3.0 (kartdata)", "https://www.gnu.org/licenses/gpl-3.0.html"]
 };
 LV.bilder = [
   // ---------- Unionen med Sverige og 1905 (bare fri lisens) ----------
@@ -1227,7 +1228,7 @@ LV.bilder = [
     alt: "Gammelt foto av en familie som står foran et lavt hus bygd av torv, med en ku på taket og hester ved siden av.",
     nb: "En nybyggerfamilie foran torvhuset sitt i Nebraska i 1886. Der det var lite skog på prærien, bygde mange av de første nybyggerne – også nordmenn – hus av torv." },
   { id: "afrika-1913", fil: "afrika-1913.png", kreditt: "Eric Gaba; norsk tegnforklaring: Les verden", lisens: "bysa3", kilde: "https://commons.wikimedia.org/wiki/File:Colonial_Africa_1913_map.svg",
-    steder: ["tema:sf9-kolonialisme:Kappløpet om Afrika"],
+    steder: ["tema:sf9-kolonialisme:Grenser, språk og økonomi"],
     alt: "Kart over Afrika i 1913 der landene er farget etter hvilket europeisk land som styrte dem. Bare Etiopia og Liberia er selvstendige.",
     nb: "Afrika i 1913. Bare Etiopia og Liberia var selvstendige. Kartet viser dagens grenser, så kolonigrensene er forenklet." },
   { id: "brudeferden", fil: "brudeferden.jpg", kreditt: "Adolph Tidemand og Hans Gude", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Adolph_Tidemand_%26_Hans_Gude_-_Bridal_Procession_on_the_Hardangerfjord_-_Google_Art_Project.jpg",
@@ -1573,7 +1574,7 @@ LV.bilder = [
     en: "A Black Panther Party gathering at the Lincoln Memorial in Washington, D.C., in June 1970." },
   // ---------- Slavery and Oppression (9. trinn) ----------
   { id: "sl-trekant", fil: "sl-trekant.png", kreditt: "Sémhur", lisens: "bysa3", kilde: "https://commons.wikimedia.org/wiki/File:Triangular_trade.png",
-    steder: ["tema:en9-slavery:The triangular trade", "tema:sf9-globalisering:1492: To verdener møtes"],
+    steder: ["tema:en9-slavery:The triangular trade", "tema:sf9-globalisering:1492: To verdener møtes", "tema:sf9-kolonialisme:Slavehandel og plantasjer"],
     alt: "Kart over Atlanterhavet med en trekant mellom Europa, Vest-Afrika og Amerika.",
     nb: "Trekanthandelen mellom Europa, Afrika og Amerika.",
     en: "The triangular trade: goods from Europe to Africa, enslaved people from Africa to the Americas, and sugar, cotton and tobacco back to Europe." },
@@ -1971,5 +1972,33 @@ LV.bilder = [
   { id: "gl-verdikjede", fil: "gl-verdikjede.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-globalisering", via: "Les verden", bredde: 1100,
     steder: ["tema:sf9-globalisering:Globale verdikjeder"],
     alt: "Seks fargede bokser med piler mellom: 1 Bomull (India/USA), 2 Stoff (Kina), 3 Sying (Bangladesh), 4 Frakt (containerskip), 5 Salg (Norge), 6 Avfall (Chile, Atacama).",
-    nb: "Et forenklet eksempel på en global verdikjede for en olabukse. Hvert ledd kan ligge i et nytt land." }
+    nb: "Et forenklet eksempel på en global verdikjede for en olabukse. Hvert ledd kan ligge i et nytt land." },
+  { id: "ko-afrika-1880-1914", fil: "ko-afrika-1880-1914.png", kreditt: "Les verden (kartdata: historical-basemaps, A. Ourednik m.fl.)", lisens: "gpl3", kilde: "https://github.com/aourednik/historical-basemaps", via: "historical-basemaps", bredde: 1100,
+    steder: ["tema:sf9-kolonialisme:Kappløpet om Afrika"],
+    alt: "To kart over Afrika side om side. I 1880 er nesten hele kontinentet lysbeige for afrikanske stater, med bare små fargede områder langs kysten. I 1914 er nesten hele Afrika farget i kolonimaktenes farger, bortsett fra Etiopia og Liberia.",
+    nb: "Hvem styrte i Afrika i 1880 og i 1914? På bare 34 år ble nesten hele kontinentet delt mellom sju europeiske land. Bare Etiopia og Liberia var selvstendige. Kartet er forenklet og omtrentlig." },
+  { id: "ko-berlinkonferansen", fil: "ko-berlinkonferansen.jpg", kreditt: "Adalbert von Rößler", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg", via: "Wikimedia Commons", bredde: 960,
+    steder: ["tema:sf9-kolonialisme:Kappløpet om Afrika"],
+    alt: "Gammel tegning av mange menn i dress rundt et langt bord i en stor sal. På veggen bak henger et stort kart over Afrika.",
+    nb: "Berlinkonferansen 1884–1885, tegnet i et tysk blad. Europeiske diplomater bestemmer reglene for delingen av Afrika foran et kart over kontinentet. Ingen afrikanere var til stede." },
+  { id: "ko-rhodes-colossus", fil: "ko-rhodes-colossus.png", kreditt: "Edward Linley Sambourne (Punch, 1892)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png", via: "Wikimedia Commons", bredde: 500,
+    steder: ["tema:sf9-kolonialisme:Hvorfor ville de ha kolonier?"],
+    alt: "Karikatur av en mann i kolonialuniform som står med ett ben i Nord-Afrika og ett i Sør-Afrika, med armene utstrakt og en telegraftråd mellom hendene.",
+    nb: "«The Rhodes Colossus» fra det britiske bladet Punch i 1892. Cecil Rhodes står over hele Afrika og drømmer om en telegraflinje og jernbane fra Kapp til Kairo." },
+  { id: "ko-kongo-system", fil: "ko-kongo-system.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-kolonialisme", via: "Les verden", bredde: 1100,
+    steder: ["tema:sf9-kolonialisme:Gummi og tvang"],
+    alt: "Flytskjema med seks bokser: Leopold 2. i Brussel gir tillatelse til selskaper og stat, som gir ordre til Force Publique, som tvinger landsbyene til å samle gummi. Gummien fraktes med elvebåter og skip til Europa og USA, og pengene går tilbake til Leopold.",
+    nb: "Et forenklet bilde av hvordan systemet i Kongofristaten fungerte – fra kongen i Brussel til landsbyene i regnskogen og tilbake." },
+  { id: "ko-punch-rubber", fil: "ko-punch-rubber.jpg", kreditt: "Edward Linley Sambourne (Punch, 1906)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Punch_congo_rubber_cartoon.jpg", via: "Wikimedia Commons", bredde: 500,
+    steder: ["tema:sf9-kolonialisme:Verden får vite"],
+    alt: "Karikatur der en afrikansk mann er omviklet av en enorm gummislange med hodet til Leopold 2. og en krone.",
+    nb: "«In the Rubber Coils» fra det britiske bladet Punch i 1906 viser Leopold 2. som en gummislange som kveler en afrikansk mann. Tegningen kritiserte Leopold, men måten afrikaneren er tegnet på, viser også tidens rasistiske bilder av afrikanere." },
+  { id: "ko-leopold", fil: "ko-leopold.jpg", kreditt: "Ukjent fotograf (ca. 1900)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Leopold_ii_garter_knight.jpg", via: "Wikimedia Commons", bredde: 500,
+    steder: ["tema:sf9-kolonialisme:En konges private koloni"],
+    alt: "Svart-hvitt-fotografi av en eldre mann med stort, langt skjegg. Han har på seg uniform med epåletter og en tung ordenskjede over brystet.",
+    nb: "Kong Leopold 2. av Belgia (1835–1909). Han eide Kongofristaten privat i over 20 år, men reiste aldri selv til Kongo." },
+  { id: "ko-casement", fil: "ko-casement.jpg", kreditt: "Stuart, London (ca. 1900)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Roger_Casement.jpg", via: "Wikimedia Commons", bredde: 330,
+    steder: ["tema:sf9-kolonialisme:Verden får vite"],
+    alt: "Gammelt portrettfotografi av en mann med mørkt skjegg, sett fra siden.",
+    nb: "Roger Casement (1864–1916) var britisk konsul. Rapporten hans fra 1904 beskrev overgrepene i Kongo og ble lest over hele verden." }
 ];
