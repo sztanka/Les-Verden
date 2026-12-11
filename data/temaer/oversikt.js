@@ -919,7 +919,7 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 9,
     tittel: "Næringsveier – hva lever vi av?",
-    kort: "Fra fiske og jordbruk til olje, havbruk og IT – hvordan næringslivet i Norge har forandret seg.",
+    kort: "Primær-, sekundær- og tertiærnæringer, bransjer, import, eksport, toll og avgifter – fra bondesamfunn til oljeland, og hva vi skal leve av i framtiden.",
     sted: { navn: "Lofoten", lat: 68.15, lon: 13.61, sjekket: true },
     bilde: "assets/bilder/unsplash-1681027100002-0cd58c68b4f2.jpg",
     bildeAlt: "Fiskebåter i havna i Henningsvær i Lofoten, med snødekte fjell i bakgrunnen",
@@ -929,7 +929,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Rundt 1850 jobbet omtrent tre av fire nordmenn i jordbruk, skogbruk og fiske. I dag er det bare rundt 2–3 prosent.",
-      "Norge er verdens største produsent av atlantisk oppdrettslaks."
+      "Norge er verdens største produsent av atlantisk oppdrettslaks.",
+      "I 1950 var det rundt 100 000 fiskere i Norge. I 2019 var det rundt 11 000.",
+      "Norge har høy toll på mange landbruksvarer, som kjøtt og ost, men nesten ingen toll på industrivarer."
     ]
   },
   {
