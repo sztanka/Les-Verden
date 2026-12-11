@@ -1277,7 +1277,7 @@ LV.bilder = [
     alt: "Maleri av en stor festning med tårn, innhyllet i røyk, mens en folkemengde stormer fram.",
     nb: "Stormingen av Bastillen 14. juli 1789, malt av Jean-Pierre Houël samme år." },
   { id: "napoleon-alpene", fil: "napoleon-alpene.jpg", kreditt: "Jacques-Louis David", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg",
-    steder: ["tema:sf8-napoleon:Statskuppet i 1799", "tema:sf8-kart-og-kartlesing:Fjellkjeder som grenser"],
+    steder: ["tema:sf8-napoleon:Statskuppet i 1799", "tema:sf8-kart-og-kartlesing:Fjellkjeder som grenser", "tema:sf9-medier-pavirkning:Falske nyheter og deepfakes"],
     alt: "Maleri av Napoleon på en steilende hvit hest i fjellet, med en rød kappe som blafrer i vinden.",
     nb: "«Napoleon krysser Alpene» (1801). I virkeligheten red Napoleon på et muldyr i godt vær. Maleriet er propaganda: Det skulle vise ham som en modig helt." },
   { id: "eidsvoll-1814", fil: "eidsvoll-1814.jpg", kreditt: "Oscar Wergeland", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Eidsvoll_riksraad_1814.jpeg",
@@ -2040,5 +2040,17 @@ LV.bilder = [
   { id: "lk-tall", fil: "lk-tall.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-likestilling", via: "Les verden", bredde: 1300,
     steder: ["tema:sf9-likestilling:Er vi i mål?"],
     alt: "To søylediagrammer. Til venstre: andelen barn i barnehage økte fra 32 prosent i 1990 til 62 prosent i 2000 og 91 prosent i 2016. Til høyre: kvinners lønn i prosent av menns lønn økte fra 67,8 prosent i 1960 til 87 prosent i 2010.",
-    nb: "Utbyggingen av barnehager gjorde det mulig for flere kvinner å ha jobb – og lønnsforskjellen har blitt mindre. Tall fra SSB via Store norske leksikon." }
+    nb: "Utbyggingen av barnehager gjorde det mulig for flere kvinner å ha jobb – og lønnsforskjellen har blitt mindre. Tall fra SSB via Store norske leksikon." },
+  { id: "md-mediebruk", fil: "md-mediebruk.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-medier-pavirkning", via: "Les verden", bredde: 1030,
+    steder: ["tema:sf9-medier-pavirkning:Fra avis til app"],
+    alt: "Søylediagram som sammenligner 1991 og 2022. Fjernsyn falt fra 81 til 47 prosent, radio fra 71 til 49 prosent, mens internett økte fra 7 prosent i 1997 til 93 prosent.",
+    nb: "Andelen nordmenn som bruker ulike medier en vanlig dag. På 30 år har internett tatt over for TV og radio." },
+  { id: "md-nyhetskriterier", fil: "md-nyhetskriterier.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-medier-pavirkning", via: "Les verden", bredde: 1050,
+    steder: ["tema:sf9-medier-pavirkning:Hva blir en nyhet?"],
+    alt: "Fem fargede kort med store bokstaver V, I, S, A og K: vesentlig, identifikasjon, sensasjon, aktuell og konflikt, med en kort forklaring på hvert.",
+    nb: "Fem nyhetskriterier som journalister bruker når de velger hva som blir nyheter. Huskeord: VISAK." },
+  { id: "md-kildekritikk", fil: "md-kildekritikk.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-medier-pavirkning", via: "Les verden", bredde: 960,
+    steder: ["tema:sf9-medier-pavirkning:Kildekritikk i praksis"],
+    alt: "Fire nummererte bokser: Hvem? Hvorfor? Når? Hvor ellers? – med korte tips til hvordan du sjekker en kilde. Nederst står en advarsel om å stoppe opp når en sak vekker sterke følelser.",
+    nb: "Fire spørsmål å stille før du deler noe på nettet." }
 ];

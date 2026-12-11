@@ -1105,7 +1105,7 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 9,
     tittel: "Medier og påvirkning",
-    kort: "Den fjerde statsmakt, algoritmer, ekkokamre, falske nyheter og reklame – og hvordan du kan være kildekritisk.",
+    kort: "Fra partiaviser til TikTok: den fjerde statsmakt, mediemangfold, nyhetskriterier, algoritmer, desinformasjon og valgpåvirkning – og kildekritikk i praksis.",
     bilde: "assets/bilder/unsplash-1651465531201-7e430660fd82.jpg",
     bildeAlt: "Et TV-studio med kamera og lys rettet mot nyhetsdesken",
     kreditt: "Brad Weaver",
@@ -1114,7 +1114,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Norge har i mange år ligget øverst på listen over land med størst pressefrihet.",
-      "Fra 2022 må reklame med retusjerte kropper merkes i Norge."
+      "Fra 2022 må reklame med retusjerte kropper merkes i Norge.",
+      "Norge har vært nummer én på Reportere uten grensers pressefrihetsindeks ti år på rad (2017–2026).",
+      "Politisk reklame er ikke lov på TV i Norge."
     ]
   },
   {
