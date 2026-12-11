@@ -1079,8 +1079,9 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 9,
     tittel: "Kriminalitet og straff",
-    kort: "Hvorfor bryter noen loven, og hva skal straff være godt for? Om rettsstaten og norske fengsler.",
+    kort: "Hvorfor bryter noen loven, og hva skjer fra anmeldelse til dom? Om mørketall, rettssaken, straff og fengsler – og om ungdom, kriminell lavalder og ungdomsstraff.",
     sted: { navn: "Halden", lat: 59.12, lon: 11.39 },
+    ekstraSteder: [{ navn: "Bastøy fengsel", lat: 59.38, lon: 10.53 }, { navn: "Høyesterett (Oslo)", lat: 59.915, lon: 10.738 }],
     bilde: "assets/bilder/unsplash-1568092806323-8ec13dfa9b92.jpg",
     bildeAlt: "En tom rettssal med dommerbord, vitneboks og trebenker",
     kreditt: "David Veksler",
@@ -1089,7 +1090,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Den kriminelle lavalderen i Norge er 15 år.",
-      "Omtrent én av fem som slippes ut av fengsel i Norge, blir dømt for ny kriminalitet innen to år – et av de laveste tallene i verden."
+      "Omtrent én av fem som slippes ut av fengsel i Norge, blir dømt for ny kriminalitet innen to år – et av de laveste tallene i verden.",
+      "Ungdom under 18 år kan aldri få mer enn 15 års fengsel i Norge.",
+      "Den kriminelle lavalderen i Norge var 14 år fram til 1987."
     ]
   },
   {
