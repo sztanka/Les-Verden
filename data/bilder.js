@@ -52,7 +52,7 @@ LV.bilder = [
     alt: "Tegning av et norsk flagg som vaier, med påskriften «Eget konsulatvæsen» skrevet på korset.",
     nb: "Postkort fra 1904 tegnet av Olaf Krohn: «Eget Konsulatvæsen» står skrevet på det norske flagget." },
   { id: "u5-brister-bandet", fil: "u5-brister-bandet.jpg", kreditt: "Ukjent kunstner / Söndags-Nisse", lisens: "pd", kilde: "https://snl.no/Unionsoppl%C3%B8sningen_i_1905", via: "Store norske leksikon",
-    steder: ["tema:sf8-unionen-1905:Lydrikepunktene"],
+    steder: ["tema:sf8-unionen-1905:Lydrikepunktene", "tema:sf9-nasjonalisme:Unionen med Sverige"],
     alt: "Svart-hvitt avistegning. En katt og en hund er bundet sammen med et tau som har tatt fyr, og en mann ved et bord prøver å slukke.",
     nb: "«Brister bandet?» – tegning fra det svenske vittighetsbladet Söndags-Nisse i februar 1905. Norge er en rasende katt, Sverige en snill hund. Statsminister Boström prøver å slukke brannen i unionsbåndet. Legg merke til hvordan tegneren framstiller de to landene." },
   { id: "u5-michelsen", fil: "u5-michelsen.jpg", kreditt: "Ukjent fotograf", lisens: "pd", kilde: "https://snl.no/Unionsoppl%C3%B8sningen_i_1905", via: "Store norske leksikon",
@@ -64,7 +64,7 @@ LV.bilder = [
     alt: "Gammelt svart-hvitt fotografi fra stortingssalen, full av mennesker. Galleriene er pyntet med flagg.",
     nb: "Stortinget vedtar 7. juni-vedtaket i 1905." },
   { id: "u5-flagg-akershus", fil: "u5-flagg-akershus.jpg", kreditt: "Anders Beer Wilse", lisens: "pd", kilde: "https://snl.no/Unionsoppl%C3%B8sningen_i_1905", via: "Store norske leksikon",
-    steder: ["tema:sf8-unionen-1905:7. juni 1905"],
+    steder: ["tema:sf8-unionen-1905:7. juni 1905", "tema:sf9-nasjonalisme:1905: Norge blir selvstendig"],
     alt: "Kolorert gammelt fotografi av soldater som heiser et stort norsk flagg ved en flaggstang. En kanon står i forgrunnen.",
     nb: "Det rene norske flagget, uten unionsmerke, heises på Akershus festning 9. juni 1905, to dager etter 7. juni-vedtaket." },
   { id: "u5-ja-postkort", fil: "u5-ja-postkort.jpg", kreditt: "Ukjent", lisens: "pd", kilde: "https://snl.no/folkeavstemningen_om_unionsoppl%C3%B8sning_i_1905", via: "Store norske leksikon",
@@ -385,7 +385,7 @@ LV.bilder = [
     alt: "Svart-hvitt foto av en eldre, skallet mann med bart i militæruniform som sitter i en stol.",
     nb: "Otto von Bismarck i 1889. Han var Preussens statsminister fra 1862 og tysk rikskansler fra 1871 til 1890." },
   { id: "sam-keiserproklamasjonen", fil: "sam-keiserproklamasjonen.jpg", kreditt: "Anton von Werner", lisens: "pd", kilde: "https://snl.no/Otto_von_Bismarck", via: "Store norske leksikon",
-    steder: ["tema:sf8-italia-tyskland:Keiserriket blir til – Wilhelm 1."],
+    steder: ["tema:sf8-italia-tyskland:Keiserriket blir til – Wilhelm 1.", "tema:sf9-nasjonalisme:Samling og splittelse i Europa"],
     alt: "Maleri av en praktfull sal med speil der offiserer løfter sablene mot en gruppe menn på en scene.",
     nb: "Wilhelm 1. blir utropt til tysk keiser i Speilsalen i Versailles 18. januar 1871. Bismarck står midt i bildet i hvit uniform. Maleri av Anton von Werner fra 1885." },
   { id: "sam-wilhelm1", fil: "sam-wilhelm1.jpg", kreditt: "Ukjent / Das Bundesarchiv", lisens: "bysa3", kilde: "https://snl.no/Vilhelm_1._-_tysk_keiser_1871-1888", via: "Store norske leksikon",
@@ -2008,5 +2008,9 @@ LV.bilder = [
   { id: "nm-tre-typer", fil: "nm-tre-typer.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-nasjonale-minoriteter", via: "Les verden", bredde: 1240,
     steder: ["tema:sf9-nasjonale-minoriteter:Tre slags minoriteter"],
     alt: "Tre bokser side om side: urfolk, territorielle minoriteter og innvandrere, med hva hver gruppe ofte krever og eksempler.",
-    nb: "Forskere skiller ofte mellom tre hovedtyper minoriteter. Hver type har ulike krav til staten." }
+    nb: "Forskere skiller ofte mellom tre hovedtyper minoriteter. Hver type har ulike krav til staten." },
+  { id: "na-nasjon-stat", fil: "na-nasjon-stat.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-nasjonalisme", via: "Les verden", bredde: 1140,
+    steder: ["tema:sf9-nasjonalisme:Hva er en nasjon?"],
+    alt: "Fire fargede bokser: én nasjon – én stat, én stat – flere nasjoner, én nasjon delt på flere stater, og nasjon uten egen stat, med forklaring og eksempler i hver boks.",
+    nb: "Nasjon og stat er ikke alltid det samme. Fire måter de kan passe – eller ikke passe – sammen på." }
 ];

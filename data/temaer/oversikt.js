@@ -752,8 +752,9 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 9,
     tittel: "Nasjonalisme og 1905",
-    kort: "Eventyr, bunader og unionsoppløsning – nasjonalismens lyse og mørke sider.",
+    kort: "Hva er en nasjon? Samling og splittelse i Europa, nasjonalromantikk og unionsoppløsningen i 1905 – og nasjonalismens lyse og mørke sider før og nå.",
     sted: { navn: "Karlstad", lat: 59.38, lon: 13.5 },
+    ekstraSteder: [{ navn: "Stortinget (7. juni 1905)", lat: 59.913, lon: 10.74 }, { navn: "Versailles (det tyske keiserriket 1871)", lat: 48.805, lon: 2.12 }, { navn: "Edinburgh (folkeavstemningen 2014)", lat: 55.95, lon: -3.19 }],
     bilde: "assets/bilder/unsplash-1616263674612-842b02a25dbe.jpg",
     bildeAlt: "En norsk stavkirke",
     kreditt: "Karo K.",
@@ -762,7 +763,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "I folkeavstemningen om unionsoppløsningen i 1905 stemte bare 184 nordmenn nei.",
-      "Asbjørnsen og Moe ga ut de første norske folkeeventyrene i 1841."
+      "Asbjørnsen og Moe ga ut de første norske folkeeventyrene i 1841.",
+      "Mellom 1960 og 1965 fikk FN 33 nye medlemsland – de fleste tidligere kolonier."
     ]
   },
   {
