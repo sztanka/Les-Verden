@@ -1061,7 +1061,9 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 9,
     tittel: "Likestilling – fra stemmerett til i dag",
-    kort: "Kvinnesaken, stemmeretten i 1913, kvinneregjeringen og fedrekvoten – og det som gjenstår.",
+    kort: "Fra umyndige kvinner i 1814 til stemmerett, husmorepoken, kvinnebevegelsen og kvinneregjeringen – og hva diskriminering er og hva som gjenstår i dag.",
+    sted: { navn: "Stortinget (stemmeretten 1913)", lat: 59.913, lon: 10.74 },
+    ekstraSteder: [{ navn: "Utsira (første kvinnelige ordfører 1925)", lat: 59.31, lon: 4.88 }],
     bilde: "https://images.unsplash.com/photo-1488942446680-85dd7de440ef?w=800&q=80&auto=format&fit=crop",
     bildeAlt: "En stor folkemengde med plakater i et demonstrasjonstog",
     kreditt: "Vlad Tchompalov",
@@ -1070,7 +1072,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Kvinner i Norge fikk alminnelig stemmerett i 1913.",
-      "I 1986 var åtte av atten statsråder kvinner – «kvinneregjeringen»."
+      "I 1986 var åtte av atten statsråder kvinner – «kvinneregjeringen».",
+      "I 1905 samlet kvinnene inn nesten 280 000 underskrifter for unionsoppløsningen – selv om de ikke fikk stemme.",
+      "Fram til 1888 var gifte kvinner i Norge umyndige og fikk ikke bestemme over sin egen lønn."
     ]
   },
   {
