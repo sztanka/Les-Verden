@@ -709,7 +709,7 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 9,
     tittel: "Utvandringen til Amerika",
-    kort: "Hvorfor 800 000 nordmenn reiste over Atlanterhavet – og hvordan livet ble i Amerika.",
+    kort: "800 000 nordmenn dro over havet. Push og pull, utvandringsbølger, amerikabrev, reisen via Ellis Island, livet på prærien, jorda som ble tatt fra urfolk – og de som kom hjem igjen.",
     sted: { navn: "Stavanger", lat: 58.97, lon: 5.73 },
     ekstraSteder: [{ navn: "Ellis Island, New York", lat: 40.7, lon: -74.04 }],
     bilde: "assets/bilder/unsplash-1605999358548-c8593e96cb83.jpg",
@@ -720,7 +720,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Da sluppen Restauration kom fram til New York i 1825, var det én passasjer mer om bord enn da den dro – et barn ble født underveis.",
-      "Rundt 800 000 nordmenn utvandret til Amerika mellom 1825 og 1930."
+      "Rundt 800 000 nordmenn utvandret til Amerika mellom 1825 og 1930.",
+      "I toppåret 1882 utvandret nesten 29 000 nordmenn.",
+      "Omtrent én av fire utvandrere kom senere tilbake til Norge."
     ]
   },
   {
