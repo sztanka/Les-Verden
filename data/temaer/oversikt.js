@@ -1028,7 +1028,7 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 9,
     tittel: "Økonomi – fra lommepenger til statsbudsjett",
-    kort: "Tilbud og etterspørsel, skatt, inflasjon og rente – og hvordan du styrer din egen økonomi.",
+    kort: "Knapphet, inntekt og formue, tilbud og etterspørsel, BNP og kriser, skatt og statsbudsjettet, rente og inflasjon – og din egen økonomi som arbeidstaker og forbruker.",
     sted: { navn: "Oslo (Norges Bank)", lat: 59.91, lon: 10.74 },
     bilde: "assets/bilder/unsplash-1516570161787-2fd917215a3d.jpg",
     bildeAlt: "Mynter og sedler i en haug",
@@ -1038,7 +1038,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Norges Bank ble opprettet i 1816, og kronen ble innført i 1875.",
-      "Ordet økonomi kommer fra gresk og betyr «husholdning»."
+      "Ordet økonomi kommer fra gresk og betyr «husholdning».",
+      "Omtrent en firedel av statens inntekter kommer fra oljefondet.",
+      "Folketrygden – med pensjoner, uføretrygd og sykepenger – er den største utgiften på statsbudsjettet."
     ]
   },
   {

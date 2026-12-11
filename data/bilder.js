@@ -117,7 +117,7 @@ LV.bilder = [
     alt: "Politifoto av en mann i dress, tatt både fra siden og forfra. Under står fangenummeret C 28169.",
     nb: "Politifotoet av Al Capone fra 17. juni 1931, samme år som han ble dømt for skattesvik." },
   { id: "mk-wall-street", fil: "mk-wall-street.jpg", kreditt: "Ukjent fotograf", lisens: "pd", kilde: "https://snl.no/Wall_Street-krakket_i_1929", via: "Store norske leksikon",
-    steder: ["tema:sf9-mellomkrigstiden:Krakket på Wall Street"],
+    steder: ["tema:sf9-mellomkrigstiden:Krakket på Wall Street", "tema:sf9-okonomi:Kriser og konjunkturer"],
     alt: "En stor folkemengde og gamle biler fyller en gate mellom høye bygninger i New York.",
     nb: "Folk samler seg på Wall Street i New York etter at aksjemarkedet stupte i oktober 1929." },
   { id: "mk-hooverville", fil: "mk-hooverville.jpg", kreditt: "Farm Security Administration / Library of Congress", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Hooverville_Portland_Oregon_1936.jpg",
@@ -2084,5 +2084,17 @@ LV.bilder = [
   { id: "ut-bakken-1898", fil: "ut-bakken-1898.jpg", kreditt: "John McCarthy (1898)", lisens: "pd", kilde: "https://commons.wikimedia.org/wiki/File:Hultstrand61.jpg", via: "Wikimedia Commons", bredde: 460,
     steder: ["tema:sf9-utvandringen:Fra norsk til norskamerikaner"],
     alt: "Gammelt svart-hvitt-fotografi av et lavt hus bygd av jordtorv på en flat prærie. En mann med hatt står til venstre, en kvinne står i døra, og to små barn står i gresset foran.",
-    nb: "Familien Bakken foran torvhuset sitt nær Milton i Nord-Dakota i 1898. Marget Bakken var utvandrer fra Telemark, og John var sønn av norske innvandrere." }
+    nb: "Familien Bakken foran torvhuset sitt nær Milton i Nord-Dakota i 1898. Marget Bakken var utvandrer fra Telemark, og John var sønn av norske innvandrere." },
+  { id: "ok-kretslop", fil: "ok-kretslop.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-okonomi", via: "Les verden", bredde: 1130,
+    steder: ["tema:sf9-okonomi:Det økonomiske kretsløpet"],
+    alt: "Diagram med fire bokser: husholdninger, bedrifter, staten og kommunene, og banker. Piler viser at husholdningene gir arbeidskraft til bedriftene og får lønn tilbake, at både husholdninger og bedrifter betaler skatt til staten, at staten gir skole, helse og trygd tilbake, og at husholdningene sparer i banken mens bedriftene låner.",
+    nb: "Pengene går rundt i et kretsløp mellom husholdninger, bedrifter, staten og bankene." },
+  { id: "ok-budsjettaret", fil: "ok-budsjettaret.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-okonomi", via: "Les verden", bredde: 1130,
+    steder: ["tema:sf9-okonomi:Statsbudsjettet"],
+    alt: "Fem fargede bokser med piler mellom: hele året før forbereder regjeringen budsjettet, i starten av oktober legges «gul bok» fram, i oktober og november behandler Stortinget forslaget, i desember vedtas budsjettet («blå bok»), og fra 1. januar gjelder det.",
+    nb: "Statsbudsjettets vei fra regjeringen til Stortinget." },
+  { id: "ok-rentes-rente", fil: "ok-rentes-rente.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf9-okonomi", via: "Les verden", bredde: 1040,
+    steder: ["tema:sf9-okonomi:Budsjett og sparing"],
+    alt: "Linjediagram over 30 år. En grønn kurve med rentes rente stiger fra 1000 kroner til 1629 kroner etter 10 år, 2653 kroner etter 20 år og 4322 kroner etter 30 år. En stiplet grå linje uten rentes rente stiger bare jevnt til 2500 kroner.",
+    nb: "Rentes rente: Pengene vokser raskere og raskere jo lenger de står. Utregnet eksempel med 5 prosent rente." }
 ];
