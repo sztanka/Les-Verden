@@ -442,9 +442,9 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 10,
     tittel: "Avkolonisering",
-    kort: "Fra Gandhis saltmarsj til «Afrikas år» – hvordan koloniene ble selvstendige stater.",
+    kort: "Fra Gandhis saltmarsj og krigen i Indonesia til «Afrikas år», Bandung og Vest-Sahara – hvordan koloniene ble selvstendige stater, og hva kolonitiden etterlot seg.",
     sted: { navn: "New Delhi", lat: 28.61, lon: 77.21 },
-    ekstraSteder: [{ navn: "Accra, Ghana", lat: 5.56, lon: -0.2 }, { navn: "Nairobi, Kenya", lat: -1.29, lon: 36.82 }, { navn: "Alger, Algerie", lat: 36.75, lon: 3.06 }],
+    ekstraSteder: [{ navn: "Accra, Ghana", lat: 5.56, lon: -0.2 }, { navn: "Nairobi, Kenya", lat: -1.29, lon: 36.82 }, { navn: "Alger, Algerie", lat: 36.75, lon: 3.06 }, { navn: "Jakarta, Indonesia", lat: -6.2, lon: 106.85 }, { navn: "Bandung, Indonesia", lat: -6.92, lon: 107.61 }],
     bilde: "assets/bilder/unsplash-1587474260584-136574528ed5.jpg",
     bildeAlt: "India Gate i New Delhi under en rosa himmel",
     kreditt: "shalender kumar",
@@ -453,7 +453,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "I 1960 ble 17 afrikanske land selvstendige – året kalles «Afrikas år».",
-      "Da India og Pakistan ble delt i 1947, flyktet rundt 15 millioner mennesker."
+      "Da India og Pakistan ble delt i 1947, flyktet rundt 15 millioner mennesker.",
+      "I 1945 levde over 750 millioner mennesker i kolonier. FN hadde da 51 medlemmer – i dag har FN 193.",
+      "I 1955 møttes 29 land fra Asia og Afrika i Bandung i Indonesia – uten ett eneste land fra Europa."
     ]
   },
   {
