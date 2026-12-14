@@ -343,9 +343,9 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 10,
     tittel: "Holocaust",
-    kort: "Hvordan fordommer og hat endte i drapet på seks millioner jøder – og hva som skjedde i Norge.",
+    kort: "Fra middelalderens jødehat, pogromer og sionisme til nazistenes ghettoer, Warszawa-opprøret og dødsleirene – og hva som skjedde i Norge.",
     sted: { navn: "Auschwitz (Oświęcim)", lat: 50.03, lon: 19.18 },
-    ekstraSteder: [{ navn: "Amsterdam (Anne Frank)", lat: 52.375, lon: 4.884 }, { navn: "Oslo (Donau, 1942)", lat: 59.905, lon: 10.735 }],
+    ekstraSteder: [{ navn: "Amsterdam (Anne Frank)", lat: 52.375, lon: 4.884 }, { navn: "Oslo (Donau, 1942)", lat: 59.905, lon: 10.735 }, { navn: "Warszawa-ghettoen", lat: 52.24, lon: 20.99 }, { navn: "Treblinka", lat: 52.63, lon: 22.05 }, { navn: "Wannsee (Berlin)", lat: 52.43, lon: 13.17 }],
     bilde: "assets/bilder/unsplash-1747197948501-539caea4f54f.jpg",
     bildeAlt: "Betongblokkene i minnesmerket over de myrdede jødene i Europa, Berlin",
     kreditt: "Yoav Aziz",
@@ -353,7 +353,9 @@ window.LV.temaer = [
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
-      "Av de 773 jødene som ble deportert fra Norge, overlevde bare 34.",
+      "Av de 772 jødene som ble deportert fra Norge, overlevde bare rundt 35.",
+      "Grunnloven fra 1814 nektet jøder å komme til Norge helt til 1851.",
+      "I 1940 planla nazistene å sende Europas jøder til Madagaskar – en plan som ble lagt bort samme år.",
       "27. januar, dagen Auschwitz ble befridd i 1945, er den internasjonale minnedagen for Holocaust."
     ]
   },
