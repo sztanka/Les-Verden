@@ -403,8 +403,9 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 10,
     tittel: "FN og menneskerettighetene",
-    kort: "Hvorfor FN ble opprettet, hvordan det fungerer, og hvilke rettigheter alle mennesker har.",
+    kort: "Hvorfor FN ble opprettet, hvem som bestemmer i Sikkerhetsrådet, hvilke rettigheter alle mennesker har – og hvorfor mange sier FN er i krise.",
     sted: { navn: "New York (FN)", lat: 40.75, lon: -73.97 },
+    ekstraSteder: [{ navn: "San Francisco (FN-pakten 1945)", lat: 37.78, lon: -122.42 }, { navn: "Paris (verdenserklæringen 1948)", lat: 48.86, lon: 2.29 }, { navn: "Haag (Den internasjonale domstolen)", lat: 52.09, lon: 4.30 }],
     bilde: "assets/bilder/unsplash-1727221167365-d365e63e7ebc.jpg",
     bildeAlt: "FNs hovedkvarter i New York med flagg foran",
     kreditt: "Nils Huenerfuerst",
@@ -413,7 +414,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "FNs første generalsekretær var nordmannen Trygve Lie.",
-      "Barnekonvensjonen er den menneskerettighetskonvensjonen som flest land i verden har sluttet seg til."
+      "Barnekonvensjonen er den menneskerettighetskonvensjonen som flest land i verden har sluttet seg til.",
+      "Møtesalen til FNs sikkerhetsråd i New York var en gave fra Norge.",
+      "Verdenserklæringen om menneskerettighetene er oversatt til over 500 språk."
     ]
   },
   {
