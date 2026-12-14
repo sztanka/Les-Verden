@@ -620,9 +620,9 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 10,
     tittel: "Ekstremisme og terror",
-    kort: "Hva er radikalisering? 22. juli, 11. september, IS og Taliban – og hvordan ekstremisme kan forebygges.",
+    kort: "Hva er ekstremisme og terror? 11. september 2001, veien fra al-Qaida til IS, 22. juli 2011 – og hvordan terror kan stoppes og forebygges.",
     sted: { navn: "Oslo (Regjeringskvartalet)", lat: 59.915, lon: 10.745 },
-    ekstraSteder: [{ navn: "Utøya", lat: 60.023, lon: 10.25 }],
+    ekstraSteder: [{ navn: "Utøya", lat: 60.023, lon: 10.25 }, { navn: "World Trade Center, New York", lat: 40.712, lon: -74.013 }, { navn: "Paris", lat: 48.857, lon: 2.352 }],
     bilde: "assets/bilder/unsplash-1550015296-7fd664acc768.jpg",
     bildeAlt: "En rød rose",
     kreditt: "Ricky Kharawala",
@@ -631,7 +631,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Etter 22. juli 2011 gikk hundretusener i rosetog over hele Norge.",
-      "PST melder at stadig yngre personer blir radikalisert på nettet."
+      "PST melder at stadig yngre personer blir radikalisert på nettet.",
+      "Over 400 brannfolk og politifolk ble drept da de prøvde å redde andre 11. september 2001.",
+      "Rundt 100 personer med tilknytning til Norge reiste for å kjempe i Syria og Irak."
     ]
   },
   {
