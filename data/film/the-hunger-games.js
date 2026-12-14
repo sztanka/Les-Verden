@@ -36,7 +36,7 @@ LV.film = {
   fordypning: [
     "Read the first chapters of the novel and compare them with the film. What is different, and why do you think the filmmakers changed it?",
     "Find out about the Roman expression «bread and circuses». How does it fit the society in Panem?",
-    "Compare Panem with a real dictatorship today or in history. Use the topic «Demokrati og diktatur».",
+    "Compare Panem with a real dictatorship today or in history. Use the topic «Politiske systemer».",
     "Write a movie review of The Hunger Games. Use the guide «How to write a movie review»."
   ],
   advarsel: "Vold mellom ungdom, men lite blod vises. Aldersgrense i USA: PG-13. Sjekk norsk aldersgrense før visning.",

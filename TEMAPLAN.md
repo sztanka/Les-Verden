@@ -103,14 +103,14 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] Klimaendringer (`sf10-klimaendringer`) – utvidet desember 2026 til stort tema i fem deler (16 avsnitt, med havforsuring/havis, IPCC, Parisavtalen, klimaloven og klimatilpasning fra SNL)
 - [x] Climate Change – Our Warming World (`en10-climate-change`, engelsk) – nytt desember 2026 ↔ *Klimaendringer*
 - [x] Internasjonalt samarbeid (`sf10-internasjonalt-samarbeid`) – EU, NATO
-- [x] Demokrati og diktatur (`sf10-demokrati-diktatur`) ↔ *Democracy and Citizenship*
+- [x] Politiske systemer (`sf10-demokrati-diktatur`, tidligere «Demokrati og diktatur») ↔ *Democracy and Citizenship*
 - [x] Polarisering (`sf10-polarisering`) ↔ *Group Think*
 - [x] Konflikt og konfliktløsning (`sf10-konfliktlosning`)
 - [x] Utdanning og yrkesvalg (`sf10-utdanning-yrkesvalg`)
 
 ### Engelsk (eksamenstemaene først)
 - [x] Indigenous Peoples (`en10-indigenous-peoples`) – kort sammenligningstema om urfolk i verden og samene (desember 2026; Native Americans har eget tema på 9. trinn) ↔ *Fornorskingen*
-- [x] Democracy and Citizenship (`en10-democracy-citizenship`) ↔ *Demokrati og diktatur*
+- [x] Democracy and Citizenship (`en10-democracy-citizenship`) ↔ *Politiske systemer*
 - [x] ~~Oppression (`en10-oppression`)~~ – delt opp desember 2026 i *Slavery and Oppression* (9. trinn), *The Civil Rights Movement* og *Apartheid in South Africa* (10. trinn). Gamle lenker sendes videre til `en9-slavery`.
 - [x] Apartheid in South Africa (`en10-apartheid`) – stort engelsktema i fem deler ↔ *Apartheid* (samfunnsfag), *The Civil Rights Movement*
 - [x] The Civil Rights Movement (`en10-civil-rights`) – stort tema i seks deler: fra slaveri og Jim Crow til Black Lives Matter; protestformer, personer, filmkobling ↔ *Oppression*, *Rasisme og diskriminering*

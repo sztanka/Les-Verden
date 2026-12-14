@@ -312,7 +312,7 @@ window.LV.tema = {
         "Det finnes også mer stille utfordringer. Lovverket er blitt så omfattende og komplisert at det kan være vanskelig for vanlige folk å finne fram i det uten hjelp fra jurister. Flere regler kommer fra internasjonale avtaler, og noen saker avgjøres av internasjonale domstoler. Mange mener også at stadig flere politiske spørsmål blir avgjort i rettssalen i stedet for av folkevalgte. Dette kalles [[rettsliggjøring]]."
       ],
       utfordring: [
-        "Hvorfor tror du ledere som vil ha mer makt, ofte begynner med å svekke domstolene og pressen? Bruk temaet «Demokrati og diktatur».",
+        "Hvorfor tror du ledere som vil ha mer makt, ofte begynner med å svekke domstolene og pressen? Bruk temaet «Politiske systemer».",
         "Er det et problem for rettsstaten at mange regler i Norge kommer fra EØS-avtalen og andre internasjonale avtaler? Drøft fordeler og ulemper."
       ],
       stoppOgTenk: "Hvordan kan man se om et land er en rettsstat, når lovene på papiret ser fine ut?"

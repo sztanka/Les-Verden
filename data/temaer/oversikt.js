@@ -581,8 +581,8 @@ window.LV.temaer = [
     fag: "samfunnsfag",
     emne: "samfunnskunnskap",
     trinn: 10,
-    tittel: "Demokrati og diktatur",
-    kort: "Hva skiller folkestyre fra diktatur, og hvordan kan et demokrati svekkes steg for steg?",
+    tittel: "Politiske systemer",
+    kort: "Monarki og republikk, enevelde og folkestyre, demokrati og diktatur – hvordan land blir styrt, og hvordan et demokrati kan svekkes steg for steg.",
     bilde: "assets/bilder/unsplash-1782998307726-f93ec14eda24.jpg",
     bildeAlt: "To stemmebåser klare til bruk i et valglokale",
     kreditt: "Jesse Paul",
@@ -591,7 +591,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Norges grunnlov fra 1814 er en av de eldste grunnlovene i verden som fortsatt er i bruk.",
-      "Ordet demokrati kommer fra gresk og betyr «folkestyre»."
+      "Ordet demokrati kommer fra gresk og betyr «folkestyre».",
+      "Eneveldet varte i Norge fra 1660 til 1814 – i over 150 år.",
+      "Norge og Saudi-Arabia er begge monarkier, men styres helt forskjellig."
     ]
   },
   {

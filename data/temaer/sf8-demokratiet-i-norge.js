@@ -87,7 +87,7 @@ window.LV.tema = {
       ],
       utfordring: [
         "Noen kaller **mediene** for «den fjerde statsmakt», fordi de avslører maktmisbruk og gir folk informasjon de trenger for å stemme. Er det en god betegnelse? Hvem kontrollerer mediene?",
-        "Sammenlign med et diktatur, der én person eller ett parti har all makten. Hva skjer med domstolene og mediene i et slikt land? Du kan lese mer i temaet «Demokrati og diktatur»."
+        "Sammenlign med et diktatur, der én person eller ett parti har all makten. Hva skjer med domstolene og mediene i et slikt land? Du kan lese mer i temaet «Politiske systemer»."
       ],
       stoppOgTenk: "Hva kunne skjedd hvis den samme personen både lagde lovene, styrte landet og var dommer?"
     },
@@ -173,7 +173,7 @@ window.LV.tema = {
       ],
       utfordring: [
         "I praksis er det sjelden at en regjering må gå av etter et mistillitsforslag. Ofte går regjeringen av før det kommer så langt, eller den stiller **kabinettsspørsmål**: Den sier at den vil gå av hvis den taper en bestemt avstemning. Hvorfor tror du en regjering kan velge å gjøre dette?",
-        "Sammenlign med USA, der presidenten ikke trenger tillit fra Kongressen og sitter i fire år uansett. Hva er fordelene og ulempene med de to systemene? Du kan lese mer i temaet «Demokrati og diktatur»."
+        "Sammenlign med USA, der presidenten ikke trenger tillit fra Kongressen og sitter i fire år uansett. Hva er fordelene og ulempene med de to systemene? Du kan lese mer i temaet «Politiske systemer»."
       ],
       stoppOgTenk: "Hvorfor tror du det er viktig at statsrådene må svare på spørsmål fra Stortinget?"
     },
