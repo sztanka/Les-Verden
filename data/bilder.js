@@ -2168,5 +2168,13 @@ LV.bilder = [
   { id: "fn-fredsoperasjoner", fil: "fn-fredsoperasjoner.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf10-fn-menneskerettigheter", via: "Les verden", bredde: 1100,
     steder: ["tema:sf10-fn-menneskerettigheter:Fredsbevarende styrker"],
     alt: "Søylediagram over nye fredsbevarende FN-operasjoner: 18 i perioden 1948–1989, 35 i 1990–1999, 18 i 2000–2019 og 0 i 2020–2026.",
-    nb: "Antall nye fredsbevarende FN-operasjoner. Tall fra Store norske leksikon; ingen nye operasjoner er startet siden 2014." }
+    nb: "Antall nye fredsbevarende FN-operasjoner. Tall fra Store norske leksikon; ingen nye operasjoner er startet siden 2014." },
+  { id: "fm-kart", fil: "fm-kart.png", kreditt: "Les verden (kartdata: Natural Earth)", lisens: "fri", kilde: "https://www.naturalearthdata.com", via: "Les verden", bredde: 1105,
+    steder: ["tema:sf10-folkemord:Hva er et folkemord?"],
+    alt: "Kart over Europa, Afrika og Asia der fire steder er markert: Det osmanske riket (dagens Tyrkia, med Syria markert lysere) 1915–1916, Bosnia (Srebrenica) 1995, Rwanda 1994 og Kambodsja 1975–1979.",
+    nb: "Folkemordene i dette temaet. Kartet viser dagens grenser." },
+  { id: "fm-stadier", fil: "fm-stadier.png", kreditt: "Les verden", lisens: "fri", kilde: "tema.html?id=sf10-folkemord", via: "Les verden", bredde: 1105,
+    steder: ["tema:sf10-folkemord:Veien til folkemord"],
+    alt: "Ti bokser med piler mellom: 1 klassifisering – folk deles inn i oss og dem. 2 symbolisering – gruppen merkes, for eksempel med ID-kort. 3 diskriminering – gruppen fratas rettigheter. 4 avhumanisering – gruppen kalles dyr og skadedyr. 5 organisering – militser og planer blir laget. 6 polarisering – moderate stemmer blir tiet. 7 forberedelse – lister og våpen blir forberedt. 8 forfølgelse – ofrene skilles ut og flyttes. 9 utryddelse – massedrap. 10 benektelse – det skjedde ikke.",
+    nb: "Veien til folkemord: ti stadier etter Gregory Stanton." }
 ];

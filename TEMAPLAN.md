@@ -94,7 +94,7 @@ Id-en i parentes er filnavnet i `data/temaer/`.
 - [x] FN og menneskerettighetene (`sf10-fn-menneskerettigheter`) ↔ *Oppression*
 - [x] Den kalde krigen (`sf10-kalde-krigen`) – Berlinmuren, Cubakrisen
 - [x] Avkolonisering (`sf10-avkolonisering`) – Gandhi
-- [x] Folkemordene i Rwanda og Srebrenica (`sf10-folkemord`)
+- [x] Folkemord – Armenia, Kambodsja, Rwanda og Srebrenica (`sf10-folkemord`)
 - [x] Apartheid (`sf10-apartheid`) – Mandela ↔ *Oppression*
 - [x] Midtøsten-konflikten (`sf10-midtosten`)
 - [x] Norge etter 1945 (`sf10-norge-etter-1945`) – velferdsstaten, oljen

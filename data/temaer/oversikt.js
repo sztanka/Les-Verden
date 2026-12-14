@@ -362,10 +362,10 @@ window.LV.temaer = [
     fag: "samfunnsfag",
     emne: "historie",
     trinn: 10,
-    tittel: "Folkemordene i Rwanda og Srebrenica",
-    kort: "Hundre dager i Rwanda i 1994 og Srebrenica i 1995: hvordan folkemord skjer, hvorfor verden sviktet – og hvordan de kan forebygges.",
+    tittel: "Folkemord",
+    kort: "Armenerne i 1915, Pol Pot og Røde Khmer i Kambodsja, hundre dager i Rwanda og Srebrenica: hvordan folkemord skjer, hvorfor verden sviktet – og hvordan de kan forebygges.",
     sted: { navn: "Kigali", lat: -1.95, lon: 30.06 },
-    ekstraSteder: [{ navn: "Srebrenica", lat: 44.10, lon: 19.30 }],
+    ekstraSteder: [{ navn: "Srebrenica", lat: 44.10, lon: 19.30 }, { navn: "Phnom Penh", lat: 11.56, lon: 104.92 }, { navn: "Jerevan (minnesmerket for armenerne)", lat: 40.19, lon: 44.49 }],
     bilde: "https://images.unsplash.com/photo-1647891684895-15c5b831fde1?w=1200&q=80&auto=format&fit=crop",
     bildeAlt: "En åsside med et tre ved Kivusjøen i Rwanda",
     kreditt: "Ifeoluwa B.",
@@ -374,7 +374,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Ordet «folkemord» ble laget av juristen Raphael Lemkin i 1944.",
-      "Rwanda minnes folkemordet hvert år i hundre dager fra 7. april. Det kalles Kwibuka – «å huske»."
+      "Rwanda minnes folkemordet hvert år i hundre dager fra 7. april. Det kalles Kwibuka – «å huske».",
+      "Under Røde Khmer i Kambodsja 1975–1979 kunne det å gå med briller være nok til å bli drept.",
+      "Den norske sykepleieren Bodil Biørn var et av få vestlige vitner til folkemordet på armenerne i 1915."
     ]
   },
   {

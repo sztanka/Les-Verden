@@ -408,7 +408,7 @@ Alle hovedsidene er sjekket med axe-core (WCAG 2.1 AA) i lyst og mørkt tema ute
 
 ### Nye temaer (runde 3)
 
-- `sf10-folkemord` (Folkemordene i Rwanda og Srebrenica), `sf9-digital-dommekraft` (Digital dømmekraft) og `en8-norwegian-and-english` (Norwegian and English).
+- `sf10-folkemord` (Folkemord), `sf9-digital-dommekraft` (Digital dømmekraft) og `en8-norwegian-and-english` (Norwegian and English).
 - Bildene til de tre temaene peker til Unsplash til GitHub-jobben «Hent bilder lokalt» er kjørt. Kjør den én gang etter at filene er lastet opp.
 
 ### Runde O: nye temaer og Digitale spor
