@@ -570,7 +570,7 @@ window.LV.temaer = [
     emne: "geografi",
     trinn: 10,
     tittel: "Internasjonalt samarbeid: EU, NATO og Norge",
-    kort: "Hvorfor land samarbeider, hva EU og NATO er – og hvorfor Norge står utenfor EU, men likevel er med.",
+    kort: "Hvorfor land samarbeider, hvordan NATO og EU har vokst – og hvorfor Norge står utenfor EU, men likevel er med gjennom EØS og Schengen.",
     sted: { navn: "Brussel", lat: 50.85, lon: 4.35 },
     bilde: "assets/bilder/unsplash-1594810205183-18a8b0ce6c13.jpg",
     bildeAlt: "Rad med EU-flagg utenfor EU-kommisjonens bygning i Brussel",
@@ -580,7 +580,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Norge har sagt nei til EU-medlemskap to ganger, i 1972 og 1994.",
-      "NATOs artikkel 5 er bare brukt én gang – etter terrorangrepene mot USA i 2001."
+      "NATOs artikkel 5 er bare brukt én gang – etter terrorangrepene mot USA i 2001.",
+      "NATO har vokst fra 12 land i 1949 til 32 land i dag, og EU fra 6 til 27."
     ]
   },
   {
