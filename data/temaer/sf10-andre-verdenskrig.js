@@ -124,7 +124,7 @@ window.LV.tema = {
       tittel: "Norden: 9. april 1940",
       tekst: [
         "9. april 1940 angrep Tyskland Danmark og Norge. Danmark overga seg samme dag. I Norge ble den tyske krysseren **Blücher** senket i Oslofjorden, og det ga kongen og regjeringen tid til å flykte. Sør-Norge ble erobret i løpet av noen uker, mens kampene i Nord-Norge, blant annet om Narvik, varte i to måneder.",
-        "Hvorfor var lille Norge så viktig for Tyskland? Svensk **jernmalm**, som tyskerne trengte for å lage våpen, ble fraktet med tog til Narvik og videre med skip langs norskekysten. Tyskland ville også bruke de norske havnene som baser for U-båter og krigsskip mot Storbritannia – og ville komme britene i forkjøpet, for de hadde også planer om å stanse malmtransporten. Les mer i temaet «Norge under okkupasjonen»."
+        "Hvorfor var lille Norge så viktig for Tyskland? Svensk **jernmalm**, som tyskerne trengte for å lage våpen, ble fraktet med tog til Narvik og videre med skip langs norskekysten. Tyskland ville også bruke de norske havnene som baser for U-båter og krigsskip mot Storbritannia – og ville komme britene i forkjøpet, for de hadde også planer om å stanse malmtransporten. Les mer i temaet «Okkupasjon – Norge under andre verdenskrig»."
       ]
     },
     {
@@ -248,7 +248,7 @@ window.LV.tema = {
       tekst: [
         "Norge var [[okkupert|okkupasjon]] av Tyskland i fem år, fra 1940 til 1945. Den egentlige makten lå hos rikskommissær **Josef Terboven**, mens **Vidkun Quisling** og partiet hans, Nasjonal Samling, samarbeidet med tyskerne. Kongen og regjeringen ledet kampen fra London.",
         "Hverdagen var preget av [[rasjonering]], mangel på mat og klær, sensur og frykt. Radioene måtte leveres inn. Mange nordmenn gjorde motstand på ulike måter: gjennom holdningskamp, som da lærerne nektet å melde seg inn i et NS-styrt lærersamband i 1942, gjennom illegale aviser, og gjennom [[sabotasje]], som tungtvannsaksjonen på Rjukan i 1943.",
-        "Høsten 1942 ble jødene i Norge arrestert, ofte av norsk politi. 773 jøder ble deportert, og bare 34 av dem overlevde. Rundt 1100 klarte å flykte til Sverige. Mot slutten av krigen ble Finnmark og Nord-Troms brent av de tyske styrkene som trakk seg tilbake. Rundt 10 000 nordmenn mistet livet i krigen. Les mer i temaet «Norge under okkupasjonen»."
+        "Høsten 1942 ble jødene i Norge arrestert, ofte av norsk politi. 773 jøder ble deportert, og bare rundt 35 av dem overlevde. Rundt 1100 klarte å flykte til Sverige. Mot slutten av krigen ble Finnmark og Nord-Troms brent av de tyske styrkene som trakk seg tilbake. Rundt 10 000 nordmenn mistet livet i krigen. Les mer i temaet «Okkupasjon – Norge under andre verdenskrig»."
       ]
     },
 

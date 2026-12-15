@@ -37,7 +37,7 @@ LV.film = {
   fordypning: [
     "Finn ut mer om «Rettferdige blant folkene». Finnes det nordmenn som har fått denne utmerkelsen? Hva gjorde de?",
     "Les om ghettoen i Kraków og leiren Płaszów. Sammenlign med det du så i filmen.",
-    "Sammenlign Schindler med nordmenn som hjalp jøder å flykte til Sverige under okkupasjonen. Bruk temaene «Holocaust» og «Norge under okkupasjonen».",
+    "Sammenlign Schindler med nordmenn som hjalp jøder å flykte til Sverige under okkupasjonen. Bruk temaene «Holocaust» og «Okkupasjon – Norge under andre verdenskrig».",
     "Skriv en filmanmeldelse av Schindler's List. Bruk guiden «Hvordan skrive en filmanmeldelse»."
   ],
   advarsel: "Svært sterke scener med drap, vold, nakenhet og død. Lang film (over tre timer) – kan vises i deler. Aldersgrense i USA: R. Bør forberedes og følges opp godt. Sjekk norsk aldersgrense før visning.",

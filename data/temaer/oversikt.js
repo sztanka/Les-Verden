@@ -386,10 +386,10 @@ window.LV.temaer = [
     fag: "samfunnsfag",
     emne: "historie",
     trinn: 10,
-    tittel: "Norge under okkupasjonen",
-    kort: "9. april, kongens nei, hverdagen under krigen, motstandskampen og oppgjøret etter 1945.",
+    tittel: "Okkupasjon – Norge under andre verdenskrig",
+    kort: "9. april, kongens nei, Narvik, Terboven og Quisling, hverdagen, motstandskampen, frigjøringen og oppgjøret – Norges del av andre verdenskrig.",
     sted: { navn: "Oslo", lat: 59.91, lon: 10.75 },
-    ekstraSteder: [{ navn: "Narvik", lat: 68.44, lon: 17.43 }, { navn: "Vemork", lat: 59.87, lon: 8.49 }, { navn: "London (regjeringen i eksil)", lat: 51.5, lon: -0.13 }],
+    ekstraSteder: [{ navn: "Narvik", lat: 68.44, lon: 17.43 }, { navn: "Vemork", lat: 59.87, lon: 8.49 }, { navn: "London (regjeringen i eksil)", lat: 51.5, lon: -0.13 }, { navn: "Oscarsborg", lat: 59.67, lon: 10.61 }, { navn: "Kirkenes", lat: 69.73, lon: 30.05 }],
     bilde: "assets/bilder/unsplash-1599999268882-78ef52790bd6.jpg",
     bildeAlt: "Norges flagg som vaier mot blå himmel",
     kreditt: "Mark König",
@@ -398,7 +398,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Over 10 000 norske lærere nektet å melde seg inn i NS sitt lærersamband i 1942 – og vant.",
-      "Navnet Quisling brukes på mange språk som et ord for «forræder»."
+      "Navnet Quisling brukes på mange språk som et ord for «forræder».",
+      "Kampene i Norge i 1940 varte i 62 dager – lenger enn Polen og Frankrike klarte å stå imot."
     ]
   },
   {
