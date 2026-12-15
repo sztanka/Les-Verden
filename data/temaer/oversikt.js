@@ -669,7 +669,7 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 10,
     tittel: "Konflikt og konfliktløsning",
-    kort: "Fra konflikttrappa og mekling i klasserommet til fredsforhandlinger mellom land.",
+    kort: "Fra konflikttrappa, mekling og Konfliktrådet til våpenhvilen i Korea, Camp David og Norge som fredsmegler.",
     sted: { navn: "Oslo (Nobels fredssenter)", lat: 59.91, lon: 10.73 },
     bilde: "assets/bilder/unsplash-1521791136064-7986c2920216.jpg",
     bildeAlt: "To personer som håndhilser",
@@ -679,7 +679,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Oslo-avtalen fra 1993 ble forhandlet fram i hemmelighet i Norge.",
-      "Den norske fredsforskeren Johan Galtung skilte mellom negativ og positiv fred."
+      "Den norske fredsforskeren Johan Galtung skilte mellom negativ og positiv fred.",
+      "Koreakrigen sluttet med en våpenhvile i 1953 – det er aldri inngått noen fredsavtale."
     ]
   },
   {
