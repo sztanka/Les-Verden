@@ -502,7 +502,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Jerusalem er hellig for jøder, kristne og muslimer.",
-      "Oslo-avtalen fra 1993 ble forhandlet fram i hemmelighet i Norge."
+      "Oslo-avtalen fra 1993 ble forhandlet fram i hemmelighet i Norge.",
+      "I 1948 måtte rundt 700 000 palestinere flykte. Palestinerne kaller det Nakba – «katastrofen»."
     ]
   },
   {
