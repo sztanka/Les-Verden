@@ -653,8 +653,9 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 10,
     tittel: "Rasisme og diskriminering",
-    kort: "Fordommer, rasetenkning, drapet på Benjamin Hermansen og loven mot diskriminering.",
+    kort: "Fordommer, former for rasisme, rasetenkningens historie, Benjamin Hermansen, strukturell rasisme, loven mot diskriminering og hatefulle ytringer.",
     sted: { navn: "Holmlia", lat: 59.84, lon: 10.80 },
+    ekstraSteder: [{ navn: "Bergen (Diskrimineringsnemnda)", lat: 60.39, lon: 5.32 }, { navn: "Sápmi", lat: 69.0, lon: 23.0 }],
     bilde: "https://images.unsplash.com/photo-1495667496513-9068843d7679?w=800&q=80&auto=format&fit=crop",
     bildeAlt: "Mange tente stearinlys i mørket",
     kreditt: "Nicola Fioravanti",
@@ -663,7 +664,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "1. februar 2001 gikk rundt 40 000 mennesker i fakkeltog mot rasisme i Oslo.",
-      "Benjaminprisen deles ut hvert år til en skole som arbeider mot rasisme."
+      "Benjaminprisen deles ut hvert år til en skole som arbeider mot rasisme.",
+      "Moderne genetikk viser at mennesker ikke kan deles inn i biologiske raser."
     ]
   },
   {
