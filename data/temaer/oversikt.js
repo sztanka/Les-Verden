@@ -511,7 +511,7 @@ window.LV.temaer = [
     emne: "historie",
     trinn: 10,
     tittel: "Norge etter 1945",
-    kort: "Gjenreisning, velferdsstaten og oljeeventyret – fra fattig etterkrigsland til et av verdens rikeste.",
+    kort: "Gerhardsen og gjenreisningen, trygd og folketrygd, fra husmor til yrkeskvinne og oljeeventyret – fra fattig etterkrigsland til et av verdens rikeste.",
     sted: { navn: "Ekofisk", lat: 56.55, lon: 3.21 },
     bilde: "assets/bilder/unsplash-1787770048282-ac20bd9452f1.jpg",
     bildeAlt: "En oljeplattform i Nordsjøen i disig vær",
@@ -521,7 +521,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Ekofisk-funnet ble kjent 23. desember 1969.",
-      "Folketrygden, som samlet pensjoner og trygder, kom i 1967."
+      "Folketrygden, som samlet pensjoner og trygder, kom i 1967.",
+      "Einar Gerhardsen var statsminister i til sammen 17 år – lenger enn noen annen i Norge."
     ]
   },
   {
