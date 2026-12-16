@@ -694,8 +694,9 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 10,
     tittel: "Utdanning og yrkesvalg",
-    kort: "Studieforberedende eller yrkesfag? Om videregående, arbeidslivet i endring og hva som påvirker valgene våre.",
+    kort: "Utdanningssystemet i Norge: de 15 utdanningsprogrammene, 2+2-modellen og fagbrev, veier til studiekompetanse, fagskole, universitet og høyskole – og hvordan du søker.",
     sted: { navn: "Oslo", lat: 59.91, lon: 10.75 },
+    ekstraSteder: [{ navn: "Bergen", lat: 60.39, lon: 5.32 }, { navn: "Trondheim", lat: 63.43, lon: 10.40 }, { navn: "Tromsø", lat: 69.65, lon: 18.96 }],
     bilde: "assets/bilder/unsplash-1546964432-2ca7fcd08632.jpg",
     bildeAlt: "Svart-hvitt bilde av en ung person som sager i et verksted",
     kreditt: "Vance Osterhout",
@@ -703,8 +704,9 @@ window.LV.temaer = [
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
-      "Du søker videregående skole på vilbli.no innen 1. mars.",
-      "Norge mangler fagarbeidere i mange yrker, blant annet helsefagarbeidere og elektrikere."
+      "Du søker videregående på vigo.no innen 1. mars. På vilbli.no finner du informasjon om alle utdanningsprogrammene.",
+      "Norge mangler fagarbeidere i mange yrker, blant annet helsefagarbeidere og elektrikere.",
+      "De ti yrkesfaglige utdanningsprogrammene fører til rundt 195 ulike fag- og svennebrev."
     ]
   },
   {
