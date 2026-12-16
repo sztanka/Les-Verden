@@ -1468,8 +1468,9 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "Democracy in Britain: from Magna Carta to Parliament",
-    kort: "From a king forced to follow the law in 1215 to votes for women – how power moved to the people.",
+    kort: "From the Norman Conquest and Magna Carta to civil war, the Bill of Rights and votes for women – how power moved from the king to the people.",
     sted: { navn: "Runnymede", lat: 51.44, lon: -0.565 },
+    ekstraSteder: [{ navn: "Hastings", lat: 50.91, lon: 0.49 }, { navn: "Westminster", lat: 51.4995, lon: -0.1248 }, { navn: "Stamford Bridge", lat: 53.99, lon: -0.91 }],
     bilde: "assets/bilder/unsplash-1624651030272-d38c3d8bb9fe.jpg",
     bildeAlt: "The Houses of Parliament and Big Ben in London at sunset",
     kreditt: "Peter Kostov",
@@ -1478,7 +1479,8 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Magna Carta was sealed in a meadow called Runnymede in 1215.",
-      "The word “parliament” comes from the French word parler – “to talk”."
+      "The word “parliament” comes from the French word parler – “to talk”.",
+      "Three clauses of Magna Carta are still law in England and Wales today."
     ]
   },
   {
