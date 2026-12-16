@@ -1071,7 +1071,9 @@ window.LV.temaer = [
     emne: "samfunnskunnskap",
     trinn: 9,
     tittel: "Arbeidslivet – rettigheter, plikter og samarbeid",
-    kort: "Hva har du krav på i din første jobb? Om arbeidsmiljøloven, fagforeninger og den norske modellen.",
+    kort: "Hva har du krav på i din første jobb? Om arbeidsmiljøloven, lønn, skatt, brutto og netto, frikort, fagforeninger og den norske modellen.",
+    sted: { navn: "Oslo", lat: 59.913, lon: 10.739 },
+    ekstraSteder: [{ navn: "Trondheim", lat: 63.43, lon: 10.40 }, { navn: "Kongsvinger", lat: 60.19, lon: 12.0 }, { navn: "Menstad (Skien)", lat: 59.17, lon: 9.62 }],
     bilde: "assets/bilder/unsplash-1552879890-3a06dd3a06c2.jpg",
     bildeAlt: "Mange gule vernehjelmer hengt opp i rader",
     kreditt: "Pop & Zebra",
@@ -1080,7 +1082,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Åtte timers arbeidsdag ble innført ved lov i Norge i 1919.",
-      "Fra du er 13 år, kan du gjøre lett arbeid, som å bære ut aviser."
+      "Fra du er 13 år, kan du gjøre lett arbeid, som å bære ut aviser.",
+      "Med frikort kan du tjene opptil 100 000 kroner i året uten å betale skatt (2026).",
+      "Feriepenger er minst 10,2 prosent av det du tjente året før."
     ]
   },
   {
