@@ -1821,9 +1821,10 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 8,
     sprak: "en",
-    tittel: "English Around the World",
-    kort: "From Old English and the Vikings to a global lingua franca spoken by 1.5 billion people.",
+    tittel: "The History of English: From Old English to a World Language",
+    kort: "From Anglo-Saxons and Vikings to Chaucer, Shakespeare and dictionaries – how a small Germanic language changed again and again and became a world language.",
     sted: { navn: "Hastings", lat: 50.91, lon: 0.49 },
+    ekstraSteder: [{ navn: "Lindisfarne", lat: 55.68, lon: -1.80 }, { navn: "Westminster (Caxton)", lat: 51.4995, lon: -0.1248 }, { navn: "Stratford-upon-Avon", lat: 52.19, lon: -1.71 }],
     bilde: "assets/bilder/unsplash-1524661135-423995f22d0b.jpg",
     bildeAlt: "A world map with coloured pins marking locations",
     kreditt: "Andrew Stutesman",
@@ -1832,7 +1833,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "The English words sky, egg, knife and they all come from the Vikings.",
-      "Most conversations in English today are between people who are not native speakers."
+      "Most conversations in English today are between people who are not native speakers.",
+      "Before the Great Vowel Shift, «house» was pronounced almost like Norwegian «hus».",
+      "The animals are English (cow, pig), but the meat is French (beef, pork)."
     ]
   },
   {
