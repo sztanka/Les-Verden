@@ -1804,16 +1804,20 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "Food and Travel",
-    kort: "Fish and chips, Thanksgiving turkey and curry – plus the English you need when you travel.",
+    kort: "Fish and chips, poutine, pavlova and bunny chow – a food trip around the English-speaking world, plus the English you need to order a meal and plan a journey.",
     bilde: "assets/bilder/unsplash-1579208030886-b937da0925dc.jpg",
     bildeAlt: "Fish and chips with calamari in a paper tray",
     kreditt: "Meelan Bawjee",
     kredittUrl: "https://unsplash.com/@milodude?utm_source=les_verden&utm_medium=referral",
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
+    sted: { navn: "London", lat: 51.507, lon: -0.128 },
+    ekstraSteder: [{ navn: "New York", lat: 40.713, lon: -74.006 }, { navn: "Montréal", lat: 45.502, lon: -73.567 }, { navn: "Sydney", lat: -33.869, lon: 151.209 }, { navn: "Wellington", lat: -41.286, lon: 174.776 }, { navn: "Durban", lat: -29.858, lon: 31.022 }],
     fakta: [
       "Britons drink around 100 million cups of tea every day.",
-      "Fish and chips was not rationed during the Second World War."
+      "Fish and chips was not rationed during the Second World War.",
+      "The Hawaiian pizza, with pineapple, was invented in Canada.",
+      "Canada is the world's largest producer of maple syrup."
     ]
   },
   {
