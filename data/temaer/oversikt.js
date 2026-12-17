@@ -1795,8 +1795,9 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "Sports in the English-Speaking World",
-    kort: "Football, cricket, rugby, basketball and baseball – and how sport has changed society.",
+    kort: "Where modern sport began, Sunday league football, cricket and rugby around the world, college sports in the USA, and big events from Wimbledon to the Super Bowl.",
     sted: { navn: "Wembley, London", lat: 51.556, lon: -0.279 },
+    ekstraSteder: [{ navn: "Wimbledon", lat: 51.434, lon: -0.214 }, { navn: "Hackney Marshes", lat: 51.556, lon: -0.026 }, { navn: "St Andrews", lat: 56.34, lon: -2.8 }, { navn: "Springfield, Massachusetts", lat: 42.1, lon: -72.59 }, { navn: "New York", lat: 40.71, lon: -74.0 }, { navn: "Melbourne", lat: -37.81, lon: 144.96 }, { navn: "Mumbai", lat: 19.08, lon: 72.88 }],
     bilde: "assets/bilder/unsplash-1629217855633-79a6925d6c47.jpg",
     bildeAlt: "Fans watching a football match in a huge stadium",
     kreditt: "Krzysztof Dubiel",
@@ -1805,7 +1806,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "The first official rules of football were written in London in 1863.",
-      "Basketball was invented by a teacher in 1891 who needed an indoor game for winter."
+      "Basketball was invented by a teacher in 1891 who needed an indoor game for winter.",
+      "Wimbledon is the oldest tennis tournament in the world (1877).",
+      "The America's Cup (1851) is the oldest international sporting trophy."
     ]
   },
   {
