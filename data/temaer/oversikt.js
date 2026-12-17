@@ -1748,16 +1748,20 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "Identity and Friendship",
-    kort: "Who are you, and what makes a good friend? Words and ideas for talking about yourself.",
+    kort: "From Plato and Aristotle to Erikson and Goffman: the layers of identity, growing up and belonging – and what makes a good friend.",
     bilde: "assets/bilder/unsplash-1506869640319-fe1a24fd76dc.jpg",
     bildeAlt: "Silhouettes of six friends on top of a mountain at sunset",
     kreditt: "Chang Duong",
     kredittUrl: "https://unsplash.com/@iamchang?utm_source=les_verden&utm_medium=referral",
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
+    sted: { navn: "Athens", lat: 37.98, lon: 23.73 },
+    ekstraSteder: [{ navn: "Stagira", lat: 40.53, lon: 23.75 }, { navn: "Rome", lat: 41.9, lon: 12.5 }, { navn: "Frankfurt", lat: 50.11, lon: 8.68 }, { navn: "Ann Arbor, Michigan", lat: 42.28, lon: -83.74 }],
     fakta: [
       "Your identity has many layers, and it often changes most in your teenage years.",
-      "Empathy means imagining how another person feels."
+      "Empathy means imagining how another person feels.",
+      "Aristotle described three kinds of friendship: of pleasure, of usefulness and of virtue.",
+      "Most people like you more than you think after a first conversation – the «liking gap»."
     ]
   },
   {
