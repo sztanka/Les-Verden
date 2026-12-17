@@ -1512,9 +1512,9 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "Ireland – the Emerald Isle",
-    kort: "Vikings, the Great Famine, the fight for independence and modern Ireland.",
+    kort: "Newgrange, St Patrick and the Vikings, the Great Famine, independence and peace – plus the Irish language, St Patrick's Day and the Celtic Tiger.",
     sted: { navn: "Cliffs of Moher", lat: 52.95, lon: -9.33, sjekket: true },
-    ekstraSteder: [{ navn: "Dublin", lat: 53.35, lon: -6.26 }],
+    ekstraSteder: [{ navn: "Dublin", lat: 53.35, lon: -6.26 }, { navn: "Belfast", lat: 54.6, lon: -5.93 }, { navn: "Newgrange", lat: 53.69, lon: -6.48 }, { navn: "Skellig Michael", lat: 51.77, lon: -10.54 }, { navn: "Galway", lat: 53.27, lon: -9.05 }],
     bilde: "assets/bilder/unsplash-1602354817989-b9664561ae84.jpg",
     bildeAlt: "Green cliffs above the Atlantic Ocean at the Cliffs of Moher in Ireland",
     kreditt: "Sean Kuriyan",
@@ -1523,7 +1523,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Dublin was founded by Vikings in the 800s.",
-      "More than 30 million Americans say they have Irish ancestors."
+      "More than 30 million Americans say they have Irish ancestors.",
+      "Newgrange is older than both Stonehenge and the pyramids of Giza.",
+      "Nowhere in Ireland is more than 90 km from the sea."
     ]
   },
   {
