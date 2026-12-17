@@ -1772,8 +1772,9 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "School and Youth Culture",
-    kort: "Uniforms, GCSEs, high school and prom – school and youth culture in Britain, the USA and Norway.",
+    kort: "Uniforms, GCSEs and public schools, high school, prom and college – plus the birth of the teenager, subcultures from mods to hip hop, and how slang works.",
     sted: { navn: "Eton", lat: 51.49, lon: -0.61 },
+    ekstraSteder: [{ navn: "Rugby", lat: 52.37, lon: -1.26 }, { navn: "Harvard (Cambridge, Massachusetts)", lat: 42.37, lon: -71.12 }, { navn: "Little Rock", lat: 34.75, lon: -92.29 }, { navn: "The Bronx, New York", lat: 40.84, lon: -73.87 }, { navn: "Brighton", lat: 50.82, lon: -0.14 }],
     bilde: "assets/bilder/unsplash-1580188911874-f95af62924ee.jpg",
     bildeAlt: "A blue metal school locker with a padlock",
     kreditt: "Joshua Hoehne",
@@ -1782,7 +1783,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "In England, children start school the year they turn five.",
-      "Eton College was founded in 1440."
+      "Eton College was founded in 1440.",
+      "In Britain, a «public school» is a famous private school.",
+      "The sport of rugby got its name from Rugby School.",
+      "Hip hop was born at block parties in the Bronx, New York, around 1973."
     ]
   },
   {
