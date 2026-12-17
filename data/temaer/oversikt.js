@@ -1854,8 +1854,9 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "Norwegian and English",
-    kort: "Language relatives: Viking loanwords, false friends and the most common mistakes Norwegians make in English.",
-    sted: { navn: "York (Jorvik)", lat: 53.96, lon: -1.08 },
+    kort: "Cognates and old gods in the days of the week, Viking words and place names in England and Shetland, anglicisms in Norwegian – and the most common mistakes Norwegians make in English.",
+    sted: { navn: "York (Jórvík)", lat: 53.96, lon: -1.08 },
+    ekstraSteder: [{ navn: "Whitby", lat: 54.49, lon: -0.61 }, { navn: "Grimsby", lat: 53.57, lon: -0.08 }, { navn: "Lindisfarne", lat: 55.67, lon: -1.8 }, { navn: "Lerwick (Shetland)", lat: 60.15, lon: -1.15 }, { navn: "Kirkwall (Orkney)", lat: 58.98, lon: -2.96 }, { navn: "Dublin", lat: 53.35, lon: -6.26 }],
     bilde: "https://images.unsplash.com/photo-1451226428352-cf66bf8a0317?w=1200&q=80&auto=format&fit=crop",
     bildeAlt: "A close-up of a page in a dictionary",
     kreditt: "Romain Vignes",
@@ -1864,7 +1865,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "The English words they, them and their come from Old Norse.",
-      "«Window» comes from the Old Norse vindauga – the «wind eye»."
+      "«Window» comes from the Old Norse vindauga – the «wind eye».",
+      "More than 600 places in England have names ending in -by, from Old Norse «býr» (farm, village).",
+      "Thursday is Thor's day, and Wednesday is Odin's day.",
+      "Shetland and Orkney belonged to Norway until 1468–69."
     ]
   },
   {
