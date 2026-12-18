@@ -1266,8 +1266,9 @@ window.LV.temaer = [
     trinn: 9,
     sprak: "en",
     tittel: "Media and Advertising",
-    kort: "Ethos, pathos and logos, influencers and targeted ads – how advertisers try to persuade you.",
+    kort: "From the Moon Hoax and Martians on the radio to Hollywood, TikTok and the Super Bowl – the story of the media and advertising, ethos, pathos and logos, influencers and targeted ads.",
     sted: { navn: "New York (Times Square)", lat: 40.758, lon: -73.985 },
+    ekstraSteder: [{ navn: "Hollywood", lat: 34.13, lon: -118.33 }, { navn: "London", lat: 51.5, lon: -0.12 }, { navn: "São Paulo", lat: -23.55, lon: -46.63 }, { navn: "Pompeii", lat: 40.75, lon: 14.48 }],
     bilde: "assets/bilder/unsplash-1652998060272-313862d0a145.jpg",
     bildeAlt: "A city street lined with tall buildings covered in bright digital billboards",
     kreditt: "Amelia",
@@ -1276,7 +1277,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "The first official TV commercial was shown in the USA in 1941.",
-      "The first clickable banner ad appeared on the internet in 1994."
+      "The first clickable banner ad appeared on the internet in 1994.",
+      "The Hollywood sign started as an advert for houses in 1923.",
+      "In 1835, a New York newspaper claimed there were unicorns and bat people on the Moon."
     ]
   },
   {
