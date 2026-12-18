@@ -191,7 +191,7 @@ window.LV = window.LV || {};
 
   // Versjonsnummer for datafilene. Endres ved hver oppdatering, slik at
   // nettleseren henter nye filer i stedet for gamle kopier.
-  LV.versjon = "20261217b";
+  LV.versjon = "20261218a";
 
   LV.lastSkript = function (src) {
     return new Promise(function (ok, feil) {

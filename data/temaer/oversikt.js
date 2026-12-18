@@ -923,8 +923,9 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 9,
     tittel: "Australia and the Stolen Generations",
-    kort: "The First Australians, British colonization and the children who were taken from their families.",
+    kort: "Life in Australia – cities, outback, animals and Aussie English – the First Australians, colonization, the Stolen Generations and the rabbit-proof fence, the fight for rights, and icons like the Sydney Opera House and Bondi Beach.",
     sted: { navn: "Sydney", lat: -33.87, lon: 151.21 },
+    ekstraSteder: [{ navn: "Uluru", lat: -25.34, lon: 131.04 }, { navn: "Canberra", lat: -35.28, lon: 149.13 }, { navn: "Jigalong", lat: -23.36, lon: 120.78 }, { navn: "Moore River", lat: -31.0, lon: 116.05 }, { navn: "Torres Strait Islands", lat: -10.2, lon: 142.5 }, { navn: "Bondi Beach", lat: -33.89, lon: 151.27 }],
     bilde: "assets/bilder/unsplash-1685362862102-1f9858423939.jpg",
     bildeAlt: "Aboriginal helleristninger på en stor stein i Vest-Australia",
     kreditt: "René Riegal",
@@ -934,7 +935,10 @@ window.LV.temaer = [
     sprak: "en",
     fakta: [
       "People have lived in Australia for more than 60,000 years.",
-      "Before the British arrived, more than 250 languages were spoken in Australia."
+      "Before the British arrived, more than 250 languages were spoken in Australia.",
+      "The Sydney Opera House was designed by a Dane and has more than one million Swedish tiles on its roof.",
+      "In 1931, three girls walked home along a rabbit-proof fence – about 1,600 kilometres.",
+      "Roald Amundsen sent the news that he had reached the South Pole from Hobart, Tasmania."
     ]
   },
   {
