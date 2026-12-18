@@ -1179,9 +1179,9 @@ window.LV.temaer = [
     trinn: 9,
     sprak: "en",
     tittel: "New Zealand and the Māori",
-    kort: "The Treaty of Waitangi, the haka and a language that came back to life.",
+    kort: "Kiwis, the haka, the All Blacks, Middle-earth – and the Māori fight for land and language.",
     sted: { navn: "Taupō", lat: -38.69, lon: 176.07 },
-    ekstraSteder: [{ navn: "Waitangi", lat: -35.27, lon: 174.08 }],
+    ekstraSteder: [{ navn: "Waitangi", lat: -35.27, lon: 174.08 }, { navn: "Wellington", lat: -41.29, lon: 174.78 }, { navn: "Auckland", lat: -36.85, lon: 174.76 }, { navn: "Hobbiton, Matamata", lat: -37.87, lon: 175.68 }, { navn: "Rotorua", lat: -38.14, lon: 176.25 }, { navn: "Aoraki/Mount Cook", lat: -43.6, lon: 170.14 }, { navn: "Milford Sound", lat: -44.67, lon: 167.93 }, { navn: "Norsewood", lat: -40.07, lon: 176.21 }],
     bilde: "assets/bilder/unsplash-1604995384335-6b5ca07aee5a.jpg",
     bildeAlt: "A red sailboat beside a huge Māori rock carving at Lake Taupō in New Zealand",
     kreditt: "Aaron Mickan",
@@ -1190,7 +1190,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "The Māori name for New Zealand, Aotearoa, is often translated as “the land of the long white cloud”.",
-      "In 1893, New Zealand became the first self-governing country where women could vote."
+      "In 1893, New Zealand became the first self-governing country where women could vote.",
+      "The haka «Ka Mate» is said to have been composed around 1820 by the chief Te Rauparaha after he escaped his enemies by hiding in a food pit.",
+      "In 2017, the Whanganui River became the first river in the world to get the legal rights of a person."
     ]
   },
   {
