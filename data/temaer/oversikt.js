@@ -1493,8 +1493,9 @@ window.LV.temaer = [
     trinn: 8,
     sprak: "en",
     tittel: "The United Kingdom – Four Nations in One",
-    kort: "England, Scotland, Wales and Northern Ireland – capitals, symbols, languages and history.",
+    kort: "England, Scotland, Wales and Northern Ireland – geography, symbols, history, the monarchy, politics and Brexit, everyday life, culture and the links between Britain and Norway.",
     sted: { navn: "Loch Awe, Scotland", lat: 56.4, lon: -5.03 },
+    ekstraSteder: [{ navn: "London", lat: 51.507, lon: -0.128 }, { navn: "Edinburgh", lat: 55.953, lon: -3.189 }, { navn: "Cardiff", lat: 51.481, lon: -3.179 }, { navn: "Belfast", lat: 54.597, lon: -5.93 }, { navn: "Liverpool", lat: 53.408, lon: -2.991 }, { navn: "Lerwick, Shetland", lat: 60.155, lon: -1.145 }],
     bilde: "assets/bilder/unsplash-1589489873423-d1745278a8f4.jpg",
     bildeAlt: "Kilchurn Castle ruins reflected in the calm water of Loch Awe, Scotland",
     kreditt: "Connor Mollison",
@@ -1503,7 +1504,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "The Union Jack combines the crosses of England, Scotland and Ireland.",
-      "Orkney and Shetland in Scotland belonged to Norway until the 1460s."
+      "Orkney and Shetland in Scotland belonged to Norway until the 1460s.",
+      "Scotland's national animal is the unicorn.",
+      "Big Ben is the name of the bell, not the tower.",
+      "Oslo has given London a Christmas tree for Trafalgar Square every year since 1947."
     ]
   },
   {
