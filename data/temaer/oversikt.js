@@ -1240,7 +1240,9 @@ window.LV.temaer = [
     trinn: 9,
     sprak: "en",
     tittel: "British and American English",
-    kort: "Flat or apartment? Colour or color? Differences in spelling, words, grammar and pronunciation.",
+    kort: "Chips or fries? Colour or color? Where the differences come from, Noah Webster's spelling, food, school and traffic words, false friends, grammar, accents and varieties – and which one you should use.",
+    sted: { navn: "London", lat: 51.507, lon: -0.128 },
+    ekstraSteder: [{ navn: "New York", lat: 40.71, lon: -74.0 }, { navn: "Jamestown, Virginia", lat: 37.21, lon: -76.78 }, { navn: "Liverpool", lat: 53.41, lon: -2.98 }, { navn: "Boston", lat: 42.36, lon: -71.06 }],
     bilde: "assets/bilder/unsplash-1675518482021-19ad136762d4.jpg",
     bildeAlt: "A red telephone box in front of a clock tower in London",
     kreditt: "Chloe Christine",
@@ -1249,7 +1251,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Noah Webster’s dictionary from 1828 gave Americans spellings like color and center.",
-      "In Britain, pants are underwear – in the USA, pants are trousers!"
+      "In Britain, pants are underwear – in the USA, pants are trousers!",
+      "In some ways, American English is closer to Shakespeare's English than modern British English is.",
+      "In the USA, the date 18 December is written 12/18."
     ]
   },
   {
