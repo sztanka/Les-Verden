@@ -1199,8 +1199,9 @@ window.LV.temaer = [
     trinn: 9,
     sprak: "en",
     tittel: "Canada and the First Nations",
-    kort: "Two languages, Viking ruins, residential schools – and the road to reconciliation.",
+    kort: "How Canada differs from the USA, loonies and maple syrup, English and French, First Nations, Inuit and Métis, Vikings in Newfoundland, residential schools – and the road to reconciliation.",
     sted: { navn: "Ottawa", lat: 45.42, lon: -75.70 },
+    ekstraSteder: [{ navn: "Toronto", lat: 43.65, lon: -79.38 }, { navn: "Quebec City", lat: 46.81, lon: -71.21 }, { navn: "Iqaluit, Nunavut", lat: 63.75, lon: -68.52 }, { navn: "L'Anse aux Meadows", lat: 51.6, lon: -55.53 }, { navn: "Vancouver", lat: 49.28, lon: -123.12 }, { navn: "Kamloops", lat: 50.67, lon: -120.33 }],
     bilde: "https://images.unsplash.com/photo-1610141353646-14306dc6a9ab?w=800&q=80&auto=format&fit=crop",
     bildeAlt: "The Canadian flag in front of the Three Sisters mountains in Canmore, Alberta",
     kreditt: "Igor Kyryliuk & Tetiana Kravchenko",
@@ -1209,7 +1210,10 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Vikings built a settlement in Newfoundland around the year 1000.",
-      "Since 2021, 30 September has been Canada’s National Day for Truth and Reconciliation."
+      "Since 2021, 30 September has been Canada’s National Day for Truth and Reconciliation.",
+      "Canada and the USA share the longest border in the world – almost 8,900 km.",
+      "Canada still has the British king as head of state.",
+      "Two Norwegians, Helge and Anne Stine Ingstad, found the Viking site in Newfoundland in 1960."
     ]
   },
   {
