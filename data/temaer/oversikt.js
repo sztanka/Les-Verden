@@ -51,8 +51,9 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 10,
     tittel: "Identity and Stereotypes: American Born Chinese",
-    kort: "Who are you – and who do others think you are? Identity, stereotypes and Gene Luen Yang’s graphic novel.",
+    kort: "Who are you – and who do others think you are? Identity, stereotypes and prejudice, Chinese American history, the Monkey King – and a reading guide to Gene Luen Yang’s graphic novel and the Disney+ series.",
     sted: { navn: "San Francisco", lat: 37.77, lon: -122.42 },
+    ekstraSteder: [{ navn: "Promontory Summit, Utah", lat: 41.62, lon: -112.55 }, { navn: "Angel Island", lat: 37.86, lon: -122.43 }, { navn: "Fremont, California", lat: 37.55, lon: -121.99 }, { navn: "Los Angeles (the series)", lat: 34.05, lon: -118.24 }],
     bilde: "assets/bilder/en10-identity-stereotypes.svg",
     bildeAlt: "Tegning av tre tegneserieruter: en snakkeboble med «Who am I?», et speil og en gruppe ulike ansikter",
     kreditt: "",
@@ -60,7 +61,9 @@ window.LV.temaer = [
     fakta: [
       "American Born Chinese was the first graphic novel ever to be a finalist for the National Book Award in the USA.",
       "In 1882, the USA passed a law that stopped Chinese workers from moving to the country. It was not fully removed until 1943.",
-      "The Monkey King comes from Journey to the West, a Chinese novel that is more than 400 years old."
+      "The Monkey King comes from Journey to the West, a Chinese novel that is more than 400 years old.",
+      "The word «stereotype» first meant a metal printing plate that printed the same page again and again.",
+      "The hero of Dragon Ball, Son Goku, is named after the Monkey King, Sun Wukong."
     ]
   },
   {
@@ -1303,8 +1306,9 @@ window.LV.temaer = [
     trinn: 9,
     sprak: "en",
     tittel: "Reading Holes by Louis Sachar",
-    kort: "A camp with no lake, a hole every day and a family curse – help before, during and after reading.",
+    kort: "A camp with no lake, a hole every day and a family curse – a reading companion with a chapter guide, characters, tasks and the step from book to film.",
     sted: { navn: "Texas", lat: 31.5, lon: -100.0 },
+    ekstraSteder: [{ navn: "Latvia", lat: 57.54, lon: 25.43 }, { navn: "New York", lat: 40.71, lon: -74.0 }, { navn: "Ridgecrest, California (the film)", lat: 35.62, lon: -117.67 }],
     bilde: "assets/bilder/unsplash-1451418280345-67a6b4d10bba.jpg",
     bildeAlt: "Dry, cracked earth in a desert",
     kreditt: "Brad Helmink",
@@ -1313,7 +1317,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Holes won both the National Book Award and the Newbery Medal.",
-      "The main character’s name, Stanley Yelnats, is a palindrome – it is spelled the same backwards."
+      "The main character’s name, Stanley Yelnats, is a palindrome – it is spelled the same backwards.",
+      "Louis Sachar spent about a year and a half writing Holes – as long as Stanley’s sentence at Camp Green Lake.",
+      "Sachar also wrote the screenplay for the 2003 film – and appears in it for a moment."
     ]
   },
   {
