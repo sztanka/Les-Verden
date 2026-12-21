@@ -31,8 +31,9 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 9,
     tittel: "The Victorian Era and Charles Dickens",
-    kort: "Rich and poor in Victorian Britain – and the writer who told the world about it.",
+    kort: "Queen Victoria, factories and the Great Stink – and Charles Dickens, George Eliot and Mark Twain.",
     sted: { navn: "London", lat: 51.51, lon: -0.13 },
+    ekstraSteder: [{ navn: "Manchester", lat: 53.48, lon: -2.24 }, { navn: "Portsmouth", lat: 50.8, lon: -1.09 }, { navn: "Haworth", lat: 53.83, lon: -1.96 }, { navn: "Nuneaton", lat: 52.52, lon: -1.47 }, { navn: "Osborne House, Isle of Wight", lat: 50.75, lon: -1.27 }, { navn: "Hannibal, Missouri", lat: 39.71, lon: -91.36 }],
     bilde: "assets/bilder/en9-victorian-era.svg",
     bildeAlt: "Tegning av London om kvelden med klokketårn, hustak og en gatelykt",
     kreditt: "",
@@ -40,7 +41,9 @@ window.LV.temaer = [
     fakta: [
       "Charles Dickens had to work in a factory when he was only twelve years old.",
       "The world’s first postage stamp, the Penny Black, was introduced in Britain in 1840.",
-      "Queen Victoria ruled the United Kingdom for almost 64 years."
+      "Queen Victoria ruled the United Kingdom for almost 64 years.",
+      "George Eliot was really a woman called Mary Ann Evans – she used a man's name so that people would take her seriously.",
+      "In the hot summer of 1858, the River Thames smelled so bad that it was called «the Great Stink»."
     ]
   },
   {
