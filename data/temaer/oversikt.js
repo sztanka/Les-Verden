@@ -71,8 +71,9 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 10,
     tittel: "Indigenous Peoples",
-    kort: "Indigenous peoples around the world – and what the history of Native Americans and First Nations has in common with the Sámi.",
-    sted: { navn: "Wounded Knee, South Dakota", lat: 43.14, lon: -102.37 },
+    kort: "What makes a people indigenous? Rights, shared experiences – and four examples: the Sámi, the Uyghurs, the Khmer Krom and the Samoans.",
+    sted: { navn: "Karasjok (Sápmi)", lat: 69.47, lon: 25.51 },
+    ekstraSteder: [{ navn: "Kashgar (Xinjiang)", lat: 39.47, lon: 75.99 }, { navn: "Mekong Delta", lat: 9.8, lon: 105.8 }, { navn: "Apia, Samoa", lat: -13.83, lon: -171.76 }],
     bilde: "assets/bilder/unsplash-1781153337895-5eb9f488b826.jpg",
     bildeAlt: "Fargerike, utskårne totempæler i Stanley Park i Vancouver",
     kreditt: "Anthony Maw",
@@ -82,8 +83,10 @@ window.LV.temaer = [
     sprak: "en",
     fakta: [
       "There are more than 470 million indigenous people in the world – more than the populations of the USA and Canada together.",
-      "More than 570 Native American nations are officially recognized by the US government.",
-      "The Sámi Parliament in Norway was opened in Karasjok in 1989."
+      "Norway was the first country in the world to ratify ILO Convention 169 on indigenous rights, in 1990.",
+      "The Sámi Parliament in Norway was opened in Karasjok in 1989.",
+      "Ho Chi Minh City in Vietnam was once a Khmer fishing village called Prey Nokor.",
+      "The English word «tattoo» comes from the Polynesian word «tatau»."
     ]
   },
   {
