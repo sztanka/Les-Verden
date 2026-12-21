@@ -88,7 +88,7 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 10,
     tittel: "Democracy and Citizenship",
-    kort: "How American democracy works, what it means to be a citizen – and why the USA has become so divided.",
+    kort: "From voting on a hillside in Athens to «We the People» – the fight to be a citizen, and why democracy is under pressure today.",
     sted: { navn: "Washington, D.C.", lat: 38.89, lon: -77.01 },
     bilde: "assets/bilder/unsplash-1520525003249-2b9cdda513bc.jpg",
     bildeAlt: "Kongressbygningen (Capitol) i Washington, D.C. med hvit kuppel mot blå himmel",
@@ -97,9 +97,12 @@ window.LV.temaer = [
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     sprak: "en",
+    ekstraSteder: [{ navn: "Athens, Greece", lat: 37.97, lon: 23.72 }, { navn: "Þingvellir, Iceland", lat: 64.26, lon: -21.1 }, { navn: "Philadelphia", lat: 39.95, lon: -75.16 }, { navn: "Selma, Alabama", lat: 32.41, lon: -87.02 }, { navn: "Seneca Falls, New York", lat: 42.91, lon: -76.8 }],
     fakta: [
       "The US Constitution from 1787 is the oldest written national constitution still in use. Norway’s, from 1814, is the second oldest.",
-      "To become president of the USA, a candidate needs 270 of the 538 electoral votes."
+      "To become president of the USA, a candidate needs 270 of the 538 electoral votes.",
+      "In ancient Athens, voters could exile a politician for ten years by scratching his name on a piece of broken pottery.",
+      "In 1920, American women won the right to vote because a 24-year-old politician followed his mother’s advice."
     ]
   },
   {
