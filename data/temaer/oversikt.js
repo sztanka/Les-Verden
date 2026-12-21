@@ -283,9 +283,9 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 10,
     tittel: "9/11 and the War on Terror",
-    kort: "What happened on 11 September 2001, the wars that followed – and the debate about freedom and security.",
+    kort: "The Twin Towers, the four planes and the passengers who fought back – and the wars, the fear and the debates that followed.",
     sted: { navn: "New York", lat: 40.71, lon: -74.01 },
-    ekstraSteder: [{ navn: "Kabul, Afghanistan", lat: 34.53, lon: 69.17 }, { navn: "Pentagon, Washington", lat: 38.87, lon: -77.06 }],
+    ekstraSteder: [{ navn: "Kabul, Afghanistan", lat: 34.53, lon: 69.17 }, { navn: "Pentagon, Washington", lat: 38.87, lon: -77.06 }, { navn: "Shanksville, Pennsylvania", lat: 40.05, lon: -78.9 }, { navn: "Baghdad, Iraq", lat: 33.31, lon: 44.37 }, { navn: "Abbottabad, Pakistan", lat: 34.17, lon: 73.24 }, { navn: "Guantánamo Bay, Cuba", lat: 19.9, lon: -75.15 }, { navn: "Gander, Canada", lat: 48.95, lon: -54.61 }],
     bilde: "assets/bilder/unsplash-1536799097017-5b57f1a7e56e.jpg",
     bildeAlt: "New York om kvelden på minnedagen 11. september, med lys over byen",
     kreditt: "Jesse Mills",
@@ -295,7 +295,9 @@ window.LV.temaer = [
     sprak: "en",
     fakta: [
       "The day after 9/11, NATO used Article 5 for the first time in its history: an attack on one member is an attack on all.",
-      "One World Trade Center is 1,776 feet tall – a reference to 1776, the year of the Declaration of Independence."
+      "One World Trade Center is 1,776 feet tall – a reference to 1776, the year of the Declaration of Independence.",
+      "On 9/11, 38 planes had to land in the small town of Gander in Canada – and the locals took care of almost 7,000 stranded passengers.",
+      "Boats evacuated around half a million people from Manhattan on 9/11 – one of the largest sea rescues in history."
     ]
   },
   {
