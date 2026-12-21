@@ -1309,8 +1309,9 @@ window.LV.temaer = [
     trinn: 9,
     sprak: "en",
     tittel: "Poetry – Reading and Writing Poems",
-    kort: "Rhyme, rhythm, metaphors and sonnets – read famous poems and write your own.",
+    kort: "Read famous poems, learn the poet's toolbox – and write haiku, limericks, acrostics and poems of your own.",
     sted: { navn: "Lake District", lat: 54.46, lon: -3.02 },
+    ekstraSteder: [{ navn: "Stratford-upon-Avon", lat: 52.19, lon: -1.71 }, { navn: "London", lat: 51.51, lon: -0.13 }, { navn: "Oxford", lat: 51.75, lon: -1.26 }, { navn: "Ypres (Flanders)", lat: 50.85, lon: 2.89 }, { navn: "Amherst, Massachusetts", lat: 42.37, lon: -72.52 }, { navn: "Tokyo (Edo)", lat: 35.69, lon: 139.69 }],
     bilde: "assets/bilder/unsplash-1506513083865-434a8a207e11.jpg",
     bildeAlt: "An old open book with handwritten text",
     kreditt: "Kiwihug",
@@ -1319,7 +1320,9 @@ window.LV.temaer = [
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     fakta: [
       "Shakespeare wrote 154 sonnets.",
-      "Emily Dickinson wrote almost 1,800 poems, but only about ten were published while she was alive."
+      "Emily Dickinson wrote almost 1,800 poems, but only about ten were published while she was alive.",
+      "Lewis Carroll invented the word «chortle» in a nonsense poem – today it is in the dictionary.",
+      "The red poppy became a symbol of remembrance because of the poem «In Flanders Fields» from 1915."
     ]
   },
   {

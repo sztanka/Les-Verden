@@ -11,7 +11,7 @@
   const LV = window.LV;
   const $ = id => document.getElementById(id);
   const esc = s => LV.esc(String(s == null ? "" : s));
-  const ren = s => String(s).replace(/\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g, "$1").replace(/\*\*?/g, "").replace(/<[^>]+>/g, "");
+  const ren = s => String(s && s.dikt ? s.dikt.replace(/\n+/g, " ") : s).replace(/\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g, "$1").replace(/\*\*?/g, "").replace(/<[^>]+>/g, "");
   const ord = s => ren(s).split(/\s+/).filter(Boolean).length;
   const OPPG = {
     nb: ["Skriv tre stikkord fra det du hørte.", "Gjenfortell delen for en makker med egne ord (30 sekunder). Skriv ett stikkord om det dere snakket om.", "Hva tror du kommer i neste del? Hvorfor?", "Skriv ett spørsmål til det du hørte.", "Hvilket ord var nytt eller vanskelig? Hva tror du det betyr?", "Hva var det viktigste i denne delen? Skriv én setning."],

@@ -78,6 +78,17 @@
       '<textarea class="svar" id="svar-' + nokkel + '" data-sporsmal="' + LV.esc(sporsmal) + '" data-gruppe="' + LV.esc(gruppe) + '"></textarea>';
   }
 
+  // Et avsnittsledd: vanlig tekst, eller et dikt skrevet som { dikt: "linje 1\nlinje 2", kilde: "Forfatter, «Tittel» (år)" }.
+  // Brukes i vanlig, lett og utfordrende tekst, slik at diktet vises på alle nivåer.
+  function blokk(p) {
+    if (p && typeof p === "object" && p.dikt) {
+      return '<figure class="dikt"><blockquote' + (tema.sprak === "en" ? ' lang="en"' : "") + ">" +
+        p.dikt.split(/\n\n+/).map(strofe => "<p>" + strofe.split("\n").map(LV.esc).join("<br>") + "</p>").join("") +
+        "</blockquote>" + (p.kilde ? "<figcaption>" + LV.esc(p.kilde) + "</figcaption>" : "") + "</figure>";
+    }
+    return "<p>" + formater(p) + "</p>";
+  }
+
   // ---------- Bygg siden ----------
   function bygg() {
     const fagKlasse = "fag-" + tema.fag;
@@ -190,19 +201,10 @@
         "</" + htag + ">";
       if (LV.bildeFigurer) h += LV.bildeFigurer("tema:" + tema.id + ":" + a.tittel, tema.sprak === "en" ? "en" : "nb");
       const aLett = !!(a.lett && a.lett.length), aUtf = !!(a.utfordring && a.utfordring.length), aVis = (niva === "lett" && aLett) ? "lett" : (niva === "utfordring" && aUtf) ? "utfordring" : "vanlig";
-      if (aLett) h += '<div class="tekst-lett"' + (aVis === "lett" ? "" : " hidden") + ">" + a.lett.map(p => "<p>" + formater(p) + "</p>").join("") + "</div>";
-      if (aUtf) h += '<div class="tekst-utfordring"' + (aVis === "utfordring" ? "" : " hidden") + ">" + a.utfordring.map(p => "<p>" + formater(p) + "</p>").join("") + "</div>";
+      if (aLett) h += '<div class="tekst-lett"' + (aVis === "lett" ? "" : " hidden") + ">" + a.lett.map(blokk).join("") + "</div>";
+      if (aUtf) h += '<div class="tekst-utfordring"' + (aVis === "utfordring" ? "" : " hidden") + ">" + a.utfordring.map(blokk).join("") + "</div>";
       if (aLett || aUtf) h += '<div class="tekst-vanlig"' + (aVis === "vanlig" ? "" : " hidden") + ">";
-      a.tekst.forEach(p => {
-        // Et dikt skrives som { dikt: "linje 1\nlinje 2", kilde: "Forfatter, «Tittel» (år)" }
-        if (p && typeof p === "object" && p.dikt) {
-          h += '<figure class="dikt"><blockquote' + (tema.sprak === "en" ? ' lang="en"' : "") + ">" +
-            p.dikt.split(/\n\n+/).map(strofe => "<p>" + strofe.split("\n").map(LV.esc).join("<br>") + "</p>").join("") +
-            "</blockquote>" + (p.kilde ? "<figcaption>" + LV.esc(p.kilde) + "</figcaption>" : "") + "</figure>";
-        } else {
-          h += "<p>" + formater(p) + "</p>";
-        }
-      });
+      a.tekst.forEach(p => { h += blokk(p); });
       if (aLett || aUtf) h += "</div>";
       // Video til avsnittet (tema.videoer). Se README: youtube / bygginn / lenke.
       (tema.videoer || []).forEach(function (v, vi) {
@@ -237,6 +239,12 @@
           : ["Hvorfor tror du det ble slik som beskrevet i «%»? Forklar med egne ord.", "Hvordan henger «%» sammen med det du leste i delen før?", "Hva kunne ha skjedd hvis det hadde gått annerledes i «%»?", "Hvorfor er «%» viktig for å forstå hele temaet?", "Hvordan kan du koble «%» til noe du vet fra før – fra et annet tema eller fra ditt eget liv?", "Hvilket ord eller hvilken idé i «%» er viktigst – og hvorfor?"];
         const spm = MAL[i % MAL.length].replace("%", t); // første avsnitt får alltid «hvorfor», siden det ikke finnes noen del før
         h += '<aside class="hvorfor"' + (hvorforPa ? "" : " hidden") + '><p class="hvorfor-tittel"><span aria-hidden="true">🤔</span> ' + (en ? "Explain why" : "Forklar hvorfor") + "</p><p>" + LV.esc(spm) + "</p>" + svarfelt("hvorfor-" + i, spm, en ? "Explain why" : "Forklar hvorfor") + "</aside>";
+      }
+      // «Prøv selv»: en liten skrive- eller leseoppgave underveis (a.provSelv = tekst).
+      if (a.provSelv) {
+        const en = tema.sprak === "en", tt = en ? "Try it yourself" : "Prøv selv";
+        h += '<aside class="stopp prov-selv"><div class="tittel"><span aria-hidden="true">✍️</span> ' + tt + "</div><p>" + formater(a.provSelv) + "</p>" +
+          svarfelt("prov-" + i, rentekst(a.provSelv), tt) + "</aside>";
       }
       if (a.stoppOgTenk) {
         stoppNr++;

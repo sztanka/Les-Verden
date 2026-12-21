@@ -32,7 +32,7 @@
 
   // Del avsnittene i n sammenhengende biter med omtrent like mange ord
   function del(avsnitt, n, lett) {
-    const tekst = a => (lett && a.lett && a.lett.length ? a.lett : a.tekst) || [];
+    const tekst = a => ((lett && a.lett && a.lett.length ? a.lett : a.tekst) || []).map(p => (p && p.dikt) ? p.dikt.replace(/\n+/g, " / ") : p);
     const lengde = avsnitt.map(a => tekst(a).join(" ").split(/\s+/).length);
     const total = lengde.reduce((x, y) => x + y, 0);
     const biter = []; let i = 0;

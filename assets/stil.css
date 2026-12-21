@@ -387,6 +387,8 @@ h2:has(> .les-avsnitt) { flex-wrap: wrap; overflow-wrap: anywhere; }
 }
 .stopp .tittel { font-weight: 700; color: var(--gul); display: flex; align-items: center; gap: .4rem; margin-bottom: .25rem; }
 .stopp p { margin: 0 0 .5rem; }
+.prov-selv { background: var(--lilla-lys, #f3effa); }
+.prov-selv .tittel { color: var(--lilla, #6b4fa0); }
 .stopp-strategi { margin-left: auto; font-size: .78rem; font-weight: 600; color: var(--tekst); background: var(--flate); border: 1px solid var(--linje); border-radius: 999px; padding: .1rem .6rem; text-decoration: none; white-space: nowrap; }
 .stopp-strategi::before { content: "🧠 "; }
 .stopp-strategi:hover, .stopp-strategi:focus-visible { border-color: var(--tekst); }
