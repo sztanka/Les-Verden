@@ -209,7 +209,7 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 10,
     tittel: "Group Think: Fake News and Echo Chambers",
-    kort: "Why groups make bad decisions, how false information spreads – and how to think for yourself.",
+    kort: "Why smart groups make bad decisions, how algorithms and fake news shape what we believe, the smartphone debate – and how to think for yourself.",
     sted: { navn: "Bay of Pigs, Cuba", lat: 22.35, lon: -80.95 },
     bilde: "assets/bilder/unsplash-1532356884227-66d7c0e9e4c2.jpg",
     bildeAlt: "En rekke hender som holder mobiltelefoner og scroller",
@@ -218,9 +218,12 @@ window.LV.temaer = [
     kilde: "Unsplash",
     kildeUrl: "https://unsplash.com/?utm_source=les_verden&utm_medium=referral",
     sprak: "en",
+    ekstraSteder: [{ navn: "Cape Canaveral, Florida", lat: 28.5, lon: -80.6 }, { navn: "Swarthmore, Pennsylvania", lat: 39.9, lon: -75.35 }, { navn: "Veles, North Macedonia", lat: 41.72, lon: 21.78 }, { navn: "San Francisco", lat: 37.78, lon: -122.42 }, { navn: "Oslo", lat: 59.91, lon: 10.75 }],
     fakta: [
       "In Solomon Asch’s experiment, three out of four people gave an obviously wrong answer at least once – just to fit in.",
-      "A large study from 2018 found that false news spreads further and faster on Twitter than true news."
+      "A large study from 2018 found that false news spreads further and faster on Twitter than true news.",
+      "In 1835, a New York newspaper claimed that astronomers had seen bat-winged people on the Moon – and sold more copies than ever.",
+      "In 2011, 23 per cent of American teenagers had a smartphone. In 2018, it was 95 per cent."
     ]
   },
   {
