@@ -903,9 +903,9 @@ window.LV.temaer = [
     fag: "engelsk",
     trinn: 9,
     tittel: "The British Empire and the Spread of English",
-    kort: "How a small island ruled a quarter of the world – and why English became a world language.",
+    kort: "Pirates, tea and railways, Gandhi and Windrush – how a small island ruled a quarter of the world, and why English became a world language.",
     sted: { navn: "London", lat: 51.51, lon: -0.13 },
-    ekstraSteder: [{ navn: "Amritsar, India", lat: 31.62, lon: 74.88 }, { navn: "Jamestown, Virginia", lat: 37.21, lon: -76.78 }],
+    ekstraSteder: [{ navn: "Amritsar, India", lat: 31.62, lon: 74.88 }, { navn: "Jamestown, Virginia", lat: 37.21, lon: -76.78 }, { navn: "Boston", lat: 42.36, lon: -71.06 }, { navn: "Dandi, India (the Salt March)", lat: 20.89, lon: 72.8 }, { navn: "Kolkata (Calcutta)", lat: 22.57, lon: 88.36 }, { navn: "Accra, Ghana", lat: 5.6, lon: -0.19 }, { navn: "Kingston, Jamaica", lat: 17.97, lon: -76.79 }, { navn: "Hong Kong", lat: 22.3, lon: 114.17 }, { navn: "Tilbury (Windrush, 1948)", lat: 51.46, lon: 0.36 }],
     bilde: "assets/bilder/unsplash-1600907055749-d6cc7e75efd4.jpg",
     bildeAlt: "Et gammelt globus i gull og sølv",
     kreditt: "CHUTTERSNAP",
@@ -915,7 +915,9 @@ window.LV.temaer = [
     sprak: "en",
     fakta: [
       "Around 1920, the British Empire ruled about a quarter of the world’s land.",
-      "Most of the world’s English speakers today are not native speakers."
+      "Most of the world’s English speakers today are not native speakers.",
+      "The English word «loot» comes from Hindi – it entered English when the East India Company ruled India.",
+      "Britain paid £20 million to slave owners when slavery was abolished in 1833 – and the loan was not paid off until 2015."
     ]
   },
   {
