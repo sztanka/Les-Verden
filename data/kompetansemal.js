@@ -162,6 +162,7 @@ LV.kompetansemal = {
     // Andre sider
     "side:kildedetektiv": ["s2", "s17", "e12", "e13"],
     "side:klassequiz": ["s3", "e10"],
+    "side:quizduell": ["s3", "e10"],
     "side:tidsreise": ["s3", "s4"],
     "side:feed": ["s2", "s3", "s17", "e12", "e13"],
     "side:ordreise": ["e7", "e16", "s13"],

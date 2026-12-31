@@ -1208,6 +1208,7 @@
       ["debatt.html", "⚖️", "Debattduell", "Argumenter for og mot – og argumentasjonsfeil."]]],
     ["klassen", "📺", "For hele klassen", "Storskjerm, starter og avslutning.", [
       ["klassequiz.html", "📺", "Klassequiz", "Spørsmål fra et tema, en tekst eller et land på tavla – elevene kan svare på mobilen med romkode."],
+      ["quizduell.html", "🛎️", "Quizduellen", "Gameshow i Jeopardy-stil med buzzer, avatarer og podier – på samme skjerm eller med mobilen som buzzer."],
       ["rom.html", "🔑", "Bli med i et rom", "For elevene: skriv romkoden fra tavla."],
       ["bombe.html", "💣", "Pass the Bomb", "Romspill i grupper: svar på oppgaven før bomben smeller."],
       ["passord.html", "🔐", "Password", "Romspill i lag: ett ords hint, og laget gjetter ordet."],

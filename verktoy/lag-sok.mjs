@@ -58,6 +58,7 @@ const legg = (k, t, u, s, x, f) => I.push({ k, t: ren(t), u, s: kort(s), x: ren(
   ["Muntlig og lytting", "muntlig.html", "Samtalekort, lytteøvelser og den varme stolen til alle temaene.", "muntlig lytting speaking listening samtalekort diskusjon frasebank hot seat varme stolen"],
   ["Kildedetektiven", "kildedetektiv.html", "Spill: er innlegget sant eller falskt? Undersøk avsender, dato og bilde.", "kildekritikk falske nyheter fake news desinformasjon ki-bilder svindel phishing spill kildedetektiv"],
   ["Klassequiz på storskjerm", "klassequiz.html", "For læreren: vis quizspørsmål fra temaer, tekster og land stort på tavla.", "klassequiz quiz storskjerm tavle kahoot lærer spørsmål"],
+  ["Quizduellen – gameshow med buzzer", "quizduell.html", "For læreren: Jeopardy-gameshow på storskjerm med buzzer, avatarer og podier. Spørsmål fra temaene eller egne.", "quizduell gameshow jeopardy buzzer quiz storskjerm duell podium spill"],
   ["Kildesøk", "kildesok.html", "Søk i Store norske leksikon, Lille norske leksikon og Wikipedia fra ett sted – og videre til Britannica, History.com og FN-sambandet.", "kildesøk kilder leksikon snl wikipedia britannica fn-sambandet history"],
   ["Klassesvar", "klassesvar.html", "For læreren: still spørsmål og få svar fra elevenes mobiler – flervalg, ordsky, skala og åpne svar.", "klassesvar mentimeter kahoot vevox avstemning ordsky crs lærer"],
   ["Sosiogram", "sosiogram.html", "For læreren: kartlegg positive relasjoner i klassen og få gruppeforslag.", "sosiogram relasjoner klassemiljø venner grupper lærer"],

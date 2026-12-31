@@ -21,17 +21,17 @@
     const ord = Object.entries(t.ord || {}).map(([k, v]) => [k, forkl(v)]);
     if (ord.length >= 4) ord.forEach(([k, f], i) => {
       const andre = bland(ord.filter((_, j) => j !== i)).slice(0, 3).map(x => x[1]);
-      Q.push({ s: en ? "What does «" + k + "» mean?" : "Hva betyr «" + k + "»?", valg: [f].concat(andre), riktig: 0 });
-      Q.push({ s: (en ? "Which term is this? " : "Hvilket begrep er dette? ") + "«" + f + "»", valg: [k].concat(bland(ord.filter((_, j) => j !== i)).slice(0, 3).map(x => x[0])), riktig: 0 });
+      Q.push({ type: "betyr", s: en ? "What does «" + k + "» mean?" : "Hva betyr «" + k + "»?", valg: [f].concat(andre), riktig: 0 });
+      Q.push({ type: "begrep", s: (en ? "Which term is this? " : "Hvilket begrep er dette? ") + "«" + f + "»", valg: [k].concat(bland(ord.filter((_, j) => j !== i)).slice(0, 3).map(x => x[0])), riktig: 0 });
     });
     const pers = t.personer || [];
     if (pers.length >= 4) pers.forEach((p, i) => {
       const hint = p.rolle + (p.levde ? " (" + p.levde + ")" : "");
-      Q.push({ s: (en ? "Who is this? " : "Hvem er dette? ") + hint, valg: [p.navn].concat(bland(pers.filter((_, j) => j !== i)).slice(0, 3).map(x => x.navn)), riktig: 0 });
+      Q.push({ type: "person", s: (en ? "Who is this? " : "Hvem er dette? ") + hint, valg: [p.navn].concat(bland(pers.filter((_, j) => j !== i)).slice(0, 3).map(x => x.navn)), riktig: 0 });
     });
     const tl = (t.tidslinje || []).filter((h, i, a) => a.findIndex(x => x.dato === h.dato) === i);
     if (tl.length >= 4) tl.forEach((h, i) => {
-      Q.push({ s: (en ? "When did this happen? " : "Når skjedde dette? ") + ren(h.tekst), valg: [h.dato].concat(bland(tl.filter((_, j) => j !== i)).slice(0, 3).map(x => x.dato)), riktig: 0 });
+      Q.push({ type: "tid", s: (en ? "When did this happen? " : "Når skjedde dette? ") + ren(h.tekst), valg: [h.dato].concat(bland(tl.filter((_, j) => j !== i)).slice(0, 3).map(x => x.dato)), riktig: 0 });
     });
     return Q;
   }
@@ -228,5 +228,7 @@
     oppsett();
   }
 
-  document.addEventListener("DOMContentLoaded", oppsett);
+  // Brukes også av Quizduellen (quizduell.html), som laster denne fila som bibliotek
+  LV.kqKilder = { fraTema, kildeValg, hentSporsmal, ren, bland };
+  document.addEventListener("DOMContentLoaded", () => { if (!document.body.hasAttribute("data-kq-bibliotek")) oppsett(); });
 })();
